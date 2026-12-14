@@ -5,18 +5,18 @@
  "timezone": "Asia/Taipei",
  "tz_label": "台北",
  "currency": "TWD",
- "quote_delay_minutes": 0,
+ "quote_delay_minutes": 20,
  "trading_hours": "09:00–13:30",
  "demo": false,
- "mode": "intraday",
- "mode_label": "盤中暫定",
- "market_session": "open",
- "generated_at": "2026-12-14T06:15:04Z",
- "generated_at_local": "2026-12-14 14:15 台北",
- "generated_at_et": "2026-12-14 01:15 ET",
- "price_time": "13:30",
+ "mode": "close",
+ "mode_label": "收盤確認",
+ "market_session": "closed",
+ "generated_at": "2026-12-14T06:30:04Z",
+ "generated_at_local": "2026-12-14 14:30 台北",
+ "generated_at_et": "2026-12-14 01:30 ET",
+ "price_time": "收盤",
  "data_date": "2026-12-14",
- "stale_after_minutes": 40,
+ "stale_after_minutes": 1154,
  "benchmark": "0050",
  "benchmark_name": "元大台灣50",
  "benchmark_quote": {
@@ -54,18 +54,17 @@
   "gap": 15.0,
   "days": 3
  },
- "weakest_holding": "6446",
- "swaps": [
-  {
-   "in": "2395",
-   "out": "6446",
-   "gap": 22.2,
-   "streak": 3,
-   "need": 3,
-   "status": "provisional"
-  }
- ],
+ "weakest_holding": "2615",
+ "swaps": [],
  "portfolio_changes": [
+  {
+   "date": "2026-12-14",
+   "action": "swap",
+   "out": "6446",
+   "in": "2395",
+   "gap": 22.3,
+   "streak": 3
+  },
   {
    "date": "2026-12-04",
    "action": "swap",
@@ -239,6 +238,92 @@
  ],
  "holdings": [
   {
+   "ticker": "2395",
+   "name": "研華",
+   "yahoo": "2395.TW",
+   "theme": "電信與電腦",
+   "score": 80.1,
+   "components": {
+    "rs": 98.7,
+    "mf": 79.9,
+    "trend": 100.0,
+    "rebound": 40.0,
+    "risk": 54.5
+   },
+   "price": 676.0,
+   "prev_close": 649.0,
+   "chg_1d_pct": 4.16,
+   "above_sma20": true,
+   "above_sma50": true,
+   "limit": null,
+   "data_date": "2026-12-14",
+   "spark": [
+    620.0,
+    629.0,
+    596.0,
+    552.0,
+    583.0,
+    593.0,
+    612.0,
+    603.0,
+    608.0,
+    580.0,
+    564.0,
+    589.0,
+    554.0,
+    520.0,
+    536.0,
+    589.0,
+    555.0,
+    589.0,
+    601.0,
+    617.0,
+    618.0,
+    612.0,
+    638.0,
+    616.0,
+    605.0,
+    654.0,
+    673.0,
+    674.0,
+    649.0,
+    676.0
+   ],
+   "exit": {
+    "atr": 38.07,
+    "trail": 561.79,
+    "hi22": 676.0,
+    "sma50": 641.3
+   },
+   "bar": {
+    "t": "2026-12-14",
+    "o": 661.0,
+    "h": 710.0,
+    "l": 655.0,
+    "c": 676.0,
+    "v": 6050612
+   },
+   "extended": true,
+   "pullback_ok": false,
+   "entry_ok": false,
+   "score_prev": 79.8,
+   "score_chg": 0.3,
+   "reasons": [
+    "相對大盤強勢",
+    "資金流入",
+    "多頭排列",
+    "漲多等回檔"
+   ],
+   "alerts": [
+    "突破壓力區",
+    "爆量上漲"
+   ],
+   "signal": "strong",
+   "signal_label": "強勢續抱",
+   "weakest": false,
+   "source": "auto"
+  },
+  {
    "ticker": "2603",
    "name": "長榮",
    "yahoo": "2603.TW",
@@ -302,7 +387,7 @@
     "h": 254.0,
     "l": 247.0,
     "c": 251.5,
-    "v": 8344000
+    "v": 8438961
    },
    "extended": false,
    "pullback_ok": false,
@@ -325,7 +410,7 @@
    "name": "中華電",
    "yahoo": "2412.TW",
    "theme": "電信與電腦",
-   "score": 66.6,
+   "score": 66.7,
    "components": {
     "rs": 97.4,
     "mf": 29.7,
@@ -384,13 +469,13 @@
     "h": 171.0,
     "l": 168.5,
     "c": 169.0,
-    "v": 11606000
+    "v": 11756265
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 68.5,
-   "score_chg": -1.9,
+   "score_chg": -1.8,
    "reasons": [
     "相對大盤強勢",
     "資金流出",
@@ -468,7 +553,7 @@
     "h": 101.0,
     "l": 98.5,
     "c": 100.0,
-    "v": 9054000
+    "v": 9084129
    },
    "extended": false,
    "pullback_ok": false,
@@ -483,186 +568,11 @@
    "alerts": [],
    "signal": "hold",
    "signal_label": "續抱",
-   "weakest": false,
-   "source": "auto"
-  },
-  {
-   "ticker": "6446",
-   "name": "藥華藥",
-   "yahoo": "6446.TW",
-   "theme": "生技醫療",
-   "score": 57.9,
-   "components": {
-    "rs": 93.5,
-    "mf": 32.6,
-    "trend": 40.0,
-    "rebound": 55.0,
-    "risk": 45.7
-   },
-   "price": 1210.0,
-   "prev_close": 1285.0,
-   "chg_1d_pct": -5.84,
-   "above_sma20": false,
-   "above_sma50": false,
-   "limit": null,
-   "data_date": "2026-12-14",
-   "spark": [
-    1225.0,
-    1250.0,
-    1185.0,
-    1270.0,
-    1370.0,
-    1280.0,
-    1335.0,
-    1365.0,
-    1380.0,
-    1295.0,
-    1280.0,
-    1245.0,
-    1205.0,
-    1100.0,
-    1120.0,
-    1150.0,
-    1075.0,
-    1175.0,
-    1160.0,
-    1220.0,
-    1260.0,
-    1235.0,
-    1290.0,
-    1250.0,
-    1240.0,
-    1315.0,
-    1280.0,
-    1325.0,
-    1285.0,
-    1210.0
-   ],
-   "exit": {
-    "atr": 75.71,
-    "trail": 1152.86,
-    "hi22": 1380.0,
-    "sma50": 1222.6
-   },
-   "bar": {
-    "t": "2026-12-14",
-    "o": 1310.0,
-    "h": 1330.0,
-    "l": 1210.0,
-    "c": 1210.0,
-    "v": 2589000
-   },
-   "extended": false,
-   "pullback_ok": false,
-   "entry_ok": false,
-   "score_prev": 66.2,
-   "score_chg": -8.3,
-   "reasons": [
-    "相對大盤強勢",
-    "資金流出",
-    "跌破 50 日線"
-   ],
-   "alerts": [
-    "跌破支撐區"
-   ],
-   "signal": "hold",
-   "signal_label": "續抱",
    "weakest": true,
    "source": "auto"
   }
  ],
  "candidates": [
-  {
-   "ticker": "2395",
-   "name": "研華",
-   "yahoo": "2395.TW",
-   "theme": "電信與電腦",
-   "score": 80.1,
-   "components": {
-    "rs": 98.7,
-    "mf": 79.8,
-    "trend": 100.0,
-    "rebound": 40.0,
-    "risk": 54.5
-   },
-   "price": 676.0,
-   "prev_close": 649.0,
-   "chg_1d_pct": 4.16,
-   "above_sma20": true,
-   "above_sma50": true,
-   "limit": null,
-   "data_date": "2026-12-14",
-   "spark": [
-    620.0,
-    629.0,
-    596.0,
-    552.0,
-    583.0,
-    593.0,
-    612.0,
-    603.0,
-    608.0,
-    580.0,
-    564.0,
-    589.0,
-    554.0,
-    520.0,
-    536.0,
-    589.0,
-    555.0,
-    589.0,
-    601.0,
-    617.0,
-    618.0,
-    612.0,
-    638.0,
-    616.0,
-    605.0,
-    654.0,
-    673.0,
-    674.0,
-    649.0,
-    676.0
-   ],
-   "exit": {
-    "atr": 38.07,
-    "trail": 561.79,
-    "hi22": 676.0,
-    "sma50": 641.3
-   },
-   "bar": {
-    "t": "2026-12-14",
-    "o": 661.0,
-    "h": 710.0,
-    "l": 655.0,
-    "c": 676.0,
-    "v": 5887000
-   },
-   "extended": true,
-   "pullback_ok": false,
-   "entry_ok": false,
-   "score_prev": 79.8,
-   "score_chg": 0.3,
-   "reasons": [
-    "相對大盤強勢",
-    "資金流入",
-    "多頭排列",
-    "漲多等回檔"
-   ],
-   "alerts": [
-    "突破壓力區",
-    "爆量上漲"
-   ],
-   "signal": "swap_in",
-   "signal_label": "換股候選",
-   "swap": {
-    "status": "provisional",
-    "streak": 3,
-    "need": 3,
-    "gap": 22.2,
-    "out": "6446"
-   }
-  },
   {
    "ticker": "2207",
    "name": "和泰車",
@@ -727,7 +637,7 @@
     "h": 549.0,
     "l": 536.0,
     "c": 537.0,
-    "v": 341000
+    "v": 351026
    },
    "extended": false,
    "pullback_ok": false,
@@ -741,13 +651,7 @@
    "alerts": [],
    "signal": "buy",
    "signal_label": "可進場",
-   "swap": {
-    "status": "building",
-    "streak": 2,
-    "need": 3,
-    "gap": 17.2,
-    "out": "6446"
-   }
+   "swap": null
   },
   {
    "ticker": "3529",
@@ -813,7 +717,7 @@
     "h": 3400.0,
     "l": 3160.0,
     "c": 3400.0,
-    "v": 1154000
+    "v": 1312554
    },
    "extended": true,
    "pullback_ok": false,
@@ -897,7 +801,7 @@
     "h": 131.5,
     "l": 128.0,
     "c": 130.0,
-    "v": 9344000
+    "v": 9390093
    },
    "extended": false,
    "pullback_ok": true,
@@ -981,7 +885,7 @@
     "h": 79.6,
     "l": 77.7,
     "c": 78.5,
-    "v": 8377000
+    "v": 8432367
    },
    "extended": false,
    "pullback_ok": true,
@@ -1006,7 +910,7 @@
    "score": 67.8,
    "components": {
     "rs": 88.3,
-    "mf": 55.0,
+    "mf": 55.1,
     "trend": 60.0,
     "rebound": 55.0,
     "risk": 27.4
@@ -1062,7 +966,7 @@
     "h": 57.1,
     "l": 55.4,
     "c": 57.0,
-    "v": 10078000
+    "v": 10152425
    },
    "extended": false,
    "pullback_ok": false,
@@ -1085,10 +989,10 @@
    "name": "世芯-KY",
    "yahoo": "3661.TW",
    "theme": "半導體",
-   "score": 63.9,
+   "score": 64.0,
    "components": {
     "rs": 85.7,
-    "mf": 48.2,
+    "mf": 48.5,
     "trend": 80.0,
     "rebound": 55.0,
     "risk": 80.7
@@ -1144,13 +1048,13 @@
     "h": 4140.0,
     "l": 3850.0,
     "c": 4040.0,
-    "v": 3678000
+    "v": 3912956
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 52.4,
-   "score_chg": 11.5,
+   "score_chg": 11.6,
    "reasons": [
     "相對大盤強勢",
     "多頭排列",
@@ -1161,6 +1065,89 @@
    ],
    "signal": "watch",
    "signal_label": "觀察",
+   "swap": null
+  },
+  {
+   "ticker": "6446",
+   "name": "藥華藥",
+   "yahoo": "6446.TW",
+   "theme": "生技醫療",
+   "score": 57.8,
+   "components": {
+    "rs": 93.5,
+    "mf": 32.3,
+    "trend": 40.0,
+    "rebound": 55.0,
+    "risk": 45.7
+   },
+   "price": 1210.0,
+   "prev_close": 1285.0,
+   "chg_1d_pct": -5.84,
+   "above_sma20": false,
+   "above_sma50": false,
+   "limit": null,
+   "data_date": "2026-12-14",
+   "spark": [
+    1225.0,
+    1250.0,
+    1185.0,
+    1270.0,
+    1370.0,
+    1280.0,
+    1335.0,
+    1365.0,
+    1380.0,
+    1295.0,
+    1280.0,
+    1245.0,
+    1205.0,
+    1100.0,
+    1120.0,
+    1150.0,
+    1075.0,
+    1175.0,
+    1160.0,
+    1220.0,
+    1260.0,
+    1235.0,
+    1290.0,
+    1250.0,
+    1240.0,
+    1315.0,
+    1280.0,
+    1325.0,
+    1285.0,
+    1210.0
+   ],
+   "exit": {
+    "atr": 75.71,
+    "trail": 1152.86,
+    "hi22": 1380.0,
+    "sma50": 1222.6
+   },
+   "bar": {
+    "t": "2026-12-14",
+    "o": 1310.0,
+    "h": 1330.0,
+    "l": 1210.0,
+    "c": 1210.0,
+    "v": 2724056
+   },
+   "extended": false,
+   "pullback_ok": false,
+   "entry_ok": false,
+   "score_prev": 66.2,
+   "score_chg": -8.4,
+   "reasons": [
+    "相對大盤強勢",
+    "資金流出",
+    "跌破 50 日線"
+   ],
+   "alerts": [
+    "跌破支撐區"
+   ],
+   "signal": "none",
+   "signal_label": "未達標",
    "swap": null
   },
   {
@@ -1227,7 +1214,7 @@
     "h": 41.85,
     "l": 40.1,
     "c": 41.75,
-    "v": 14058000
+    "v": 14171443
    },
    "extended": false,
    "pullback_ok": false,
@@ -1309,7 +1296,7 @@
     "h": 37.45,
     "l": 36.0,
     "c": 36.8,
-    "v": 22336000
+    "v": 22505577
    },
    "extended": false,
    "pullback_ok": false,
@@ -1334,7 +1321,7 @@
    "score": 57.4,
    "components": {
     "rs": 75.3,
-    "mf": 27.4,
+    "mf": 27.5,
     "trend": 80.0,
     "rebound": 40.0,
     "risk": 40.4
@@ -1390,7 +1377,7 @@
     "h": 60.2,
     "l": 58.4,
     "c": 59.0,
-    "v": 841000
+    "v": 847578
    },
    "extended": false,
    "pullback_ok": false,
@@ -1414,7 +1401,7 @@
    "name": "聯詠",
    "yahoo": "3034.TW",
    "theme": "半導體",
-   "score": 57.0,
+   "score": 57.1,
    "components": {
     "rs": 62.3,
     "mf": 72.9,
@@ -1473,13 +1460,13 @@
     "h": 444.0,
     "l": 429.5,
     "c": 438.5,
-    "v": 1622000
+    "v": 1655549
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 50.7,
-   "score_chg": 6.3,
+   "score_chg": 6.4,
    "reasons": [
     "資金流入",
     "空頭排列",
@@ -1496,7 +1483,7 @@
    "name": "統一超",
    "yahoo": "2912.TW",
    "theme": "民生消費",
-   "score": 56.0,
+   "score": 56.1,
    "components": {
     "rs": 70.1,
     "mf": 53.3,
@@ -1555,13 +1542,13 @@
     "h": 206.0,
     "l": 203.0,
     "c": 204.5,
-    "v": 1254000
+    "v": 1270228
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 49.7,
-   "score_chg": 6.3,
+   "score_chg": 6.4,
    "reasons": [
     "相對大盤強勢",
     "空頭排列",
@@ -1637,7 +1624,7 @@
     "h": 6020.0,
     "l": 5620.0,
     "c": 5985.0,
-    "v": 3038000
+    "v": 3109693
    },
    "extended": false,
    "pullback_ok": false,
@@ -1662,7 +1649,7 @@
    "score": 55.4,
    "components": {
     "rs": 84.4,
-    "mf": 18.7,
+    "mf": 18.8,
     "trend": 20.0,
     "rebound": 85.0,
     "risk": 13.6
@@ -1718,7 +1705,7 @@
     "h": 24.6,
     "l": 24.35,
     "c": 24.55,
-    "v": 5117000
+    "v": 5132346
    },
    "extended": false,
    "pullback_ok": false,
@@ -1742,10 +1729,10 @@
    "name": "智邦",
    "yahoo": "2345.TW",
    "theme": "光通訊",
-   "score": 54.0,
+   "score": 54.1,
    "components": {
     "rs": 64.9,
-    "mf": 62.5,
+    "mf": 62.6,
     "trend": 40.0,
     "rebound": 63.9,
     "risk": 86.6
@@ -1801,13 +1788,13 @@
     "h": 1685.0,
     "l": 1565.0,
     "c": 1655.0,
-    "v": 6338000
+    "v": 6513400
    },
    "extended": true,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 38.7,
-   "score_chg": 15.3,
+   "score_chg": 15.4,
    "reasons": [
     "拉回止跌",
     "波動大",
@@ -1827,7 +1814,7 @@
    "score": 53.6,
    "components": {
     "rs": 46.8,
-    "mf": 89.8,
+    "mf": 89.9,
     "trend": 20.0,
     "rebound": 73.7,
     "risk": 79.3
@@ -1883,7 +1870,7 @@
     "h": 141.5,
     "l": 128.0,
     "c": 139.0,
-    "v": 8659000
+    "v": 8758907
    },
    "extended": true,
    "pullback_ok": false,
@@ -1913,7 +1900,7 @@
    "score": 53.2,
    "components": {
     "rs": 77.9,
-    "mf": 19.3,
+    "mf": 19.4,
     "trend": 40.0,
     "rebound": 70.0,
     "risk": 34.7
@@ -1969,7 +1956,7 @@
     "h": 47.75,
     "l": 46.8,
     "c": 47.1,
-    "v": 18419000
+    "v": 18531764
    },
    "extended": false,
    "pullback_ok": false,
@@ -2051,7 +2038,7 @@
     "h": 668.0,
     "l": 640.0,
     "c": 657.0,
-    "v": 4673000
+    "v": 4708985
    },
    "extended": false,
    "pullback_ok": false,
@@ -2133,7 +2120,7 @@
     "h": 25.7,
     "l": 25.15,
     "c": 25.35,
-    "v": 13813000
+    "v": 13919454
    },
    "extended": false,
    "pullback_ok": false,
@@ -2214,7 +2201,7 @@
     "h": 25.1,
     "l": 24.6,
     "c": 24.8,
-    "v": 15658000
+    "v": 15793351
    },
    "extended": false,
    "pullback_ok": false,
@@ -2295,7 +2282,7 @@
     "h": 48.7,
     "l": 46.95,
     "c": 47.4,
-    "v": 216000
+    "v": 217400
    },
    "extended": false,
    "pullback_ok": false,
@@ -2318,7 +2305,7 @@
    "score": 51.7,
    "components": {
     "rs": 72.7,
-    "mf": 69.7,
+    "mf": 69.4,
     "trend": 20.0,
     "rebound": 46.7,
     "risk": 85.3
@@ -2374,7 +2361,7 @@
     "h": 1505.0,
     "l": 1370.0,
     "c": 1380.0,
-    "v": 2097000
+    "v": 2171634
    },
    "extended": false,
    "pullback_ok": false,
@@ -2459,7 +2446,7 @@
     "h": 214.0,
     "l": 202.5,
     "c": 204.5,
-    "v": 19816000
+    "v": 20004506
    },
    "extended": false,
    "pullback_ok": false,
@@ -2541,7 +2528,7 @@
     "h": 36.45,
     "l": 35.35,
     "c": 35.5,
-    "v": 19123000
+    "v": 19209122
    },
    "extended": false,
    "pullback_ok": false,
@@ -2563,10 +2550,10 @@
    "name": "台積電",
    "yahoo": "2330.TW",
    "theme": "半導體",
-   "score": 48.1,
+   "score": 48.2,
    "components": {
     "rs": 59.7,
-    "mf": 38.6,
+    "mf": 38.7,
     "trend": 20.0,
     "rebound": 68.8,
     "risk": 37.5
@@ -2622,13 +2609,13 @@
     "h": 2080.0,
     "l": 2030.0,
     "c": 2050.0,
-    "v": 26699000
+    "v": 27930642
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 39.3,
-   "score_chg": 8.8,
+   "score_chg": 8.9,
    "reasons": [
     "空頭排列",
     "拉回止跌",
@@ -2705,7 +2692,7 @@
     "h": 42.35,
     "l": 40.3,
     "c": 41.05,
-    "v": 1412000
+    "v": 1424215
    },
    "extended": false,
    "pullback_ok": false,
@@ -2786,7 +2773,7 @@
     "h": 755.0,
     "l": 725.0,
     "c": 742.0,
-    "v": 3342000
+    "v": 3389961
    },
    "extended": false,
    "pullback_ok": false,
@@ -2868,7 +2855,7 @@
     "h": 268.0,
     "l": 261.0,
     "c": 265.0,
-    "v": 6776000
+    "v": 6882287
    },
    "extended": false,
    "pullback_ok": false,
@@ -2951,7 +2938,7 @@
     "h": 38.9,
     "l": 38.0,
     "c": 38.25,
-    "v": 30942000
+    "v": 31149088
    },
    "extended": false,
    "pullback_ok": false,
@@ -3031,7 +3018,7 @@
     "h": 94.5,
     "l": 92.6,
     "c": 93.5,
-    "v": 15006000
+    "v": 15095166
    },
    "extended": false,
    "pullback_ok": false,
@@ -3113,7 +3100,7 @@
     "h": 58.2,
     "l": 56.0,
     "c": 56.1,
-    "v": 23153000
+    "v": 23253545
    },
    "extended": false,
    "pullback_ok": false,
@@ -3139,7 +3126,7 @@
    "score": 42.3,
    "components": {
     "rs": 61.0,
-    "mf": 32.1,
+    "mf": 32.0,
     "trend": 20.0,
     "rebound": 37.4,
     "risk": 36.5
@@ -3195,7 +3182,7 @@
     "h": 60.5,
     "l": 57.5,
     "c": 58.0,
-    "v": 18449000
+    "v": 18793571
    },
    "extended": false,
    "pullback_ok": false,
@@ -3210,6 +3197,88 @@
    "alerts": [
     "跌破支撐區"
    ],
+   "signal": "none",
+   "signal_label": "未達標",
+   "swap": null
+  },
+  {
+   "ticker": "2881",
+   "name": "富邦金",
+   "yahoo": "2881.TW",
+   "theme": "金融",
+   "score": 42.1,
+   "components": {
+    "rs": 51.9,
+    "mf": 26.1,
+    "trend": 20.0,
+    "rebound": 70.0,
+    "risk": 45.6
+   },
+   "price": 120.5,
+   "prev_close": 118.5,
+   "chg_1d_pct": 1.69,
+   "above_sma20": false,
+   "above_sma50": false,
+   "limit": null,
+   "data_date": "2026-12-14",
+   "spark": [
+    154.0,
+    154.5,
+    155.5,
+    148.0,
+    153.5,
+    153.0,
+    159.5,
+    159.0,
+    161.5,
+    152.0,
+    150.5,
+    149.0,
+    148.0,
+    136.5,
+    130.5,
+    143.5,
+    132.5,
+    138.5,
+    140.0,
+    141.0,
+    140.5,
+    138.0,
+    136.0,
+    130.5,
+    125.5,
+    125.5,
+    123.0,
+    123.0,
+    118.5,
+    120.5
+   ],
+   "exit": {
+    "atr": 5.25,
+    "trail": 145.75,
+    "hi22": 161.5,
+    "sma50": 148.01
+   },
+   "bar": {
+    "t": "2026-12-14",
+    "o": 120.5,
+    "h": 121.5,
+    "l": 118.0,
+    "c": 120.5,
+    "v": 24904155
+   },
+   "extended": false,
+   "pullback_ok": false,
+   "entry_ok": false,
+   "score_prev": 33.6,
+   "score_chg": 8.5,
+   "reasons": [
+    "資金流出",
+    "空頭排列",
+    "拉回止跌",
+    "跌破 50 日線"
+   ],
+   "alerts": [],
    "signal": "none",
    "signal_label": "未達標",
    "swap": null
@@ -3278,7 +3347,7 @@
     "h": 201.0,
     "l": 183.5,
     "c": 183.5,
-    "v": 50017000
+    "v": 51102925
    },
    "extended": false,
    "pullback_ok": false,
@@ -3300,88 +3369,6 @@
    "swap": null
   },
   {
-   "ticker": "2881",
-   "name": "富邦金",
-   "yahoo": "2881.TW",
-   "theme": "金融",
-   "score": 42.0,
-   "components": {
-    "rs": 51.9,
-    "mf": 26.1,
-    "trend": 20.0,
-    "rebound": 70.0,
-    "risk": 45.6
-   },
-   "price": 120.5,
-   "prev_close": 118.5,
-   "chg_1d_pct": 1.69,
-   "above_sma20": false,
-   "above_sma50": false,
-   "limit": null,
-   "data_date": "2026-12-14",
-   "spark": [
-    154.0,
-    154.5,
-    155.5,
-    148.0,
-    153.5,
-    153.0,
-    159.5,
-    159.0,
-    161.5,
-    152.0,
-    150.5,
-    149.0,
-    148.0,
-    136.5,
-    130.5,
-    143.5,
-    132.5,
-    138.5,
-    140.0,
-    141.0,
-    140.5,
-    138.0,
-    136.0,
-    130.5,
-    125.5,
-    125.5,
-    123.0,
-    123.0,
-    118.5,
-    120.5
-   ],
-   "exit": {
-    "atr": 5.25,
-    "trail": 145.75,
-    "hi22": 161.5,
-    "sma50": 148.01
-   },
-   "bar": {
-    "t": "2026-12-14",
-    "o": 120.5,
-    "h": 121.5,
-    "l": 118.0,
-    "c": 120.5,
-    "v": 24731000
-   },
-   "extended": false,
-   "pullback_ok": false,
-   "entry_ok": false,
-   "score_prev": 33.6,
-   "score_chg": 8.4,
-   "reasons": [
-    "資金流出",
-    "空頭排列",
-    "拉回止跌",
-    "跌破 50 日線"
-   ],
-   "alerts": [],
-   "signal": "none",
-   "signal_label": "未達標",
-   "swap": null
-  },
-  {
    "ticker": "2317",
    "name": "鴻海",
    "yahoo": "2317.TW",
@@ -3389,7 +3376,7 @@
    "score": 41.9,
    "components": {
     "rs": 49.4,
-    "mf": 32.1,
+    "mf": 32.2,
     "trend": 0.0,
     "rebound": 85.0,
     "risk": 36.9
@@ -3445,7 +3432,7 @@
     "h": 211.0,
     "l": 206.5,
     "c": 209.0,
-    "v": 22752000
+    "v": 23165286
    },
    "extended": false,
    "pullback_ok": false,
@@ -3473,7 +3460,7 @@
    "score": 39.9,
    "components": {
     "rs": 58.4,
-    "mf": 36.1,
+    "mf": 36.0,
     "trend": 20.0,
     "rebound": 27.0,
     "risk": 47.2
@@ -3529,7 +3516,7 @@
     "h": 152.5,
     "l": 145.0,
     "c": 146.5,
-    "v": 24037000
+    "v": 24344773
    },
    "extended": false,
    "pullback_ok": false,
@@ -3609,7 +3596,7 @@
     "h": 520.0,
     "l": 499.5,
     "c": 504.0,
-    "v": 16859000
+    "v": 17138039
    },
    "extended": false,
    "pullback_ok": false,
@@ -3634,7 +3621,7 @@
    "score": 38.6,
    "components": {
     "rs": 42.9,
-    "mf": 54.8,
+    "mf": 54.9,
     "trend": 0.0,
     "rebound": 48.2,
     "risk": 52.2
@@ -3690,7 +3677,7 @@
     "h": 159.5,
     "l": 154.5,
     "c": 158.0,
-    "v": 527000
+    "v": 538633
    },
    "extended": false,
    "pullback_ok": false,
@@ -3721,7 +3708,7 @@
    },
    "price": 17.1,
    "prev_close": 17.1,
-   "chg_1d_pct": -0.0,
+   "chg_1d_pct": 0.0,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -3770,7 +3757,7 @@
     "h": 17.35,
     "l": 17.05,
     "c": 17.1,
-    "v": 23725000
+    "v": 23815422
    },
    "extended": false,
    "pullback_ok": false,
@@ -3795,7 +3782,7 @@
    "score": 35.7,
    "components": {
     "rs": 37.7,
-    "mf": 32.6,
+    "mf": 32.5,
     "trend": 20.0,
     "rebound": 58.5,
     "risk": 65.6
@@ -3851,7 +3838,7 @@
     "h": 319.0,
     "l": 300.5,
     "c": 311.5,
-    "v": 1211000
+    "v": 1240499
    },
    "extended": false,
    "pullback_ok": false,
@@ -3932,7 +3919,7 @@
     "h": 57.8,
     "l": 56.0,
     "c": 57.2,
-    "v": 53374000
+    "v": 53800918
    },
    "extended": false,
    "pullback_ok": false,
@@ -3960,7 +3947,7 @@
    "score": 34.4,
    "components": {
     "rs": 53.2,
-    "mf": 26.9,
+    "mf": 26.8,
     "trend": 0.0,
     "rebound": 38.1,
     "risk": 40.1
@@ -4016,7 +4003,7 @@
     "h": 136.0,
     "l": 131.0,
     "c": 134.0,
-    "v": 1227000
+    "v": 1258479
    },
    "extended": false,
    "pullback_ok": false,
@@ -4041,7 +4028,7 @@
    "score": 32.4,
    "components": {
     "rs": 27.3,
-    "mf": 69.3,
+    "mf": 69.5,
     "trend": 20.0,
     "rebound": 15.0,
     "risk": 93.8
@@ -4097,7 +4084,7 @@
     "h": 11270.0,
     "l": 10470.0,
     "c": 11025.0,
-    "v": 276000
+    "v": 294627
    },
    "extended": false,
    "pullback_ok": false,
@@ -4180,7 +4167,7 @@
     "h": 56.1,
     "l": 54.4,
     "c": 54.4,
-    "v": 920000
+    "v": 928477
    },
    "extended": false,
    "pullback_ok": false,
@@ -4205,7 +4192,7 @@
    "score": 30.9,
    "components": {
     "rs": 41.6,
-    "mf": 34.7,
+    "mf": 34.8,
     "trend": 20.0,
     "rebound": 30.0,
     "risk": 87.4
@@ -4261,7 +4248,7 @@
     "h": 2415.0,
     "l": 2275.0,
     "c": 2335.0,
-    "v": 2955000
+    "v": 3046918
    },
    "extended": false,
    "pullback_ok": false,
@@ -4345,7 +4332,7 @@
     "h": 633.0,
     "l": 598.0,
     "c": 605.0,
-    "v": 27406000
+    "v": 27786465
    },
    "extended": false,
    "pullback_ok": false,
@@ -4427,7 +4414,7 @@
     "h": 28.5,
     "l": 27.9,
     "c": 27.9,
-    "v": 34018000
+    "v": 34148954
    },
    "extended": false,
    "pullback_ok": false,
@@ -4452,7 +4439,7 @@
    "score": 30.3,
    "components": {
     "rs": 35.1,
-    "mf": 57.5,
+    "mf": 57.6,
     "trend": 0.0,
     "rebound": 20.5,
     "risk": 77.0
@@ -4508,7 +4495,7 @@
     "h": 496.0,
     "l": 472.0,
     "c": 485.5,
-    "v": 1001000
+    "v": 1039115
    },
    "extended": false,
    "pullback_ok": false,
@@ -4530,7 +4517,7 @@
    "name": "世界先進",
    "yahoo": "5347.TWO",
    "theme": "半導體",
-   "score": 27.7,
+   "score": 27.6,
    "components": {
     "rs": 28.6,
     "mf": 63.8,
@@ -4589,13 +4576,13 @@
     "h": 117.0,
     "l": 110.5,
     "c": 111.0,
-    "v": 10399000
+    "v": 10450229
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 31.4,
-   "score_chg": -3.7,
+   "score_chg": -3.8,
    "reasons": [
     "相對大盤弱勢",
     "空頭排列",
@@ -4611,10 +4598,10 @@
    "name": "台光電",
    "yahoo": "2383.TW",
    "theme": "AI伺服器",
-   "score": 25.8,
+   "score": 25.9,
    "components": {
     "rs": 31.2,
-    "mf": 64.5,
+    "mf": 64.6,
     "trend": 0.0,
     "rebound": 0.0,
     "risk": 96.4
@@ -4670,13 +4657,13 @@
     "h": 3730.0,
     "l": 3595.0,
     "c": 3660.0,
-    "v": 3322000
+    "v": 3462601
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 24.1,
-   "score_chg": 1.7,
+   "score_chg": 1.8,
    "reasons": [
     "空頭排列",
     "波動大",
@@ -4751,7 +4738,7 @@
     "h": 1435.0,
     "l": 1390.0,
     "c": 1395.0,
-    "v": 1898000
+    "v": 1981104
    },
    "extended": false,
    "pullback_ok": false,
@@ -4832,7 +4819,7 @@
     "h": 850.0,
     "l": 798.0,
     "c": 808.0,
-    "v": 4422000
+    "v": 4473421
    },
    "extended": false,
    "pullback_ok": false,
@@ -4916,7 +4903,7 @@
     "h": 40.5,
     "l": 39.45,
     "c": 39.45,
-    "v": 9076000
+    "v": 9125681
    },
    "extended": false,
    "pullback_ok": false,
@@ -4941,7 +4928,7 @@
    "score": 22.8,
    "components": {
     "rs": 19.5,
-    "mf": 50.0,
+    "mf": 49.9,
     "trend": 20.0,
     "rebound": 0.0,
     "risk": 95.3
@@ -4997,7 +4984,7 @@
     "h": 6175.0,
     "l": 5770.0,
     "c": 5830.0,
-    "v": 752000
+    "v": 772647
    },
    "extended": false,
    "pullback_ok": false,
@@ -5079,7 +5066,7 @@
     "h": 28.4,
     "l": 27.45,
     "c": 27.55,
-    "v": 7774000
+    "v": 7811192
    },
    "extended": false,
    "pullback_ok": false,
@@ -5104,7 +5091,7 @@
    "score": 21.9,
    "components": {
     "rs": 40.3,
-    "mf": 12.2,
+    "mf": 12.1,
     "trend": 20.0,
     "rebound": 0.7,
     "risk": 73.5
@@ -5160,7 +5147,7 @@
     "h": 3635.0,
     "l": 3450.0,
     "c": 3450.0,
-    "v": 8394000
+    "v": 8964068
    },
    "extended": false,
    "pullback_ok": false,
@@ -5186,7 +5173,7 @@
    "score": 21.3,
    "components": {
     "rs": 24.7,
-    "mf": 37.5,
+    "mf": 37.4,
     "trend": 20.0,
     "rebound": 0.0,
     "risk": 94.3
@@ -5242,7 +5229,7 @@
     "h": 313.5,
     "l": 283.5,
     "c": 286.5,
-    "v": 39984000
+    "v": 40597816
    },
    "extended": false,
    "pullback_ok": false,
@@ -5268,7 +5255,7 @@
    "score": 20.2,
    "components": {
     "rs": 33.8,
-    "mf": 27.6,
+    "mf": 27.5,
     "trend": 0.0,
     "rebound": 6.7,
     "risk": 78.1
@@ -5324,7 +5311,7 @@
     "h": 1580.0,
     "l": 1480.0,
     "c": 1495.0,
-    "v": 2722000
+    "v": 2865705
    },
    "extended": false,
    "pullback_ok": false,
@@ -5350,7 +5337,7 @@
    "score": 20.2,
    "components": {
     "rs": 26.0,
-    "mf": 32.2,
+    "mf": 32.1,
     "trend": 0.0,
     "rebound": 5.7,
     "risk": 65.0
@@ -5406,7 +5393,7 @@
     "h": 73.3,
     "l": 70.2,
     "c": 70.5,
-    "v": 357000
+    "v": 366594
    },
    "extended": false,
    "pullback_ok": false,
@@ -5432,7 +5419,7 @@
    "score": 18.5,
    "components": {
     "rs": 5.2,
-    "mf": 67.7,
+    "mf": 67.6,
     "trend": 0.0,
     "rebound": 0.0,
     "risk": 99.4
@@ -5488,7 +5475,7 @@
     "h": 382.5,
     "l": 342.5,
     "c": 346.5,
-    "v": 4187000
+    "v": 4263912
    },
    "extended": false,
    "pullback_ok": false,
@@ -5571,7 +5558,7 @@
     "h": 297.5,
     "l": 267.5,
     "c": 267.5,
-    "v": 10767000
+    "v": 10950466
    },
    "extended": false,
    "pullback_ok": false,
@@ -5598,7 +5585,7 @@
    "score": 17.7,
    "components": {
     "rs": 13.0,
-    "mf": 55.4,
+    "mf": 55.2,
     "trend": 0.0,
     "rebound": 0.0,
     "risk": 100.0
@@ -5654,7 +5641,7 @@
     "h": 1535.0,
     "l": 1400.0,
     "c": 1420.0,
-    "v": 3831000
+    "v": 3923801
    },
    "extended": false,
    "pullback_ok": false,
@@ -5682,7 +5669,7 @@
    "score": 16.4,
    "components": {
     "rs": 18.2,
-    "mf": 36.5,
+    "mf": 36.4,
     "trend": 0.0,
     "rebound": 0.0,
     "risk": 82.1
@@ -5738,7 +5725,7 @@
     "h": 86.4,
     "l": 81.5,
     "c": 82.5,
-    "v": 75619000
+    "v": 76432018
    },
    "extended": false,
    "pullback_ok": false,
@@ -5764,7 +5751,7 @@
    "score": 15.1,
    "components": {
     "rs": 6.5,
-    "mf": 49.4,
+    "mf": 49.3,
     "trend": 0.0,
     "rebound": 0.0,
     "risk": 91.6
@@ -5820,7 +5807,7 @@
     "h": 267.0,
     "l": 247.0,
     "c": 249.5,
-    "v": 2862000
+    "v": 2922276
    },
    "extended": false,
    "pullback_ok": false,
@@ -5846,7 +5833,7 @@
    "score": 15.1,
    "components": {
     "rs": 1.3,
-    "mf": 28.5,
+    "mf": 28.6,
     "trend": 0.0,
     "rebound": 45.0,
     "risk": 91.5
@@ -5902,7 +5889,7 @@
     "h": 1.85,
     "l": 1.8,
     "c": 1.85,
-    "v": 1126000
+    "v": 1151235
    },
    "extended": false,
    "pullback_ok": false,
@@ -5922,88 +5909,6 @@
    "swap": null
   },
   {
-   "ticker": "6515",
-   "name": "穎崴",
-   "yahoo": "6515.TW",
-   "theme": "半導體",
-   "score": 14.1,
-   "components": {
-    "rs": 3.9,
-    "mf": 51.6,
-    "trend": 0.0,
-    "rebound": 0.0,
-    "risk": 99.9
-   },
-   "price": 3080.0,
-   "prev_close": 3175.0,
-   "chg_1d_pct": -2.99,
-   "above_sma20": false,
-   "above_sma50": false,
-   "limit": null,
-   "data_date": "2026-12-14",
-   "spark": [
-    4075.0,
-    4020.0,
-    3620.0,
-    3295.0,
-    3495.0,
-    3720.0,
-    4090.0,
-    3975.0,
-    4115.0,
-    3705.0,
-    3445.0,
-    3560.0,
-    3205.0,
-    2885.0,
-    2930.0,
-    3220.0,
-    3015.0,
-    3315.0,
-    3290.0,
-    3615.0,
-    3975.0,
-    3645.0,
-    4005.0,
-    3905.0,
-    3515.0,
-    3485.0,
-    3415.0,
-    3525.0,
-    3175.0,
-    3080.0
-   ],
-   "exit": {
-    "atr": 323.93,
-    "trail": 3143.21,
-    "hi22": 4115.0,
-    "sma50": 4230.1
-   },
-   "bar": {
-    "t": "2026-12-14",
-    "o": 3175.0,
-    "h": 3220.0,
-    "l": 3045.0,
-    "c": 3080.0,
-    "v": 380000
-   },
-   "extended": false,
-   "pullback_ok": false,
-   "entry_ok": false,
-   "score_prev": 13.0,
-   "score_chg": 1.1,
-   "reasons": [
-    "相對大盤弱勢",
-    "空頭排列",
-    "波動大",
-    "跌破 50 日線"
-   ],
-   "alerts": [],
-   "signal": "none",
-   "signal_label": "未達標",
-   "swap": null
-  },
-  {
    "ticker": "2308",
    "name": "台達電",
    "yahoo": "2308.TW",
@@ -6011,7 +5916,7 @@
    "score": 14.1,
    "components": {
     "rs": 11.7,
-    "mf": 37.9,
+    "mf": 37.8,
     "trend": 0.0,
     "rebound": 0.0,
     "risk": 88.5
@@ -6067,13 +5972,95 @@
     "h": 999.0,
     "l": 931.0,
     "c": 940.0,
-    "v": 12392000
+    "v": 13018687
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 12.3,
    "score_chg": 1.8,
+   "reasons": [
+    "相對大盤弱勢",
+    "空頭排列",
+    "波動大",
+    "跌破 50 日線"
+   ],
+   "alerts": [],
+   "signal": "none",
+   "signal_label": "未達標",
+   "swap": null
+  },
+  {
+   "ticker": "6515",
+   "name": "穎崴",
+   "yahoo": "6515.TW",
+   "theme": "半導體",
+   "score": 14.0,
+   "components": {
+    "rs": 3.9,
+    "mf": 51.5,
+    "trend": 0.0,
+    "rebound": 0.0,
+    "risk": 99.9
+   },
+   "price": 3080.0,
+   "prev_close": 3175.0,
+   "chg_1d_pct": -2.99,
+   "above_sma20": false,
+   "above_sma50": false,
+   "limit": null,
+   "data_date": "2026-12-14",
+   "spark": [
+    4075.0,
+    4020.0,
+    3620.0,
+    3295.0,
+    3495.0,
+    3720.0,
+    4090.0,
+    3975.0,
+    4115.0,
+    3705.0,
+    3445.0,
+    3560.0,
+    3205.0,
+    2885.0,
+    2930.0,
+    3220.0,
+    3015.0,
+    3315.0,
+    3290.0,
+    3615.0,
+    3975.0,
+    3645.0,
+    4005.0,
+    3905.0,
+    3515.0,
+    3485.0,
+    3415.0,
+    3525.0,
+    3175.0,
+    3080.0
+   ],
+   "exit": {
+    "atr": 323.93,
+    "trail": 3143.21,
+    "hi22": 4115.0,
+    "sma50": 4230.1
+   },
+   "bar": {
+    "t": "2026-12-14",
+    "o": 3175.0,
+    "h": 3220.0,
+    "l": 3045.0,
+    "c": 3080.0,
+    "v": 397432
+   },
+   "extended": false,
+   "pullback_ok": false,
+   "entry_ok": false,
+   "score_prev": 13.0,
+   "score_chg": 1.0,
    "reasons": [
     "相對大盤弱勢",
     "空頭排列",
@@ -6093,7 +6080,7 @@
    "score": 13.1,
    "components": {
     "rs": 14.3,
-    "mf": 33.4,
+    "mf": 33.3,
     "trend": 0.0,
     "rebound": 0.0,
     "risk": 95.4
@@ -6149,7 +6136,7 @@
     "h": 531.0,
     "l": 489.0,
     "c": 491.0,
-    "v": 6178000
+    "v": 6339426
    },
    "extended": false,
    "pullback_ok": false,
@@ -6176,7 +6163,7 @@
    "score": 12.7,
    "components": {
     "rs": 10.4,
-    "mf": 38.5,
+    "mf": 38.4,
     "trend": 0.0,
     "rebound": 0.0,
     "risk": 100.0
@@ -6232,7 +6219,7 @@
     "h": 652.0,
     "l": 596.0,
     "c": 640.0,
-    "v": 18823000
+    "v": 19251041
    },
    "extended": false,
    "pullback_ok": false,
@@ -6314,7 +6301,7 @@
     "h": 125.5,
     "l": 115.0,
     "c": 116.0,
-    "v": 2863000
+    "v": 2893979
    },
    "extended": false,
    "pullback_ok": false,
@@ -6343,7 +6330,7 @@
    "score": 12.1,
    "components": {
     "rs": 15.6,
-    "mf": 18.0,
+    "mf": 17.9,
     "trend": 0.0,
     "rebound": 0.0,
     "risk": 71.0
@@ -6399,7 +6386,7 @@
     "h": 223.0,
     "l": 206.5,
     "c": 209.0,
-    "v": 11771000
+    "v": 11996626
    },
    "extended": false,
    "pullback_ok": false,
@@ -6428,7 +6415,7 @@
    "score": 11.9,
    "components": {
     "rs": 7.8,
-    "mf": 38.3,
+    "mf": 38.2,
     "trend": 0.0,
     "rebound": 0.0,
     "risk": 100.0
@@ -6484,7 +6471,7 @@
     "h": 916.0,
     "l": 864.0,
     "c": 870.0,
-    "v": 1381000
+    "v": 1424241
    },
    "extended": false,
    "pullback_ok": false,
@@ -6510,7 +6497,7 @@
    "score": 11.2,
    "components": {
     "rs": 2.6,
-    "mf": 41.5,
+    "mf": 41.4,
     "trend": 0.0,
     "rebound": 0.0,
     "risk": 99.7
@@ -6566,7 +6553,7 @@
     "h": 246.0,
     "l": 226.0,
     "c": 227.5,
-    "v": 2204000
+    "v": 2250884
    },
    "extended": false,
    "pullback_ok": false,
@@ -6613,7 +6600,7 @@
    ],
    "target_count": 4,
    "open_slots": 0,
-   "weakest_holding": "6446"
+   "weakest_holding": "2615"
   },
   "dip": {
    "key": "dip",
@@ -6647,7 +6634,7 @@
     {
      "in": "6472",
      "out": "3034",
-     "gap": 32.3,
+     "gap": 32.2,
      "streak": 4,
      "need": 3,
      "status": "confirmed"
@@ -6914,7 +6901,7 @@
       "h": 42.35,
       "l": 40.3,
       "c": 41.05,
-      "v": 1412000
+      "v": 1424215
      },
      "extended": false,
      "pullback_ok": false,
@@ -6997,7 +6984,7 @@
       "h": 48.7,
       "l": 46.95,
       "c": 47.4,
-      "v": 216000
+      "v": 217400
      },
      "extended": false,
      "pullback_ok": false,
@@ -7006,7 +6993,7 @@
       "depth": 100.0,
       "oversold": 12.9,
       "reversal": 40.0,
-      "mfturn": 83.4,
+      "mfturn": 83.3,
       "risk": 53.8
      },
      "dd126": 0.281,
@@ -7080,7 +7067,7 @@
       "h": 37.45,
       "l": 36.0,
       "c": 36.8,
-      "v": 22336000
+      "v": 22505577
      },
      "extended": false,
      "pullback_ok": false,
@@ -7089,7 +7076,7 @@
       "depth": 100.0,
       "oversold": 7.8,
       "reversal": 60.0,
-      "mfturn": 43.9,
+      "mfturn": 44.0,
       "risk": 47.2
      },
      "dd126": 0.209,
@@ -7162,7 +7149,7 @@
       "h": 444.0,
       "l": 429.5,
       "c": 438.5,
-      "v": 1622000
+      "v": 1655549
      },
      "extended": false,
      "pullback_ok": false,
@@ -7246,23 +7233,23 @@
       "h": 319.0,
       "l": 300.5,
       "c": 311.5,
-      "v": 1211000
+      "v": 1240499
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 80.8,
+     "score": 80.7,
      "components": {
       "depth": 100.0,
       "oversold": 58.2,
       "reversal": 100.0,
-      "mfturn": 75.8,
+      "mfturn": 75.3,
       "risk": 65.6
      },
      "dd126": 0.337,
      "new_low": false,
      "entry_ok": true,
      "score_prev": 89.0,
-     "score_chg": -8.2,
+     "score_chg": -8.3,
      "reasons": [
       "距半年高點 −34%",
       "止跌訊號",
@@ -7275,7 +7262,7 @@
       "status": "confirmed",
       "streak": 4,
       "need": 3,
-      "gap": 32.3,
+      "gap": 32.2,
       "out": "3034"
      }
     },
@@ -7335,7 +7322,7 @@
       "h": 141.5,
       "l": 128.0,
       "c": 139.0,
-      "v": 8659000
+      "v": 8758907
      },
      "extended": true,
      "pullback_ok": false,
@@ -7427,7 +7414,7 @@
       "h": 47.75,
       "l": 46.8,
       "c": 47.1,
-      "v": 18419000
+      "v": 18531764
      },
      "extended": false,
      "pullback_ok": false,
@@ -7436,7 +7423,7 @@
       "depth": 100.0,
       "oversold": 30.9,
       "reversal": 100.0,
-      "mfturn": 6.0,
+      "mfturn": 6.1,
       "risk": 34.7
      },
      "dd126": 0.15,
@@ -7515,7 +7502,7 @@
       "h": 121.5,
       "l": 118.0,
       "c": 120.5,
-      "v": 24731000
+      "v": 24904155
      },
      "extended": false,
      "pullback_ok": false,
@@ -7524,7 +7511,7 @@
       "depth": 100.0,
       "oversold": 78.4,
       "reversal": 30.0,
-      "mfturn": 45.8,
+      "mfturn": 45.9,
       "risk": 45.6
      },
      "dd126": 0.256,
@@ -7603,7 +7590,7 @@
       "h": 60.2,
       "l": 58.4,
       "c": 59.0,
-      "v": 841000
+      "v": 847578
      },
      "extended": false,
      "pullback_ok": false,
@@ -7687,7 +7674,7 @@
       "h": 206.0,
       "l": 203.0,
       "c": 204.5,
-      "v": 1254000
+      "v": 1270228
      },
      "extended": false,
      "pullback_ok": false,
@@ -7696,7 +7683,7 @@
       "depth": 100.0,
       "oversold": 32.8,
       "reversal": 30.0,
-      "mfturn": 62.5,
+      "mfturn": 62.6,
       "risk": 10.6
      },
      "dd126": 0.135,
@@ -7769,7 +7756,7 @@
       "h": 41.85,
       "l": 40.1,
       "c": 41.75,
-      "v": 14058000
+      "v": 14171443
      },
      "extended": false,
      "pullback_ok": false,
@@ -7778,7 +7765,7 @@
       "depth": 100.0,
       "oversold": 24.6,
       "reversal": 60.0,
-      "mfturn": 43.8,
+      "mfturn": 44.0,
       "risk": 43.3
      },
      "dd126": 0.196,
@@ -7850,7 +7837,7 @@
       "h": 56.1,
       "l": 54.4,
       "c": 54.4,
-      "v": 920000
+      "v": 928477
      },
      "extended": false,
      "pullback_ok": false,
@@ -7859,7 +7846,7 @@
       "depth": 84.8,
       "oversold": 65.3,
       "reversal": 30.0,
-      "mfturn": 41.8,
+      "mfturn": 41.7,
       "risk": 40.2
      },
      "dd126": 0.38,
@@ -7932,7 +7919,7 @@
       "h": 28.5,
       "l": 27.9,
       "c": 27.9,
-      "v": 34018000
+      "v": 34148954
      },
      "extended": false,
      "pullback_ok": false,
@@ -8015,7 +8002,7 @@
       "h": 214.0,
       "l": 202.5,
       "c": 204.5,
-      "v": 19816000
+      "v": 20004506
      },
      "extended": false,
      "pullback_ok": false,
@@ -8100,7 +8087,7 @@
       "h": 57.8,
       "l": 56.0,
       "c": 57.2,
-      "v": 53374000
+      "v": 53800918
      },
      "extended": false,
      "pullback_ok": false,
@@ -8184,7 +8171,7 @@
       "h": 36.45,
       "l": 35.35,
       "c": 35.5,
-      "v": 19123000
+      "v": 19209122
      },
      "extended": false,
      "pullback_ok": false,
@@ -8265,7 +8252,7 @@
       "h": 38.9,
       "l": 38.0,
       "c": 38.25,
-      "v": 30942000
+      "v": 31149088
      },
      "extended": false,
      "pullback_ok": false,
@@ -8274,7 +8261,7 @@
       "depth": 100.0,
       "oversold": 44.8,
       "reversal": 0.0,
-      "mfturn": 45.8,
+      "mfturn": 45.7,
       "risk": 37.3
      },
      "dd126": 0.231,
@@ -8346,7 +8333,7 @@
       "h": 60.5,
       "l": 57.5,
       "c": 58.0,
-      "v": 18449000
+      "v": 18793571
      },
      "extended": false,
      "pullback_ok": false,
@@ -8355,7 +8342,7 @@
       "depth": 100.0,
       "oversold": 36.8,
       "reversal": 0.0,
-      "mfturn": 57.7,
+      "mfturn": 57.5,
       "risk": 36.5
      },
      "dd126": 0.21,
@@ -8430,7 +8417,7 @@
       "h": 94.5,
       "l": 92.6,
       "c": 93.5,
-      "v": 15006000
+      "v": 15095166
      },
      "extended": false,
      "pullback_ok": false,
@@ -8439,7 +8426,7 @@
       "depth": 100.0,
       "oversold": 32.1,
       "reversal": 30.0,
-      "mfturn": 9.2,
+      "mfturn": 9.1,
       "risk": 36.0
      },
      "dd126": 0.197,
@@ -8511,7 +8498,7 @@
       "h": 25.7,
       "l": 25.15,
       "c": 25.35,
-      "v": 13813000
+      "v": 13919454
      },
      "extended": false,
      "pullback_ok": false,
@@ -8520,7 +8507,7 @@
       "depth": 100.0,
       "oversold": 32.6,
       "reversal": 0.0,
-      "mfturn": 41.6,
+      "mfturn": 41.5,
       "risk": 17.0
      },
      "dd126": 0.127,
@@ -8593,23 +8580,23 @@
       "h": 4140.0,
       "l": 3850.0,
       "c": 4040.0,
-      "v": 3678000
+      "v": 3912956
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 52.0,
+     "score": 52.2,
      "components": {
       "depth": 100.0,
       "oversold": 0.0,
       "reversal": 70.0,
-      "mfturn": 21.3,
+      "mfturn": 22.2,
       "risk": 80.7
      },
      "dd126": 0.168,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 33.7,
-     "score_chg": 18.3,
+     "score_chg": 18.5,
      "reasons": [
       "距半年高點 −17%",
       "止跌訊號",
@@ -8678,7 +8665,7 @@
       "h": 25.1,
       "l": 24.6,
       "c": 24.8,
-      "v": 15658000
+      "v": 15793351
      },
      "extended": false,
      "pullback_ok": false,
@@ -8687,7 +8674,7 @@
       "depth": 100.0,
       "oversold": 26.3,
       "reversal": 0.0,
-      "mfturn": 44.3,
+      "mfturn": 44.2,
       "risk": 26.9
      },
      "dd126": 0.196,
@@ -8759,23 +8746,23 @@
       "h": 2080.0,
       "l": 2030.0,
       "c": 2050.0,
-      "v": 26699000
+      "v": 27930642
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 48.1,
+     "score": 48.2,
      "components": {
       "depth": 100.0,
       "oversold": 34.2,
       "reversal": 0.0,
-      "mfturn": 19.6,
+      "mfturn": 20.2,
       "risk": 37.5
      },
      "dd126": 0.204,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 47.9,
-     "score_chg": 0.2,
+     "score_chg": 0.3,
      "reasons": [
       "距半年高點 −20%"
      ],
@@ -8842,7 +8829,7 @@
       "h": 57.1,
       "l": 55.4,
       "c": 57.0,
-      "v": 10078000
+      "v": 10152425
      },
      "extended": false,
      "pullback_ok": false,
@@ -8925,7 +8912,7 @@
       "h": 668.0,
       "l": 640.0,
       "c": 657.0,
-      "v": 4673000
+      "v": 4708985
      },
      "extended": false,
      "pullback_ok": false,
@@ -9006,7 +8993,7 @@
       "h": 755.0,
       "l": 725.0,
       "c": 742.0,
-      "v": 3342000
+      "v": 3389961
      },
      "extended": false,
      "pullback_ok": false,
@@ -9089,7 +9076,7 @@
       "h": 211.0,
       "l": 206.5,
       "c": 209.0,
-      "v": 22752000
+      "v": 23165286
      },
      "extended": false,
      "pullback_ok": false,
@@ -9098,7 +9085,7 @@
       "depth": 100.0,
       "oversold": 13.0,
       "reversal": 0.0,
-      "mfturn": 27.6,
+      "mfturn": 27.8,
       "risk": 36.9
      },
      "dd126": 0.226,
@@ -9172,7 +9159,7 @@
       "h": 159.5,
       "l": 154.5,
       "c": 158.0,
-      "v": 527000
+      "v": 538633
      },
      "extended": false,
      "pullback_ok": false,
@@ -9181,7 +9168,7 @@
       "depth": 100.0,
       "oversold": 0.0,
       "reversal": 0.0,
-      "mfturn": 58.6,
+      "mfturn": 58.8,
       "risk": 52.2
      },
      "dd126": 0.347,
@@ -9254,7 +9241,7 @@
       "h": 131.5,
       "l": 128.0,
       "c": 130.0,
-      "v": 9344000
+      "v": 9390093
      },
      "extended": false,
      "pullback_ok": true,
@@ -9339,7 +9326,7 @@
       "h": 24.6,
       "l": 24.35,
       "c": 24.55,
-      "v": 5117000
+      "v": 5132346
      },
      "extended": false,
      "pullback_ok": false,
@@ -9421,7 +9408,7 @@
       "h": 58.2,
       "l": 56.0,
       "c": 56.1,
-      "v": 23153000
+      "v": 23253545
      },
      "extended": false,
      "pullback_ok": false,
@@ -9430,7 +9417,7 @@
       "depth": 90.5,
       "oversold": 18.2,
       "reversal": 0.0,
-      "mfturn": 48.4,
+      "mfturn": 48.5,
       "risk": 58.3
      },
      "dd126": 0.369,
@@ -9502,23 +9489,23 @@
       "h": 1330.0,
       "l": 1210.0,
       "c": 1210.0,
-      "v": 2589000
+      "v": 2724056
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 43.1,
+     "score": 43.0,
      "components": {
       "depth": 100.0,
       "oversold": 0.0,
       "reversal": 0.0,
-      "mfturn": 45.6,
+      "mfturn": 44.6,
       "risk": 45.7
      },
      "dd126": 0.237,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 59.4,
-     "score_chg": -16.3,
+     "score_chg": -16.4,
      "reasons": [
       "距半年高點 −24%"
      ],
@@ -9536,7 +9523,7 @@
      "theme": "航運原物料",
      "price": 17.1,
      "prev_close": 17.1,
-     "chg_1d_pct": -0.0,
+     "chg_1d_pct": 0.0,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -9585,7 +9572,7 @@
       "h": 17.35,
       "l": 17.05,
       "c": 17.1,
-      "v": 23725000
+      "v": 23815422
      },
      "extended": false,
      "pullback_ok": false,
@@ -9666,7 +9653,7 @@
       "h": 1685.0,
       "l": 1565.0,
       "c": 1655.0,
-      "v": 6338000
+      "v": 6513400
      },
      "extended": true,
      "pullback_ok": false,
@@ -9749,7 +9736,7 @@
       "h": 152.5,
       "l": 145.0,
       "c": 146.5,
-      "v": 24037000
+      "v": 24344773
      },
      "extended": false,
      "pullback_ok": false,
@@ -9830,7 +9817,7 @@
       "h": 28.4,
       "l": 27.45,
       "c": 27.55,
-      "v": 7774000
+      "v": 7811192
      },
      "extended": false,
      "pullback_ok": false,
@@ -9911,7 +9898,7 @@
       "h": 268.0,
       "l": 261.0,
       "c": 265.0,
-      "v": 6776000
+      "v": 6882287
      },
      "extended": false,
      "pullback_ok": false,
@@ -9920,7 +9907,7 @@
       "depth": 100.0,
       "oversold": 7.9,
       "reversal": 0.0,
-      "mfturn": 11.9,
+      "mfturn": 12.1,
       "risk": 44.2
      },
      "dd126": 0.275,
@@ -9994,7 +9981,7 @@
       "h": 1.85,
       "l": 1.8,
       "c": 1.85,
-      "v": 1126000
+      "v": 1151235
      },
      "extended": false,
      "pullback_ok": false,
@@ -10003,7 +9990,7 @@
       "depth": 0.0,
       "oversold": 100.0,
       "reversal": 60.0,
-      "mfturn": 15.7,
+      "mfturn": 16.2,
       "risk": 91.5
      },
      "dd126": 0.884,
@@ -10077,7 +10064,7 @@
       "h": 101.0,
       "l": 98.5,
       "c": 100.0,
-      "v": 9054000
+      "v": 9084129
      },
      "extended": false,
      "pullback_ok": false,
@@ -10158,7 +10145,7 @@
       "h": 136.0,
       "l": 131.0,
       "c": 134.0,
-      "v": 1227000
+      "v": 1258479
      },
      "extended": false,
      "pullback_ok": false,
@@ -10239,7 +10226,7 @@
       "h": 549.0,
       "l": 536.0,
       "c": 537.0,
-      "v": 341000
+      "v": 351026
      },
      "extended": false,
      "pullback_ok": false,
@@ -10321,7 +10308,7 @@
       "h": 223.0,
       "l": 206.5,
       "c": 209.0,
-      "v": 11771000
+      "v": 11996626
      },
      "extended": false,
      "pullback_ok": false,
@@ -10407,23 +10394,23 @@
       "h": 73.3,
       "l": 70.2,
       "c": 70.5,
-      "v": 357000
+      "v": 366594
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 36.6,
+     "score": 36.5,
      "components": {
       "depth": 61.8,
       "oversold": 14.6,
       "reversal": 0.0,
-      "mfturn": 76.3,
+      "mfturn": 76.0,
       "risk": 65.0
      },
      "dd126": 0.426,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 39.0,
-     "score_chg": -2.4,
+     "score_chg": -2.5,
      "reasons": [
       "距半年高點 −43%",
       "資金回流"
@@ -10489,7 +10476,7 @@
       "h": 520.0,
       "l": 499.5,
       "c": 504.0,
-      "v": 16859000
+      "v": 17138039
      },
      "extended": false,
      "pullback_ok": false,
@@ -10571,7 +10558,7 @@
       "h": 40.5,
       "l": 39.45,
       "c": 39.45,
-      "v": 9076000
+      "v": 9125681
      },
      "extended": false,
      "pullback_ok": false,
@@ -10652,7 +10639,7 @@
       "h": 3635.0,
       "l": 3450.0,
       "c": 3450.0,
-      "v": 8394000
+      "v": 8964068
      },
      "extended": false,
      "pullback_ok": false,
@@ -10734,7 +10721,7 @@
       "h": 710.0,
       "l": 655.0,
       "c": 676.0,
-      "v": 5887000
+      "v": 6050612
      },
      "extended": true,
      "pullback_ok": false,
@@ -10819,7 +10806,7 @@
       "h": 1505.0,
       "l": 1370.0,
       "c": 1380.0,
-      "v": 2097000
+      "v": 2171634
      },
      "extended": false,
      "pullback_ok": false,
@@ -10903,7 +10890,7 @@
       "h": 6020.0,
       "l": 5620.0,
       "c": 5985.0,
-      "v": 3038000
+      "v": 3109693
      },
      "extended": false,
      "pullback_ok": false,
@@ -10985,7 +10972,7 @@
       "h": 201.0,
       "l": 183.5,
       "c": 183.5,
-      "v": 50017000
+      "v": 51102925
      },
      "extended": false,
      "pullback_ok": false,
@@ -11070,7 +11057,7 @@
       "h": 2415.0,
       "l": 2275.0,
       "c": 2335.0,
-      "v": 2955000
+      "v": 3046918
      },
      "extended": false,
      "pullback_ok": false,
@@ -11154,7 +11141,7 @@
       "h": 496.0,
       "l": 472.0,
       "c": 485.5,
-      "v": 1001000
+      "v": 1039115
      },
      "extended": false,
      "pullback_ok": false,
@@ -11236,7 +11223,7 @@
       "h": 79.6,
       "l": 77.7,
       "c": 78.5,
-      "v": 8377000
+      "v": 8432367
      },
      "extended": false,
      "pullback_ok": true,
@@ -11245,7 +11232,7 @@
       "depth": 16.0,
       "oversold": 0.0,
       "reversal": 60.0,
-      "mfturn": 13.9,
+      "mfturn": 14.0,
       "risk": 5.9
      },
      "dd126": 0.032,
@@ -11317,7 +11304,7 @@
       "h": 125.5,
       "l": 115.0,
       "c": 116.0,
-      "v": 2863000
+      "v": 2893979
      },
      "extended": false,
      "pullback_ok": false,
@@ -11402,7 +11389,7 @@
       "h": 246.0,
       "l": 226.0,
       "c": 227.5,
-      "v": 2204000
+      "v": 2250884
      },
      "extended": false,
      "pullback_ok": false,
@@ -11411,7 +11398,7 @@
       "depth": 0.0,
       "oversold": 59.2,
       "reversal": 0.0,
-      "mfturn": 97.7,
+      "mfturn": 97.3,
       "risk": 99.7
      },
      "dd126": 0.711,
@@ -11486,7 +11473,7 @@
       "h": 171.0,
       "l": 168.5,
       "c": 169.0,
-      "v": 11606000
+      "v": 11756265
      },
      "extended": false,
      "pullback_ok": false,
@@ -11569,7 +11556,7 @@
       "h": 3400.0,
       "l": 3160.0,
       "c": 3400.0,
-      "v": 1154000
+      "v": 1312554
      },
      "extended": true,
      "pullback_ok": false,
@@ -11653,7 +11640,7 @@
       "h": 1580.0,
       "l": 1480.0,
       "c": 1495.0,
-      "v": 2722000
+      "v": 2865705
      },
      "extended": false,
      "pullback_ok": false,
@@ -11735,7 +11722,7 @@
       "h": 3730.0,
       "l": 3595.0,
       "c": 3660.0,
-      "v": 3322000
+      "v": 3462601
      },
      "extended": false,
      "pullback_ok": false,
@@ -11817,7 +11804,7 @@
       "h": 254.0,
       "l": 247.0,
       "c": 251.5,
-      "v": 8344000
+      "v": 8438961
      },
      "extended": false,
      "pullback_ok": false,
@@ -11898,23 +11885,23 @@
       "h": 1435.0,
       "l": 1390.0,
       "c": 1395.0,
-      "v": 1898000
+      "v": 1981104
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 19.9,
+     "score": 20.0,
      "components": {
       "depth": 41.7,
       "oversold": 2.1,
       "reversal": 0.0,
-      "mfturn": 29.0,
+      "mfturn": 29.3,
       "risk": 76.1
      },
      "dd126": 0.467,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 17.7,
-     "score_chg": 2.2,
+     "score_chg": 2.3,
      "reasons": [
       "距半年高點 −47%",
       "波動大"
@@ -11980,7 +11967,7 @@
       "h": 117.0,
       "l": 110.5,
       "c": 111.0,
-      "v": 10399000
+      "v": 10450229
      },
      "extended": false,
      "pullback_ok": false,
@@ -12061,7 +12048,7 @@
       "h": 313.5,
       "l": 283.5,
       "c": 286.5,
-      "v": 39984000
+      "v": 40597816
      },
      "extended": false,
      "pullback_ok": false,
@@ -12143,7 +12130,7 @@
       "h": 11270.0,
       "l": 10470.0,
       "c": 11025.0,
-      "v": 276000
+      "v": 294627
      },
      "extended": false,
      "pullback_ok": false,
@@ -12225,7 +12212,7 @@
       "h": 86.4,
       "l": 81.5,
       "c": 82.5,
-      "v": 75619000
+      "v": 76432018
      },
      "extended": false,
      "pullback_ok": false,
@@ -12234,7 +12221,7 @@
       "depth": 10.0,
       "oversold": 22.8,
       "reversal": 0.0,
-      "mfturn": 0.8,
+      "mfturn": 0.7,
       "risk": 82.1
      },
      "dd126": 0.53,
@@ -12307,7 +12294,7 @@
       "h": 652.0,
       "l": 596.0,
       "c": 640.0,
-      "v": 18823000
+      "v": 19251041
      },
      "extended": false,
      "pullback_ok": false,
@@ -12390,7 +12377,7 @@
       "h": 999.0,
       "l": 931.0,
       "c": 940.0,
-      "v": 12392000
+      "v": 13018687
      },
      "extended": false,
      "pullback_ok": false,
@@ -12472,7 +12459,7 @@
       "h": 267.0,
       "l": 247.0,
       "c": 249.5,
-      "v": 2862000
+      "v": 2922276
      },
      "extended": false,
      "pullback_ok": false,
@@ -12481,7 +12468,7 @@
       "depth": 0.0,
       "oversold": 33.1,
       "reversal": 0.0,
-      "mfturn": 5.3,
+      "mfturn": 5.1,
       "risk": 91.6
      },
      "dd126": 0.614,
@@ -12554,7 +12541,7 @@
       "h": 6175.0,
       "l": 5770.0,
       "c": 5830.0,
-      "v": 752000
+      "v": 772647
      },
      "extended": false,
      "pullback_ok": false,
@@ -12636,23 +12623,23 @@
       "h": 850.0,
       "l": 798.0,
       "c": 808.0,
-      "v": 4422000
+      "v": 4473421
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 6.8,
+     "score": 6.7,
      "components": {
       "depth": 11.3,
       "oversold": 7.9,
       "reversal": 0.0,
-      "mfturn": 8.0,
+      "mfturn": 7.9,
       "risk": 96.5
      },
      "dd126": 0.527,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 9.0,
-     "score_chg": -2.2,
+     "score_chg": -2.3,
      "reasons": [
       "距半年高點 −53%",
       "波動大"
@@ -12720,23 +12707,23 @@
       "h": 531.0,
       "l": 489.0,
       "c": 491.0,
-      "v": 6178000
+      "v": 6339426
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 6.6,
+     "score": 6.5,
      "components": {
       "depth": 0.0,
       "oversold": 5.7,
       "reversal": 0.0,
-      "mfturn": 35.7,
+      "mfturn": 35.4,
       "risk": 95.4
      },
      "dd126": 0.675,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 8.0,
-     "score_chg": -1.4,
+     "score_chg": -1.5,
      "reasons": [
       "距半年高點 −68%",
       "波動大"
@@ -12802,23 +12789,23 @@
       "h": 916.0,
       "l": 864.0,
       "c": 870.0,
-      "v": 1381000
+      "v": 1424241
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 5.3,
+     "score": 5.2,
      "components": {
       "depth": 0.0,
       "oversold": 13.5,
       "reversal": 0.0,
-      "mfturn": 16.5,
+      "mfturn": 16.3,
       "risk": 100.0
      },
      "dd126": 0.579,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 5.7,
-     "score_chg": -0.4,
+     "score_chg": -0.5,
      "reasons": [
       "距半年高點 −58%",
       "波動大"
@@ -12884,7 +12871,7 @@
       "h": 633.0,
       "l": 598.0,
       "c": 605.0,
-      "v": 27406000
+      "v": 27786465
      },
      "extended": false,
      "pullback_ok": false,
@@ -12966,7 +12953,7 @@
       "h": 297.5,
       "l": 267.5,
       "c": 267.5,
-      "v": 10767000
+      "v": 10950466
      },
      "extended": false,
      "pullback_ok": false,
@@ -13049,7 +13036,7 @@
       "h": 382.5,
       "l": 342.5,
       "c": 346.5,
-      "v": 4187000
+      "v": 4263912
      },
      "extended": false,
      "pullback_ok": false,
@@ -13131,7 +13118,7 @@
       "h": 3220.0,
       "l": 3045.0,
       "c": 3080.0,
-      "v": 380000
+      "v": 397432
      },
      "extended": false,
      "pullback_ok": false,
@@ -13213,7 +13200,7 @@
       "h": 1535.0,
       "l": 1400.0,
       "c": 1420.0,
-      "v": 3831000
+      "v": 3923801
      },
      "extended": false,
      "pullback_ok": false,
