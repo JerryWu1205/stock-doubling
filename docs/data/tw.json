@@ -11,33 +11,33 @@
  "mode": "intraday",
  "mode_label": "盤中暫定",
  "market_session": "open",
- "generated_at": "2026-12-16T02:30:03Z",
- "generated_at_local": "2026-12-16 10:30 台北",
- "generated_at_et": "2026-12-15 21:30 ET",
- "price_time": "10:15",
+ "generated_at": "2026-12-16T02:35:03Z",
+ "generated_at_local": "2026-12-16 10:35 台北",
+ "generated_at_et": "2026-12-15 21:35 ET",
+ "price_time": "10:20",
  "data_date": "2026-12-16",
  "stale_after_minutes": 40,
  "benchmark": "0050",
  "benchmark_name": "元大台灣50",
  "benchmark_quote": {
-  "price": 83.7,
-  "chg_1d_pct": -3.85,
+  "price": 83.65,
+  "chg_1d_pct": -3.91,
   "sma50": 100.22,
   "vs_sma50_pct": -16.5,
   "sma200": 97.81,
-  "vs_sma200_pct": -14.4
+  "vs_sma200_pct": -14.5
  },
  "core": {
   "t": "0050",
   "name": "元大台灣50",
   "weight": 50,
   "quote": {
-   "price": 83.7,
-   "chg_1d_pct": -3.85,
+   "price": 83.65,
+   "chg_1d_pct": -3.91,
    "sma50": 100.22,
    "vs_sma50_pct": -16.5,
    "sma200": 97.81,
-   "vs_sma200_pct": -14.4
+   "vs_sma200_pct": -14.5
   }
  },
  "weights": {
@@ -242,17 +242,17 @@
    "name": "研華",
    "yahoo": "2395.TW",
    "theme": "電信與電腦",
-   "score": 78.8,
+   "score": 81.8,
    "components": {
     "rs": 97.4,
-    "mf": 67.0,
+    "mf": 69.7,
     "trend": 100.0,
-    "rebound": 55.0,
+    "rebound": 70.0,
     "risk": 53.8
    },
-   "price": 659.0,
+   "price": 661.0,
    "prev_close": 660.0,
-   "chg_1d_pct": -0.15,
+   "chg_1d_pct": 0.15,
    "above_sma20": true,
    "above_sma50": true,
    "limit": null,
@@ -287,31 +287,33 @@
     649.0,
     676.0,
     660.0,
-    659.0
+    661.0
    ],
    "exit": {
     "atr": 36.57,
     "trail": 566.29,
     "hi22": 676.0,
-    "sma50": 638.56
+    "sma50": 638.6
    },
    "bar": {
     "t": "2026-12-16",
     "o": 651.0,
     "h": 677.0,
     "l": 628.0,
-    "c": 659.0,
-    "v": 2303000
+    "c": 661.0,
+    "v": 2355000
    },
    "extended": false,
-   "pullback_ok": false,
+   "pullback_ok": true,
    "entry_ok": false,
    "score_prev": 79.8,
-   "score_chg": -1.0,
+   "score_chg": 2.0,
    "reasons": [
     "相對大盤強勢",
     "資金流入",
-    "多頭排列"
+    "多頭排列",
+    "拉回止跌",
+    "回檔到均線"
    ],
    "alerts": [],
    "signal": "strong",
@@ -324,17 +326,17 @@
    "name": "中華電",
    "yahoo": "2412.TW",
    "theme": "電信與電腦",
-   "score": 67.9,
+   "score": 70.3,
    "components": {
     "rs": 98.7,
-    "mf": 33.5,
+    "mf": 34.1,
     "trend": 100.0,
-    "rebound": 0.0,
+    "rebound": 15.0,
     "risk": 0.5
    },
-   "price": 172.5,
+   "price": 173.5,
    "prev_close": 172.5,
-   "chg_1d_pct": 0.0,
+   "chg_1d_pct": 0.58,
    "above_sma20": true,
    "above_sma50": true,
    "limit": null,
@@ -369,31 +371,32 @@
     168.5,
     169.0,
     172.5,
-    172.5
+    173.5
    ],
    "exit": {
     "atr": 3.96,
-    "trail": 160.61,
-    "hi22": 172.5,
-    "sma50": 160.25
+    "trail": 161.61,
+    "hi22": 173.5,
+    "sma50": 160.27
    },
    "bar": {
     "t": "2026-12-16",
     "o": 172.5,
     "h": 174.5,
     "l": 171.5,
-    "c": 172.5,
-    "v": 5643000
+    "c": 173.5,
+    "v": 5826000
    },
-   "extended": false,
+   "extended": true,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 72.0,
-   "score_chg": -4.1,
+   "score_chg": -1.7,
    "reasons": [
     "相對大盤強勢",
     "資金流出",
-    "多頭排列"
+    "多頭排列",
+    "漲多等回檔"
    ],
    "alerts": [
     "創 52 週新高",
@@ -468,7 +471,7 @@
     "h": 243.5,
     "l": 233.0,
     "c": 235.5,
-    "v": 6000000
+    "v": 6073000
    },
    "extended": false,
    "pullback_ok": false,
@@ -497,14 +500,14 @@
    "score": 49.2,
    "components": {
     "rs": 74.0,
-    "mf": 59.6,
+    "mf": 59.5,
     "trend": 20.0,
-    "rebound": 17.4,
-    "risk": 45.5
+    "rebound": 17.6,
+    "risk": 45.4
    },
-   "price": 89.4,
+   "price": 89.5,
    "prev_close": 97.9,
-   "chg_1d_pct": -8.68,
+   "chg_1d_pct": -8.58,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -539,21 +542,21 @@
     98.7,
     100.0,
     97.9,
-    89.4
+    89.5
    ],
    "exit": {
     "atr": 4.76,
     "trail": 96.73,
     "hi22": 111.0,
-    "sma50": 108.9
+    "sma50": 108.91
    },
    "bar": {
     "t": "2026-12-16",
     "o": 97.0,
     "h": 97.1,
     "l": 88.5,
-    "c": 89.4,
-    "v": 8974000
+    "c": 89.5,
+    "v": 9158000
    },
    "extended": false,
    "pullback_ok": false,
@@ -581,17 +584,17 @@
    "name": "和泰車",
    "yahoo": "2207.TW",
    "theme": "民生消費",
-   "score": 76.8,
+   "score": 76.7,
    "components": {
     "rs": 92.2,
-    "mf": 55.1,
+    "mf": 55.3,
     "trend": 100.0,
-    "rebound": 49.2,
+    "rebound": 47.8,
     "risk": 20.1
    },
-   "price": 535.0,
+   "price": 537.0,
    "prev_close": 533.0,
-   "chg_1d_pct": 0.38,
+   "chg_1d_pct": 0.75,
    "above_sma20": true,
    "above_sma50": true,
    "limit": null,
@@ -626,27 +629,27 @@
     540.0,
     537.0,
     533.0,
-    535.0
+    537.0
    ],
    "exit": {
     "atr": 17.21,
     "trail": 510.36,
     "hi22": 562.0,
-    "sma50": 529.66
+    "sma50": 529.7
    },
    "bar": {
     "t": "2026-12-16",
     "o": 526.0,
     "h": 540.0,
     "l": 526.0,
-    "c": 535.0,
-    "v": 82000
+    "c": 537.0,
+    "v": 88000
    },
    "extended": false,
    "pullback_ok": true,
    "entry_ok": false,
    "score_prev": 78.4,
-   "score_chg": -1.6,
+   "score_chg": -1.7,
    "reasons": [
     "相對大盤強勢",
     "多頭排列",
@@ -661,7 +664,7 @@
     "status": "building",
     "streak": 2,
     "need": 3,
-    "gap": 27.6,
+    "gap": 27.5,
     "out": "2615"
    }
   },
@@ -670,17 +673,17 @@
    "name": "力旺",
    "yahoo": "3529.TWO",
    "theme": "半導體",
-   "score": 75.2,
+   "score": 75.1,
    "components": {
     "rs": 100.0,
     "mf": 98.1,
     "trend": 80.0,
-    "rebound": 26.8,
+    "rebound": 26.2,
     "risk": 93.1
    },
-   "price": 3300.0,
+   "price": 3305.0,
    "prev_close": 3215.0,
-   "chg_1d_pct": 2.64,
+   "chg_1d_pct": 2.8,
    "above_sma20": true,
    "above_sma50": true,
    "limit": null,
@@ -715,27 +718,27 @@
     3095.0,
     3400.0,
     3215.0,
-    3300.0
+    3305.0
    ],
    "exit": {
     "atr": 249.64,
     "trail": 2651.07,
     "hi22": 3400.0,
-    "sma50": 2485.4
+    "sma50": 2485.5
    },
    "bar": {
     "t": "2026-12-16",
     "o": 3220.0,
     "h": 3375.0,
     "l": 2965.0,
-    "c": 3300.0,
-    "v": 447000
+    "c": 3305.0,
+    "v": 460000
    },
    "extended": true,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 77.1,
-   "score_chg": -1.9,
+   "score_chg": -2.0,
    "reasons": [
     "相對大盤強勢",
     "資金流入",
@@ -750,7 +753,7 @@
     "status": "building",
     "streak": 2,
     "need": 3,
-    "gap": 26.0,
+    "gap": 25.9,
     "out": "2615"
    }
   },
@@ -818,7 +821,7 @@
     "h": 132.5,
     "l": 130.5,
     "c": 130.5,
-    "v": 4445000
+    "v": 4536000
    },
    "extended": false,
    "pullback_ok": false,
@@ -845,17 +848,17 @@
    "name": "世芯-KY",
    "yahoo": "3661.TW",
    "theme": "半導體",
-   "score": 66.8,
+   "score": 66.6,
    "components": {
     "rs": 96.1,
-    "mf": 59.5,
+    "mf": 59.9,
     "trend": 80.0,
-    "rebound": 32.7,
-    "risk": 78.1
+    "rebound": 30.5,
+    "risk": 78.2
    },
-   "price": 4200.0,
+   "price": 4225.0,
    "prev_close": 4090.0,
-   "chg_1d_pct": 2.69,
+   "chg_1d_pct": 3.3,
    "above_sma20": true,
    "above_sma50": true,
    "limit": null,
@@ -890,27 +893,27 @@
     3765.0,
     4040.0,
     4090.0,
-    4200.0
+    4225.0
    ],
    "exit": {
-    "atr": 345.0,
-    "trail": 3195.0,
+    "atr": 346.43,
+    "trail": 3190.71,
     "hi22": 4230.0,
-    "sma50": 3757.1
+    "sma50": 3757.6
    },
    "bar": {
     "t": "2026-12-16",
     "o": 4065.0,
-    "h": 4245.0,
+    "h": 4265.0,
     "l": 3810.0,
-    "c": 4200.0,
-    "v": 3653000
+    "c": 4225.0,
+    "v": 3872000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 69.3,
-   "score_chg": -2.5,
+   "score_chg": -2.7,
    "reasons": [
     "相對大盤強勢",
     "多頭排列",
@@ -923,7 +926,7 @@
     "status": "building",
     "streak": 1,
     "need": 3,
-    "gap": 17.6,
+    "gap": 17.4,
     "out": "2615"
    }
   },
@@ -932,17 +935,17 @@
    "name": "統一",
    "yahoo": "1216.TW",
    "theme": "民生消費",
-   "score": 62.2,
+   "score": 64.4,
    "components": {
     "rs": 90.9,
-    "mf": 21.5,
+    "mf": 21.6,
     "trend": 80.0,
-    "rebound": 27.8,
+    "rebound": 42.3,
     "risk": 5.7
    },
-   "price": 78.5,
+   "price": 78.6,
    "prev_close": 78.4,
-   "chg_1d_pct": 0.13,
+   "chg_1d_pct": 0.26,
    "above_sma20": true,
    "above_sma50": true,
    "limit": null,
@@ -977,36 +980,44 @@
     78.4,
     78.5,
     78.4,
-    78.5
+    78.6
    ],
    "exit": {
     "atr": 1.75,
     "trail": 73.95,
     "hi22": 79.2,
-    "sma50": 78.0
+    "sma50": 78.01
    },
    "bar": {
     "t": "2026-12-16",
     "o": 77.6,
     "h": 79.5,
     "l": 77.6,
-    "c": 78.5,
-    "v": 3613000
+    "c": 78.6,
+    "v": 3665000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 67.2,
-   "score_chg": -5.0,
+   "score_chg": -2.8,
    "reasons": [
     "相對大盤強勢",
     "資金流出",
     "多頭排列"
    ],
-   "alerts": [],
+   "alerts": [
+    "突破壓力區"
+   ],
    "signal": "watch",
    "signal_label": "觀察",
-   "swap": null
+   "swap": {
+    "status": "building",
+    "streak": 1,
+    "need": 3,
+    "gap": 15.2,
+    "out": "2615"
+   }
   },
   {
    "ticker": "1795",
@@ -1072,7 +1083,7 @@
     "h": 148.0,
     "l": 138.0,
     "c": 143.5,
-    "v": 7104000
+    "v": 7172000
    },
    "extended": true,
    "pullback_ok": false,
@@ -1094,6 +1105,87 @@
    "swap": null
   },
   {
+   "ticker": "6285",
+   "name": "啟碁",
+   "yahoo": "6285.TW",
+   "theme": "低軌衛星",
+   "score": 60.3,
+   "components": {
+    "rs": 85.7,
+    "mf": 63.2,
+    "trend": 40.0,
+    "rebound": 55.0,
+    "risk": 74.8
+   },
+   "price": 211.5,
+   "prev_close": 211.5,
+   "chg_1d_pct": 0.0,
+   "above_sma20": true,
+   "above_sma50": false,
+   "limit": null,
+   "data_date": "2026-12-16",
+   "spark": [
+    182.5,
+    164.5,
+    180.5,
+    191.5,
+    194.5,
+    187.5,
+    193.5,
+    179.0,
+    184.0,
+    202.0,
+    191.0,
+    172.0,
+    177.0,
+    194.5,
+    175.5,
+    193.0,
+    201.0,
+    216.0,
+    213.5,
+    208.5,
+    220.5,
+    207.0,
+    198.0,
+    202.0,
+    197.5,
+    211.0,
+    198.0,
+    204.5,
+    211.5,
+    211.5
+   ],
+   "exit": {
+    "atr": 16.36,
+    "trail": 171.43,
+    "hi22": 220.5,
+    "sma50": 212.43
+   },
+   "bar": {
+    "t": "2026-12-16",
+    "o": 210.0,
+    "h": 214.5,
+    "l": 198.0,
+    "c": 211.5,
+    "v": 16285000
+   },
+   "extended": false,
+   "pullback_ok": false,
+   "entry_ok": false,
+   "score_prev": 62.2,
+   "score_chg": -1.9,
+   "reasons": [
+    "相對大盤強勢",
+    "波動大",
+    "跌破 50 日線"
+   ],
+   "alerts": [],
+   "signal": "watch",
+   "signal_label": "觀察",
+   "swap": null
+  },
+  {
    "ticker": "2609",
    "name": "陽明",
    "yahoo": "2609.TW",
@@ -1101,7 +1193,7 @@
    "score": 60.3,
    "components": {
     "rs": 87.0,
-    "mf": 52.0,
+    "mf": 51.9,
     "trend": 40.0,
     "rebound": 40.0,
     "risk": 28.0
@@ -1157,7 +1249,7 @@
     "h": 55.7,
     "l": 53.6,
     "c": 54.5,
-    "v": 6019000
+    "v": 6077000
    },
    "extended": false,
    "pullback_ok": false,
@@ -1180,17 +1272,17 @@
    "name": "合一",
    "yahoo": "4743.TWO",
    "theme": "生技醫療",
-   "score": 58.9,
+   "score": 59.0,
    "components": {
     "rs": 83.1,
-    "mf": 70.1,
+    "mf": 70.7,
     "trend": 20.0,
     "rebound": 55.0,
-    "risk": 58.1
+    "risk": 58.2
    },
-   "price": 43.3,
+   "price": 43.45,
    "prev_close": 41.5,
-   "chg_1d_pct": 4.34,
+   "chg_1d_pct": 4.7,
    "above_sma20": true,
    "above_sma50": false,
    "limit": null,
@@ -1225,27 +1317,27 @@
     40.9,
     41.05,
     41.5,
-    43.3
+    43.45
    ],
    "exit": {
     "atr": 2.13,
     "trail": 39.86,
     "hi22": 46.25,
-    "sma50": 43.89
+    "sma50": 43.9
    },
    "bar": {
     "t": "2026-12-16",
     "o": 41.8,
     "h": 43.65,
     "l": 41.7,
-    "c": 43.3,
-    "v": 2708000
+    "c": 43.45,
+    "v": 2741000
    },
    "extended": true,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 48.7,
-   "score_chg": 10.2,
+   "score_chg": 10.3,
    "reasons": [
     "相對大盤強勢",
     "資金流入",
@@ -1259,102 +1351,21 @@
    "swap": null
   },
   {
-   "ticker": "6285",
-   "name": "啟碁",
-   "yahoo": "6285.TW",
-   "theme": "低軌衛星",
-   "score": 58.8,
-   "components": {
-    "rs": 85.7,
-    "mf": 58.3,
-    "trend": 40.0,
-    "rebound": 53.2,
-    "risk": 74.8
-   },
-   "price": 209.0,
-   "prev_close": 211.5,
-   "chg_1d_pct": -1.18,
-   "above_sma20": true,
-   "above_sma50": false,
-   "limit": null,
-   "data_date": "2026-12-16",
-   "spark": [
-    182.5,
-    164.5,
-    180.5,
-    191.5,
-    194.5,
-    187.5,
-    193.5,
-    179.0,
-    184.0,
-    202.0,
-    191.0,
-    172.0,
-    177.0,
-    194.5,
-    175.5,
-    193.0,
-    201.0,
-    216.0,
-    213.5,
-    208.5,
-    220.5,
-    207.0,
-    198.0,
-    202.0,
-    197.5,
-    211.0,
-    198.0,
-    204.5,
-    211.5,
-    209.0
-   ],
-   "exit": {
-    "atr": 16.36,
-    "trail": 171.43,
-    "hi22": 220.5,
-    "sma50": 212.38
-   },
-   "bar": {
-    "t": "2026-12-16",
-    "o": 210.0,
-    "h": 214.5,
-    "l": 198.0,
-    "c": 209.0,
-    "v": 15677000
-   },
-   "extended": false,
-   "pullback_ok": false,
-   "entry_ok": false,
-   "score_prev": 62.2,
-   "score_chg": -3.4,
-   "reasons": [
-    "相對大盤強勢",
-    "波動大",
-    "跌破 50 日線"
-   ],
-   "alerts": [],
-   "signal": "none",
-   "signal_label": "未達標",
-   "swap": null
-  },
-  {
    "ticker": "6446",
    "name": "藥華藥",
    "yahoo": "6446.TW",
    "theme": "生技醫療",
-   "score": 56.3,
+   "score": 56.2,
    "components": {
     "rs": 93.5,
-    "mf": 35.4,
+    "mf": 35.2,
     "trend": 40.0,
     "rebound": 40.0,
-    "risk": 45.9
+    "risk": 46.1
    },
-   "price": 1165.0,
+   "price": 1160.0,
    "prev_close": 1210.0,
-   "chg_1d_pct": -3.72,
+   "chg_1d_pct": -4.13,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -1389,108 +1400,29 @@
     1285.0,
     1210.0,
     1210.0,
-    1165.0
+    1160.0
    ],
    "exit": {
     "atr": 69.29,
     "trail": 1117.14,
     "hi22": 1325.0,
-    "sma50": 1223.0
+    "sma50": 1222.9
    },
    "bar": {
     "t": "2026-12-16",
     "o": 1200.0,
     "h": 1205.0,
     "l": 1135.0,
-    "c": 1165.0,
-    "v": 1290000
+    "c": 1160.0,
+    "v": 1308000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 59.3,
-   "score_chg": -3.0,
+   "score_chg": -3.1,
    "reasons": [
     "相對大盤強勢",
-    "跌破 50 日線"
-   ],
-   "alerts": [],
-   "signal": "none",
-   "signal_label": "未達標",
-   "swap": null
-  },
-  {
-   "ticker": "1760",
-   "name": "寶齡富錦",
-   "yahoo": "1760.TW",
-   "theme": "生技醫療",
-   "score": 56.3,
-   "components": {
-    "rs": 68.8,
-    "mf": 58.8,
-    "trend": 40.0,
-    "rebound": 55.0,
-    "risk": 53.2
-   },
-   "price": 47.1,
-   "prev_close": 47.05,
-   "chg_1d_pct": 0.11,
-   "above_sma20": true,
-   "above_sma50": false,
-   "limit": null,
-   "data_date": "2026-12-16",
-   "spark": [
-    48.95,
-    48.95,
-    49.3,
-    49.35,
-    47.7,
-    47.4,
-    47.55,
-    45.65,
-    45.6,
-    44.05,
-    42.1,
-    39.65,
-    40.0,
-    41.45,
-    40.3,
-    40.5,
-    40.3,
-    44.3,
-    42.5,
-    42.25,
-    44.65,
-    45.3,
-    45.35,
-    46.0,
-    48.95,
-    52.3,
-    47.2,
-    47.4,
-    47.05,
-    47.1
-   ],
-   "exit": {
-    "atr": 2.4,
-    "trail": 45.11,
-    "hi22": 52.3,
-    "sma50": 48.2
-   },
-   "bar": {
-    "t": "2026-12-16",
-    "o": 47.35,
-    "h": 47.35,
-    "l": 46.7,
-    "c": 47.1,
-    "v": 79000
-   },
-   "extended": false,
-   "pullback_ok": false,
-   "entry_ok": false,
-   "score_prev": 51.9,
-   "score_chg": 4.4,
-   "reasons": [
     "跌破 50 日線"
    ],
    "alerts": [],
@@ -1503,17 +1435,17 @@
    "name": "創意",
    "yahoo": "3443.TW",
    "theme": "半導體",
-   "score": 55.0,
+   "score": 55.3,
    "components": {
     "rs": 88.3,
-    "mf": 70.3,
+    "mf": 70.5,
     "trend": 40.0,
-    "rebound": 8.8,
-    "risk": 83.8
+    "rebound": 10.5,
+    "risk": 83.7
    },
-   "price": 5880.0,
+   "price": 5935.0,
    "prev_close": 6005.0,
-   "chg_1d_pct": -2.08,
+   "chg_1d_pct": -1.17,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -1548,27 +1480,27 @@
     5915.0,
     5985.0,
     6005.0,
-    5880.0
+    5935.0
    ],
    "exit": {
     "atr": 566.43,
     "trail": 5275.71,
     "hi22": 6975.0,
-    "sma50": 6938.1
+    "sma50": 6939.2
    },
    "bar": {
     "t": "2026-12-16",
     "o": 6000.0,
     "h": 6000.0,
     "l": 5405.0,
-    "c": 5880.0,
-    "v": 1566000
+    "c": 5935.0,
+    "v": 1628000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 59.7,
-   "score_chg": -4.7,
+   "score_chg": -4.4,
    "reasons": [
     "相對大盤強勢",
     "資金流入",
@@ -1578,6 +1510,85 @@
    "alerts": [
     "跌破支撐區"
    ],
+   "signal": "none",
+   "signal_label": "未達標",
+   "swap": null
+  },
+  {
+   "ticker": "1760",
+   "name": "寶齡富錦",
+   "yahoo": "1760.TW",
+   "theme": "生技醫療",
+   "score": 53.6,
+   "components": {
+    "rs": 68.8,
+    "mf": 57.1,
+    "trend": 40.0,
+    "rebound": 40.0,
+    "risk": 53.2
+   },
+   "price": 46.95,
+   "prev_close": 47.05,
+   "chg_1d_pct": -0.21,
+   "above_sma20": true,
+   "above_sma50": false,
+   "limit": null,
+   "data_date": "2026-12-16",
+   "spark": [
+    48.95,
+    48.95,
+    49.3,
+    49.35,
+    47.7,
+    47.4,
+    47.55,
+    45.65,
+    45.6,
+    44.05,
+    42.1,
+    39.65,
+    40.0,
+    41.45,
+    40.3,
+    40.5,
+    40.3,
+    44.3,
+    42.5,
+    42.25,
+    44.65,
+    45.3,
+    45.35,
+    46.0,
+    48.95,
+    52.3,
+    47.2,
+    47.4,
+    47.05,
+    46.95
+   ],
+   "exit": {
+    "atr": 2.4,
+    "trail": 45.11,
+    "hi22": 52.3,
+    "sma50": 48.19
+   },
+   "bar": {
+    "t": "2026-12-16",
+    "o": 47.35,
+    "h": 47.35,
+    "l": 46.7,
+    "c": 46.95,
+    "v": 86000
+   },
+   "extended": false,
+   "pullback_ok": false,
+   "entry_ok": false,
+   "score_prev": 51.9,
+   "score_chg": 1.7,
+   "reasons": [
+    "跌破 50 日線"
+   ],
+   "alerts": [],
    "signal": "none",
    "signal_label": "未達標",
    "swap": null
@@ -1635,8 +1646,8 @@
     202.0
    ],
    "exit": {
-    "atr": 3.54,
-    "trail": 203.39,
+    "atr": 3.57,
+    "trail": 203.29,
     "hi22": 214.0,
     "sma50": 213.17
    },
@@ -1644,9 +1655,9 @@
     "t": "2026-12-16",
     "o": 203.5,
     "h": 204.5,
-    "l": 202.0,
+    "l": 201.5,
     "c": 202.0,
-    "v": 495000
+    "v": 543000
    },
    "extended": false,
    "pullback_ok": false,
@@ -1729,7 +1740,7 @@
     "h": 24.75,
     "l": 24.3,
     "c": 24.5,
-    "v": 6903000
+    "v": 6975000
    },
    "extended": false,
    "pullback_ok": false,
@@ -1751,17 +1762,17 @@
    "name": "兆豐金",
    "yahoo": "2886.TW",
    "theme": "金融",
-   "score": 51.7,
+   "score": 51.3,
    "components": {
-    "rs": 79.2,
+    "rs": 77.9,
     "mf": 29.3,
     "trend": 40.0,
     "rebound": 40.0,
     "risk": 34.2
    },
-   "price": 46.05,
+   "price": 46.0,
    "prev_close": 47.0,
-   "chg_1d_pct": -2.02,
+   "chg_1d_pct": -2.13,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -1796,27 +1807,27 @@
     46.75,
     47.1,
     47.0,
-    46.05
+    46.0
    ],
    "exit": {
     "atr": 1.65,
     "trail": 50.04,
     "hi22": 55.0,
-    "sma50": 51.29
+    "sma50": 51.28
    },
    "bar": {
     "t": "2026-12-16",
     "o": 46.2,
     "h": 46.95,
     "l": 45.8,
-    "c": 46.05,
-    "v": 7204000
+    "c": 46.0,
+    "v": 7429000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 51.1,
-   "score_chg": 0.6,
+   "score_chg": 0.2,
    "reasons": [
     "相對大盤強勢",
     "資金流出",
@@ -1837,12 +1848,12 @@
     "rs": 59.7,
     "mf": 53.3,
     "trend": 20.0,
-    "rebound": 63.9,
+    "rebound": 63.7,
     "risk": 45.1
    },
-   "price": 721.0,
+   "price": 720.0,
    "prev_close": 713.0,
-   "chg_1d_pct": 1.12,
+   "chg_1d_pct": 0.98,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -1877,21 +1888,21 @@
     750.0,
     742.0,
     713.0,
-    721.0
+    720.0
    ],
    "exit": {
     "atr": 31.36,
     "trail": 746.93,
     "hi22": 841.0,
-    "sma50": 867.48
+    "sma50": 867.46
    },
    "bar": {
     "t": "2026-12-16",
     "o": 709.0,
     "h": 728.0,
     "l": 700.0,
-    "c": 721.0,
-    "v": 979000
+    "c": 720.0,
+    "v": 994000
    },
    "extended": false,
    "pullback_ok": false,
@@ -1913,17 +1924,17 @@
    "name": "瑞昱",
    "yahoo": "2379.TW",
    "theme": "半導體",
-   "score": 48.2,
+   "score": 48.8,
    "components": {
-    "rs": 77.9,
-    "mf": 9.1,
+    "rs": 79.2,
+    "mf": 9.3,
     "trend": 20.0,
-    "rebound": 81.2,
+    "rebound": 82.2,
     "risk": 36.2
    },
-   "price": 631.0,
+   "price": 634.0,
    "prev_close": 629.0,
-   "chg_1d_pct": 0.32,
+   "chg_1d_pct": 0.79,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -1958,27 +1969,27 @@
     643.0,
     657.0,
     629.0,
-    631.0
+    634.0
    ],
    "exit": {
     "atr": 35.07,
     "trail": 649.79,
     "hi22": 755.0,
-    "sma50": 733.8
+    "sma50": 733.86
    },
    "bar": {
     "t": "2026-12-16",
     "o": 618.0,
     "h": 642.0,
     "l": 607.0,
-    "c": 631.0,
-    "v": 1857000
+    "c": 634.0,
+    "v": 1895000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 39.9,
-   "score_chg": 8.3,
+   "score_chg": 8.9,
    "reasons": [
     "相對大盤強勢",
     "資金流出",
@@ -1999,14 +2010,14 @@
    "score": 48.2,
    "components": {
     "rs": 84.4,
-    "mf": 17.2,
+    "mf": 17.3,
     "trend": 20.0,
     "rebound": 40.0,
-    "risk": 14.2
+    "risk": 14.0
    },
-   "price": 23.75,
+   "price": 23.8,
    "prev_close": 24.15,
-   "chg_1d_pct": -1.66,
+   "chg_1d_pct": -1.45,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -2041,7 +2052,7 @@
     24.35,
     24.55,
     24.15,
-    23.75
+    23.8
    ],
    "exit": {
     "atr": 0.4714,
@@ -2054,8 +2065,8 @@
     "o": 24.1,
     "h": 24.2,
     "l": 23.65,
-    "c": 23.75,
-    "v": 4834000
+    "c": 23.8,
+    "v": 4994000
    },
    "extended": false,
    "pullback_ok": false,
@@ -2065,89 +2076,6 @@
    "reasons": [
     "相對大盤強勢",
     "資金流出",
-    "空頭排列",
-    "跌破 50 日線"
-   ],
-   "alerts": [
-    "跌破支撐區"
-   ],
-   "signal": "none",
-   "signal_label": "未達標",
-   "swap": null
-  },
-  {
-   "ticker": "3034",
-   "name": "聯詠",
-   "yahoo": "3034.TW",
-   "theme": "半導體",
-   "score": 47.7,
-   "components": {
-    "rs": 58.4,
-    "mf": 71.5,
-    "trend": 20.0,
-    "rebound": 14.8,
-    "risk": 39.4
-   },
-   "price": 422.5,
-   "prev_close": 427.0,
-   "chg_1d_pct": -1.05,
-   "above_sma20": false,
-   "above_sma50": false,
-   "limit": null,
-   "data_date": "2026-12-16",
-   "spark": [
-    510.0,
-    495.5,
-    486.5,
-    477.5,
-    481.0,
-    462.0,
-    474.0,
-    451.0,
-    456.0,
-    458.0,
-    436.5,
-    416.5,
-    431.0,
-    435.5,
-    427.5,
-    446.0,
-    443.0,
-    456.5,
-    450.0,
-    454.5,
-    456.0,
-    449.0,
-    438.5,
-    450.5,
-    439.0,
-    444.0,
-    429.5,
-    438.5,
-    427.0,
-    422.5
-   ],
-   "exit": {
-    "atr": 15.54,
-    "trail": 411.39,
-    "hi22": 458.0,
-    "sma50": 497.06
-   },
-   "bar": {
-    "t": "2026-12-16",
-    "o": 424.0,
-    "h": 427.5,
-    "l": 415.5,
-    "c": 422.5,
-    "v": 781000
-   },
-   "extended": false,
-   "pullback_ok": false,
-   "entry_ok": false,
-   "score_prev": 49.0,
-   "score_chg": -1.3,
-   "reasons": [
-    "資金流入",
     "空頭排列",
     "跌破 50 日線"
    ],
@@ -2161,17 +2089,17 @@
    "name": "智邦",
    "yahoo": "2345.TW",
    "theme": "光通訊",
-   "score": 46.9,
+   "score": 47.5,
    "components": {
-    "rs": 64.9,
-    "mf": 58.3,
+    "rs": 66.2,
+    "mf": 58.5,
     "trend": 40.0,
-    "rebound": 22.6,
-    "risk": 85.9
+    "rebound": 23.8,
+    "risk": 85.8
    },
-   "price": 1565.0,
+   "price": 1575.0,
    "prev_close": 1585.0,
-   "chg_1d_pct": -1.26,
+   "chg_1d_pct": -0.63,
    "above_sma20": true,
    "above_sma50": false,
    "limit": null,
@@ -2206,29 +2134,110 @@
     1535.0,
     1655.0,
     1585.0,
-    1565.0
+    1575.0
    ],
    "exit": {
     "atr": 137.32,
     "trail": 1301.4,
     "hi22": 1713.37,
-    "sma50": 1646.83
+    "sma50": 1647.03
    },
    "bar": {
     "t": "2026-12-16",
     "o": 1560.0,
     "h": 1590.0,
     "l": 1490.0,
-    "c": 1565.0,
-    "v": 2645000
+    "c": 1575.0,
+    "v": 2713000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 47.1,
-   "score_chg": -0.2,
+   "score_chg": 0.4,
    "reasons": [
     "波動大",
+    "跌破 50 日線"
+   ],
+   "alerts": [],
+   "signal": "none",
+   "signal_label": "未達標",
+   "swap": null
+  },
+  {
+   "ticker": "3034",
+   "name": "聯詠",
+   "yahoo": "3034.TW",
+   "theme": "半導體",
+   "score": 47.1,
+   "components": {
+    "rs": 57.1,
+    "mf": 71.3,
+    "trend": 20.0,
+    "rebound": 14.1,
+    "risk": 39.5
+   },
+   "price": 421.0,
+   "prev_close": 427.0,
+   "chg_1d_pct": -1.41,
+   "above_sma20": false,
+   "above_sma50": false,
+   "limit": null,
+   "data_date": "2026-12-16",
+   "spark": [
+    510.0,
+    495.5,
+    486.5,
+    477.5,
+    481.0,
+    462.0,
+    474.0,
+    451.0,
+    456.0,
+    458.0,
+    436.5,
+    416.5,
+    431.0,
+    435.5,
+    427.5,
+    446.0,
+    443.0,
+    456.5,
+    450.0,
+    454.5,
+    456.0,
+    449.0,
+    438.5,
+    450.5,
+    439.0,
+    444.0,
+    429.5,
+    438.5,
+    427.0,
+    421.0
+   ],
+   "exit": {
+    "atr": 15.54,
+    "trail": 411.39,
+    "hi22": 458.0,
+    "sma50": 497.03
+   },
+   "bar": {
+    "t": "2026-12-16",
+    "o": 424.0,
+    "h": 427.5,
+    "l": 415.5,
+    "c": 421.0,
+    "v": 789000
+   },
+   "extended": false,
+   "pullback_ok": false,
+   "entry_ok": false,
+   "score_prev": 49.0,
+   "score_chg": -1.9,
+   "reasons": [
+    "資金流入",
+    "空頭排列",
     "跌破 50 日線"
    ],
    "alerts": [],
@@ -2300,7 +2309,7 @@
     "h": 262.5,
     "l": 253.5,
     "c": 261.0,
-    "v": 5342000
+    "v": 5465000
    },
    "extended": false,
    "pullback_ok": false,
@@ -2327,7 +2336,7 @@
    "score": 43.5,
    "components": {
     "rs": 76.6,
-    "mf": 60.3,
+    "mf": 60.2,
     "trend": 0.0,
     "rebound": 26.5,
     "risk": 85.3
@@ -2383,7 +2392,7 @@
     "h": 1410.0,
     "l": 1290.0,
     "c": 1345.0,
-    "v": 1133000
+    "v": 1154000
    },
    "extended": false,
    "pullback_ok": false,
@@ -2404,101 +2413,21 @@
    "swap": null
   },
   {
-   "ticker": "2330",
-   "name": "台積電",
-   "yahoo": "2330.TW",
-   "theme": "半導體",
-   "score": 43.0,
-   "components": {
-    "rs": 61.0,
-    "mf": 38.3,
-    "trend": 20.0,
-    "rebound": 32.6,
-    "risk": 37.7
-   },
-   "price": 1990.0,
-   "prev_close": 2000.0,
-   "chg_1d_pct": -0.5,
-   "above_sma20": false,
-   "above_sma50": false,
-   "limit": null,
-   "data_date": "2026-12-16",
-   "spark": [
-    2240.0,
-    2135.0,
-    2235.0,
-    2285.0,
-    2395.0,
-    2340.0,
-    2350.0,
-    2215.0,
-    2170.0,
-    2175.0,
-    2100.0,
-    2000.0,
-    2030.0,
-    2230.0,
-    2150.0,
-    2145.0,
-    2180.0,
-    2280.0,
-    2280.0,
-    2310.0,
-    2315.0,
-    2260.0,
-    2140.0,
-    2130.0,
-    2120.0,
-    2110.0,
-    2010.0,
-    2050.0,
-    2000.0,
-    1990.0
-   ],
-   "exit": {
-    "atr": 67.86,
-    "trail": 2111.43,
-    "hi22": 2315.0,
-    "sma50": 2279.6
-   },
-   "bar": {
-    "t": "2026-12-16",
-    "o": 1980.0,
-    "h": 2000.0,
-    "l": 1960.0,
-    "c": 1990.0,
-    "v": 15077000
-   },
-   "extended": false,
-   "pullback_ok": false,
-   "entry_ok": false,
-   "score_prev": 43.1,
-   "score_chg": -0.1,
-   "reasons": [
-    "空頭排列",
-    "跌破 50 日線"
-   ],
-   "alerts": [],
-   "signal": "none",
-   "signal_label": "未達標",
-   "swap": null
-  },
-  {
    "ticker": "2801",
    "name": "彰銀",
    "yahoo": "2801.TW",
    "theme": "金融",
-   "score": 42.5,
+   "score": 43.0,
    "components": {
-    "rs": 71.4,
-    "mf": 24.9,
+    "rs": 72.7,
+    "mf": 25.2,
     "trend": 20.0,
-    "rebound": 27.6,
-    "risk": 33.3
+    "rebound": 28.1,
+    "risk": 33.1
    },
-   "price": 23.25,
+   "price": 23.3,
    "prev_close": 23.85,
-   "chg_1d_pct": -2.52,
+   "chg_1d_pct": -2.31,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -2533,7 +2462,7 @@
     25.0,
     24.8,
     23.85,
-    23.25
+    23.3
    ],
    "exit": {
     "atr": 0.6143,
@@ -2546,14 +2475,14 @@
     "o": 23.5,
     "h": 23.55,
     "l": 23.1,
-    "c": 23.25,
-    "v": 12163000
+    "c": 23.3,
+    "v": 12492000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 47.9,
-   "score_chg": -5.4,
+   "score_chg": -4.9,
    "reasons": [
     "相對大盤強勢",
     "資金流出",
@@ -2568,21 +2497,101 @@
    "swap": null
   },
   {
+   "ticker": "2330",
+   "name": "台積電",
+   "yahoo": "2330.TW",
+   "theme": "半導體",
+   "score": 42.8,
+   "components": {
+    "rs": 61.0,
+    "mf": 38.0,
+    "trend": 20.0,
+    "rebound": 32.1,
+    "risk": 38.0
+   },
+   "price": 1985.0,
+   "prev_close": 2000.0,
+   "chg_1d_pct": -0.75,
+   "above_sma20": false,
+   "above_sma50": false,
+   "limit": null,
+   "data_date": "2026-12-16",
+   "spark": [
+    2240.0,
+    2135.0,
+    2235.0,
+    2285.0,
+    2395.0,
+    2340.0,
+    2350.0,
+    2215.0,
+    2170.0,
+    2175.0,
+    2100.0,
+    2000.0,
+    2030.0,
+    2230.0,
+    2150.0,
+    2145.0,
+    2180.0,
+    2280.0,
+    2280.0,
+    2310.0,
+    2315.0,
+    2260.0,
+    2140.0,
+    2130.0,
+    2120.0,
+    2110.0,
+    2010.0,
+    2050.0,
+    2000.0,
+    1985.0
+   ],
+   "exit": {
+    "atr": 67.86,
+    "trail": 2111.43,
+    "hi22": 2315.0,
+    "sma50": 2279.5
+   },
+   "bar": {
+    "t": "2026-12-16",
+    "o": 1980.0,
+    "h": 2000.0,
+    "l": 1960.0,
+    "c": 1985.0,
+    "v": 15424000
+   },
+   "extended": false,
+   "pullback_ok": false,
+   "entry_ok": false,
+   "score_prev": 43.1,
+   "score_chg": -0.3,
+   "reasons": [
+    "空頭排列",
+    "跌破 50 日線"
+   ],
+   "alerts": [],
+   "signal": "none",
+   "signal_label": "未達標",
+   "swap": null
+  },
+  {
    "ticker": "2890",
    "name": "永豐金",
    "yahoo": "2890.TW",
    "theme": "金融",
-   "score": 42.1,
+   "score": 42.6,
    "components": {
-    "rs": 57.1,
-    "mf": 52.1,
+    "rs": 58.4,
+    "mf": 52.0,
     "trend": 20.0,
-    "rebound": 20.2,
-    "risk": 51.2
+    "rebound": 21.1,
+    "risk": 50.6
    },
-   "price": 33.75,
+   "price": 33.9,
    "prev_close": 35.65,
-   "chg_1d_pct": -5.33,
+   "chg_1d_pct": -4.91,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -2617,7 +2626,7 @@
     36.15,
     36.8,
     35.65,
-    33.75
+    33.9
    ],
    "exit": {
     "atr": 1.87,
@@ -2630,14 +2639,14 @@
     "o": 34.55,
     "h": 35.15,
     "l": 33.05,
-    "c": 33.75,
-    "v": 17977000
+    "c": 33.9,
+    "v": 18189000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 45.4,
-   "score_chg": -3.3,
+   "score_chg": -2.8,
    "reasons": [
     "空頭排列",
     "跌破 50 日線"
@@ -2654,17 +2663,17 @@
    "name": "第一金",
    "yahoo": "2892.TW",
    "theme": "金融",
-   "score": 41.6,
+   "score": 41.2,
    "components": {
-    "rs": 72.7,
+    "rs": 71.4,
     "mf": 23.6,
     "trend": 20.0,
-    "rebound": 25.2,
-    "risk": 39.5
+    "rebound": 25.5,
+    "risk": 39.3
    },
-   "price": 33.2,
+   "price": 33.25,
    "prev_close": 34.25,
-   "chg_1d_pct": -3.07,
+   "chg_1d_pct": -2.92,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -2699,7 +2708,7 @@
     35.7,
     35.5,
     34.25,
-    33.2
+    33.25
    ],
    "exit": {
     "atr": 1.7,
@@ -2712,14 +2721,14 @@
     "o": 33.95,
     "h": 34.2,
     "l": 32.85,
-    "c": 33.2,
-    "v": 10102000
+    "c": 33.25,
+    "v": 10336000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 46.3,
-   "score_chg": -4.7,
+   "score_chg": -5.1,
    "reasons": [
     "相對大盤強勢",
     "資金流出",
@@ -2742,11 +2751,11 @@
     "mf": 20.9,
     "trend": 20.0,
     "rebound": 40.0,
-    "risk": 42.2
+    "risk": 42.3
    },
-   "price": 52.3,
+   "price": 52.2,
    "prev_close": 55.8,
-   "chg_1d_pct": -6.27,
+   "chg_1d_pct": -6.45,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -2781,7 +2790,7 @@
     58.8,
     59.0,
     55.8,
-    52.3
+    52.2
    ],
    "exit": {
     "atr": 3.46,
@@ -2794,8 +2803,8 @@
     "o": 56.3,
     "h": 56.3,
     "l": 50.3,
-    "c": 52.3,
-    "v": 1274000
+    "c": 52.2,
+    "v": 1279000
    },
    "extended": false,
    "pullback_ok": false,
@@ -2817,17 +2826,17 @@
    "name": "中鋼",
    "yahoo": "2002.TW",
    "theme": "航運原物料",
-   "score": 39.5,
+   "score": 39.6,
    "components": {
     "rs": 75.3,
     "mf": 12.3,
     "trend": 0.0,
     "rebound": 40.0,
-    "risk": 21.3
+    "risk": 21.0
    },
-   "price": 16.8,
+   "price": 16.85,
    "prev_close": 16.95,
-   "chg_1d_pct": -0.88,
+   "chg_1d_pct": -0.59,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -2862,7 +2871,7 @@
     17.1,
     17.1,
     16.95,
-    16.8
+    16.85
    ],
    "exit": {
     "atr": 0.4107,
@@ -2875,14 +2884,14 @@
     "o": 16.95,
     "h": 17.0,
     "l": 16.7,
-    "c": 16.8,
-    "v": 12574000
+    "c": 16.85,
+    "v": 12668000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 38.7,
-   "score_chg": 0.8,
+   "score_chg": 0.9,
    "reasons": [
     "相對大盤強勢",
     "資金流出",
@@ -2899,17 +2908,17 @@
    "name": "華南金",
    "yahoo": "2880.TW",
    "theme": "金融",
-   "score": 39.3,
+   "score": 39.1,
    "components": {
-    "rs": 66.2,
-    "mf": 26.8,
+    "rs": 64.9,
+    "mf": 26.9,
     "trend": 20.0,
-    "rebound": 23.5,
-    "risk": 48.3
+    "rebound": 24.2,
+    "risk": 47.8
    },
-   "price": 38.3,
+   "price": 38.45,
    "prev_close": 40.35,
-   "chg_1d_pct": -5.08,
+   "chg_1d_pct": -4.71,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -2944,27 +2953,27 @@
     40.55,
     41.75,
     40.35,
-    38.3
+    38.45
    ],
    "exit": {
     "atr": 1.97,
     "trail": 44.89,
     "hi22": 50.8,
-    "sma50": 46.7
+    "sma50": 46.71
    },
    "bar": {
     "t": "2026-12-16",
     "o": 40.1,
     "h": 40.15,
     "l": 38.2,
-    "c": 38.3,
-    "v": 8169000
+    "c": 38.45,
+    "v": 8404000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 48.0,
-   "score_chg": -8.7,
+   "score_chg": -8.9,
    "reasons": [
     "資金流出",
     "空頭排列",
@@ -2978,14 +2987,95 @@
    "swap": null
   },
   {
+   "ticker": "1519",
+   "name": "華城",
+   "yahoo": "1519.TW",
+   "theme": "重電",
+   "score": 37.4,
+   "components": {
+    "rs": 45.5,
+    "mf": 57.4,
+    "trend": 20.0,
+    "rebound": 20.7,
+    "risk": 76.4
+   },
+   "price": 486.0,
+   "prev_close": 483.0,
+   "chg_1d_pct": 0.62,
+   "above_sma20": false,
+   "above_sma50": false,
+   "limit": null,
+   "data_date": "2026-12-16",
+   "spark": [
+    493.5,
+    452.0,
+    497.0,
+    492.5,
+    516.0,
+    479.0,
+    505.0,
+    483.5,
+    467.5,
+    478.0,
+    468.0,
+    421.5,
+    425.0,
+    467.5,
+    433.0,
+    476.0,
+    484.0,
+    532.0,
+    557.0,
+    525.0,
+    560.0,
+    550.0,
+    512.0,
+    509.0,
+    492.5,
+    494.5,
+    483.0,
+    485.5,
+    483.0,
+    486.0
+   ],
+   "exit": {
+    "atr": 30.21,
+    "trail": 469.36,
+    "hi22": 560.0,
+    "sma50": 543.63
+   },
+   "bar": {
+    "t": "2026-12-16",
+    "o": 478.0,
+    "h": 488.0,
+    "l": 474.5,
+    "c": 486.0,
+    "v": 870000
+   },
+   "extended": false,
+   "pullback_ok": false,
+   "entry_ok": false,
+   "score_prev": 28.7,
+   "score_chg": 8.7,
+   "reasons": [
+    "空頭排列",
+    "波動大",
+    "跌破 50 日線"
+   ],
+   "alerts": [],
+   "signal": "none",
+   "signal_label": "未達標",
+   "swap": null
+  },
+  {
    "ticker": "5274",
    "name": "信驊",
    "yahoo": "5274.TWO",
    "theme": "半導體",
-   "score": 37.3,
+   "score": 37.2,
    "components": {
     "rs": 35.1,
-    "mf": 71.7,
+    "mf": 71.5,
     "trend": 40.0,
     "rebound": 0.0,
     "risk": 91.7
@@ -3030,107 +3120,26 @@
     10585.0
    ],
    "exit": {
-    "atr": 931.07,
-    "trail": 9341.79,
+    "atr": 932.5,
+    "trail": 9337.5,
     "hi22": 12135.0,
     "sma50": 13032.6
    },
    "bar": {
     "t": "2026-12-16",
     "o": 10600.0,
-    "h": 10600.0,
+    "h": 10620.0,
     "l": 9825.0,
     "c": 10585.0,
-    "v": 176000
+    "v": 191000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 31.8,
-   "score_chg": 5.5,
+   "score_chg": 5.4,
    "reasons": [
     "資金流入",
-    "波動大",
-    "跌破 50 日線"
-   ],
-   "alerts": [],
-   "signal": "none",
-   "signal_label": "未達標",
-   "swap": null
-  },
-  {
-   "ticker": "1519",
-   "name": "華城",
-   "yahoo": "1519.TW",
-   "theme": "重電",
-   "score": 37.3,
-   "components": {
-    "rs": 45.5,
-    "mf": 57.2,
-    "trend": 20.0,
-    "rebound": 19.9,
-    "risk": 76.4
-   },
-   "price": 484.0,
-   "prev_close": 483.0,
-   "chg_1d_pct": 0.21,
-   "above_sma20": false,
-   "above_sma50": false,
-   "limit": null,
-   "data_date": "2026-12-16",
-   "spark": [
-    493.5,
-    452.0,
-    497.0,
-    492.5,
-    516.0,
-    479.0,
-    505.0,
-    483.5,
-    467.5,
-    478.0,
-    468.0,
-    421.5,
-    425.0,
-    467.5,
-    433.0,
-    476.0,
-    484.0,
-    532.0,
-    557.0,
-    525.0,
-    560.0,
-    550.0,
-    512.0,
-    509.0,
-    492.5,
-    494.5,
-    483.0,
-    485.5,
-    483.0,
-    484.0
-   ],
-   "exit": {
-    "atr": 30.11,
-    "trail": 469.68,
-    "hi22": 560.0,
-    "sma50": 543.59
-   },
-   "bar": {
-    "t": "2026-12-16",
-    "o": 478.0,
-    "h": 486.5,
-    "l": 474.5,
-    "c": 484.0,
-    "v": 796000
-   },
-   "extended": false,
-   "pullback_ok": false,
-   "entry_ok": false,
-   "score_prev": 28.7,
-   "score_chg": 8.6,
-   "reasons": [
-    "空頭排列",
     "波動大",
     "跌破 50 日線"
    ],
@@ -3147,7 +3156,7 @@
    "score": 37.0,
    "components": {
     "rs": 62.3,
-    "mf": 19.4,
+    "mf": 19.3,
     "trend": 20.0,
     "rebound": 20.7,
     "risk": 36.9
@@ -3203,7 +3212,7 @@
     "h": 37.5,
     "l": 35.9,
     "c": 36.2,
-    "v": 15912000
+    "v": 16167000
    },
    "extended": false,
    "pullback_ok": false,
@@ -3286,7 +3295,7 @@
     "h": 206.0,
     "l": 201.0,
     "c": 204.5,
-    "v": 18415000
+    "v": 18679000
    },
    "extended": false,
    "pullback_ok": false,
@@ -3311,14 +3320,14 @@
    "score": 35.3,
    "components": {
     "rs": 67.5,
-    "mf": 29.8,
+    "mf": 29.7,
     "trend": 20.0,
     "rebound": 0.0,
-    "risk": 64.2
+    "risk": 64.1
    },
-   "price": 51.5,
+   "price": 51.6,
    "prev_close": 54.1,
-   "chg_1d_pct": -4.81,
+   "chg_1d_pct": -4.62,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -3353,7 +3362,7 @@
     56.0,
     56.1,
     54.1,
-    51.5
+    51.6
    ],
    "exit": {
     "atr": 2.83,
@@ -3366,8 +3375,8 @@
     "o": 53.4,
     "h": 53.5,
     "l": 50.5,
-    "c": 51.5,
-    "v": 14565000
+    "c": 51.6,
+    "v": 14992000
    },
    "extended": false,
    "pullback_ok": false,
@@ -3391,17 +3400,17 @@
    "name": "士電",
    "yahoo": "1503.TW",
    "theme": "重電",
-   "score": 34.9,
+   "score": 35.1,
    "components": {
     "rs": 46.8,
-    "mf": 48.9,
+    "mf": 49.1,
     "trend": 0.0,
-    "rebound": 26.0,
+    "rebound": 26.7,
     "risk": 52.3
    },
-   "price": 152.5,
+   "price": 153.0,
    "prev_close": 154.5,
-   "chg_1d_pct": -1.29,
+   "chg_1d_pct": -0.97,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -3436,27 +3445,27 @@
     155.5,
     158.0,
     154.5,
-    152.5
+    153.0
    ],
    "exit": {
     "atr": 5.79,
     "trail": 153.64,
     "hi22": 171.0,
-    "sma50": 174.25
+    "sma50": 174.26
    },
    "bar": {
     "t": "2026-12-16",
     "o": 152.5,
     "h": 154.5,
     "l": 150.0,
-    "c": 152.5,
-    "v": 346000
+    "c": 153.0,
+    "v": 351000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 36.0,
-   "score_chg": -1.1,
+   "score_chg": -0.9,
    "reasons": [
     "空頭排列",
     "跌破 50 日線"
@@ -3530,7 +3539,7 @@
     "h": 53.8,
     "l": 52.7,
     "c": 53.4,
-    "v": 341000
+    "v": 347000
    },
    "extended": false,
    "pullback_ok": false,
@@ -3551,9 +3560,9 @@
    "name": "日月光投控",
    "yahoo": "3711.TW",
    "theme": "半導體",
-   "score": 33.4,
+   "score": 33.7,
    "components": {
-    "rs": 50.6,
+    "rs": 51.9,
     "mf": 46.4,
     "trend": 20.0,
     "rebound": 0.0,
@@ -3610,13 +3619,13 @@
     "h": 477.0,
     "l": 446.0,
     "c": 471.5,
-    "v": 13304000
+    "v": 13512000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 33.2,
-   "score_chg": 0.2,
+   "score_chg": 0.5,
    "reasons": [
     "空頭排列",
     "波動大",
@@ -3635,7 +3644,7 @@
    "score": 32.2,
    "components": {
     "rs": 49.4,
-    "mf": 22.7,
+    "mf": 22.6,
     "trend": 20.0,
     "rebound": 16.8,
     "risk": 47.8
@@ -3691,7 +3700,7 @@
     "h": 116.5,
     "l": 113.0,
     "c": 115.5,
-    "v": 10685000
+    "v": 11153000
    },
    "extended": false,
    "pullback_ok": false,
@@ -3709,104 +3718,21 @@
    "swap": null
   },
   {
-   "ticker": "3231",
-   "name": "緯創",
-   "yahoo": "3231.TW",
-   "theme": "AI伺服器",
-   "score": 32.0,
-   "components": {
-    "rs": 51.9,
-    "mf": 23.4,
-    "trend": 20.0,
-    "rebound": 12.6,
-    "risk": 53.4
-   },
-   "price": 136.0,
-   "prev_close": 141.0,
-   "chg_1d_pct": -3.55,
-   "above_sma20": false,
-   "above_sma50": false,
-   "limit": null,
-   "data_date": "2026-12-16",
-   "spark": [
-    168.5,
-    160.0,
-    168.5,
-    171.0,
-    174.5,
-    170.0,
-    171.0,
-    159.0,
-    157.0,
-    162.0,
-    156.0,
-    147.0,
-    148.5,
-    163.0,
-    152.0,
-    167.0,
-    162.0,
-    167.0,
-    167.0,
-    165.0,
-    167.0,
-    164.0,
-    157.0,
-    159.0,
-    155.5,
-    156.5,
-    149.0,
-    146.5,
-    141.0,
-    136.0
-   ],
-   "exit": {
-    "atr": 7.0,
-    "trail": 146.0,
-    "hi22": 167.0,
-    "sma50": 170.15
-   },
-   "bar": {
-    "t": "2026-12-16",
-    "o": 138.0,
-    "h": 138.5,
-    "l": 130.5,
-    "c": 136.0,
-    "v": 28189000
-   },
-   "extended": false,
-   "pullback_ok": false,
-   "entry_ok": false,
-   "score_prev": 36.0,
-   "score_chg": -4.0,
-   "reasons": [
-    "資金流出",
-    "空頭排列",
-    "跌破 50 日線"
-   ],
-   "alerts": [
-    "跌破支撐區"
-   ],
-   "signal": "none",
-   "signal_label": "未達標",
-   "swap": null
-  },
-  {
    "ticker": "2885",
    "name": "元大金",
    "yahoo": "2885.TW",
    "theme": "金融",
-   "score": 31.7,
+   "score": 32.2,
    "components": {
-    "rs": 40.3,
-    "mf": 31.2,
+    "rs": 41.6,
+    "mf": 31.3,
     "trend": 20.0,
-    "rebound": 16.3,
-    "risk": 46.6
+    "rebound": 17.0,
+    "risk": 46.1
    },
-   "price": 52.2,
+   "price": 52.4,
    "prev_close": 55.0,
-   "chg_1d_pct": -5.09,
+   "chg_1d_pct": -4.73,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -3841,7 +3767,7 @@
     59.4,
     58.0,
     55.0,
-    52.2
+    52.4
    ],
    "exit": {
     "atr": 2.46,
@@ -3854,14 +3780,14 @@
     "o": 54.0,
     "h": 54.5,
     "l": 51.6,
-    "c": 52.2,
-    "v": 11946000
+    "c": 52.4,
+    "v": 12124000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 36.8,
-   "score_chg": -5.1,
+   "score_chg": -4.6,
    "reasons": [
     "資金流出",
     "空頭排列",
@@ -3877,17 +3803,17 @@
    "name": "國泰金",
    "yahoo": "2882.TW",
    "theme": "金融",
-   "score": 31.6,
+   "score": 31.9,
    "components": {
     "rs": 48.1,
-    "mf": 13.8,
+    "mf": 14.0,
     "trend": 20.0,
-    "rebound": 26.3,
-    "risk": 42.2
+    "rebound": 27.4,
+    "risk": 41.6
    },
-   "price": 87.2,
+   "price": 87.7,
    "prev_close": 90.6,
-   "chg_1d_pct": -3.75,
+   "chg_1d_pct": -3.2,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -3922,33 +3848,116 @@
     93.1,
     93.5,
     90.6,
-    87.2
+    87.7
    ],
    "exit": {
     "atr": 3.71,
     "trail": 99.88,
     "hi22": 111.0,
-    "sma50": 106.81
+    "sma50": 106.82
    },
    "bar": {
     "t": "2026-12-16",
     "o": 88.5,
     "h": 89.7,
     "l": 85.9,
-    "c": 87.2,
-    "v": 13340000
+    "c": 87.7,
+    "v": 13662000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 37.5,
-   "score_chg": -5.9,
+   "score_chg": -5.6,
    "reasons": [
     "資金流出",
     "空頭排列",
     "跌破 50 日線"
    ],
    "alerts": [],
+   "signal": "none",
+   "signal_label": "未達標",
+   "swap": null
+  },
+  {
+   "ticker": "3231",
+   "name": "緯創",
+   "yahoo": "3231.TW",
+   "theme": "AI伺服器",
+   "score": 31.4,
+   "components": {
+    "rs": 50.6,
+    "mf": 23.0,
+    "trend": 20.0,
+    "rebound": 12.0,
+    "risk": 53.8
+   },
+   "price": 135.5,
+   "prev_close": 141.0,
+   "chg_1d_pct": -3.9,
+   "above_sma20": false,
+   "above_sma50": false,
+   "limit": null,
+   "data_date": "2026-12-16",
+   "spark": [
+    168.5,
+    160.0,
+    168.5,
+    171.0,
+    174.5,
+    170.0,
+    171.0,
+    159.0,
+    157.0,
+    162.0,
+    156.0,
+    147.0,
+    148.5,
+    163.0,
+    152.0,
+    167.0,
+    162.0,
+    167.0,
+    167.0,
+    165.0,
+    167.0,
+    164.0,
+    157.0,
+    159.0,
+    155.5,
+    156.5,
+    149.0,
+    146.5,
+    141.0,
+    135.5
+   ],
+   "exit": {
+    "atr": 7.0,
+    "trail": 146.0,
+    "hi22": 167.0,
+    "sma50": 170.14
+   },
+   "bar": {
+    "t": "2026-12-16",
+    "o": 138.0,
+    "h": 138.5,
+    "l": 130.5,
+    "c": 135.5,
+    "v": 28602000
+   },
+   "extended": false,
+   "pullback_ok": false,
+   "entry_ok": false,
+   "score_prev": 36.0,
+   "score_chg": -4.6,
+   "reasons": [
+    "資金流出",
+    "空頭排列",
+    "跌破 50 日線"
+   ],
+   "alerts": [
+    "跌破支撐區"
+   ],
    "signal": "none",
    "signal_label": "未達標",
    "swap": null
@@ -3961,14 +3970,14 @@
    "score": 31.3,
    "components": {
     "rs": 44.2,
-    "mf": 35.3,
+    "mf": 35.4,
     "trend": 0.0,
     "rebound": 45.0,
     "risk": 75.5
    },
-   "price": 1385.0,
+   "price": 1390.0,
    "prev_close": 1370.0,
-   "chg_1d_pct": 1.09,
+   "chg_1d_pct": 1.46,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -4003,21 +4012,21 @@
     1400.0,
     1395.0,
     1370.0,
-    1385.0
+    1390.0
    ],
    "exit": {
-    "atr": 107.5,
-    "trail": 1412.5,
+    "atr": 107.86,
+    "trail": 1411.43,
     "hi22": 1735.0,
-    "sma50": 1703.8
+    "sma50": 1703.9
    },
    "bar": {
     "t": "2026-12-16",
     "o": 1380.0,
-    "h": 1395.0,
+    "h": 1400.0,
     "l": 1320.0,
-    "c": 1385.0,
-    "v": 1732000
+    "c": 1390.0,
+    "v": 1802000
    },
    "extended": false,
    "pullback_ok": false,
@@ -4098,7 +4107,7 @@
     "h": 130.5,
     "l": 127.0,
     "c": 129.5,
-    "v": 593000
+    "v": 598000
    },
    "extended": false,
    "pullback_ok": false,
@@ -4122,10 +4131,10 @@
    "name": "保瑞",
    "yahoo": "6472.TW",
    "theme": "生技醫療",
-   "score": 28.5,
+   "score": 28.1,
    "components": {
-    "rs": 41.6,
-    "mf": 29.3,
+    "rs": 40.3,
+    "mf": 29.2,
     "trend": 20.0,
     "rebound": 8.4,
     "risk": 65.4
@@ -4181,13 +4190,13 @@
     "h": 309.5,
     "l": 294.0,
     "c": 303.0,
-    "v": 624000
+    "v": 633000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 28.8,
-   "score_chg": -0.3,
+   "score_chg": -0.7,
    "reasons": [
     "資金流出",
     "空頭排列",
@@ -4206,14 +4215,14 @@
    "score": 28.0,
    "components": {
     "rs": 28.6,
-    "mf": 73.1,
+    "mf": 73.2,
     "trend": 0.0,
     "rebound": 0.0,
     "risk": 88.3
    },
-   "price": 158.0,
+   "price": 159.0,
    "prev_close": 167.0,
-   "chg_1d_pct": -5.39,
+   "chg_1d_pct": -4.79,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -4248,21 +4257,21 @@
     203.5,
     183.5,
     167.0,
-    158.0
+    159.0
    ],
    "exit": {
     "atr": 17.64,
     "trail": 182.57,
     "hi22": 235.5,
-    "sma50": 205.33
+    "sma50": 205.35
    },
    "bar": {
     "t": "2026-12-16",
     "o": 168.0,
     "h": 169.0,
     "l": 150.5,
-    "c": 158.0,
-    "v": 29605000
+    "c": 159.0,
+    "v": 30061000
    },
    "extended": false,
    "pullback_ok": false,
@@ -4292,11 +4301,11 @@
     "mf": 66.0,
     "trend": 0.0,
     "rebound": 0.0,
-    "risk": 95.6
+    "risk": 95.5
    },
-   "price": 3415.0,
+   "price": 3425.0,
    "prev_close": 3550.0,
-   "chg_1d_pct": -3.8,
+   "chg_1d_pct": -3.52,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -4331,21 +4340,21 @@
     3590.0,
     3660.0,
     3550.0,
-    3415.0
+    3425.0
    ],
    "exit": {
     "atr": 317.86,
     "trail": 3641.43,
     "hi22": 4595.0,
-    "sma50": 4364.7
+    "sma50": 4364.9
    },
    "bar": {
     "t": "2026-12-16",
     "o": 3550.0,
     "h": 3580.0,
     "l": 3265.0,
-    "c": 3415.0,
-    "v": 2947000
+    "c": 3425.0,
+    "v": 2985000
    },
    "extended": false,
    "pullback_ok": false,
@@ -4427,7 +4436,7 @@
     "h": 105.5,
     "l": 100.0,
     "c": 104.5,
-    "v": 4360000
+    "v": 4392000
    },
    "extended": false,
    "pullback_ok": false,
@@ -4450,17 +4459,17 @@
    "name": "奇鋐",
    "yahoo": "3017.TW",
    "theme": "AI伺服器",
-   "score": 25.9,
+   "score": 26.0,
    "components": {
     "rs": 42.9,
-    "mf": 30.0,
+    "mf": 30.1,
     "trend": 20.0,
     "rebound": 0.0,
-    "risk": 84.4
+    "risk": 84.0
    },
-   "price": 2140.0,
+   "price": 2150.0,
    "prev_close": 2205.0,
-   "chg_1d_pct": -2.95,
+   "chg_1d_pct": -2.49,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -4495,27 +4504,27 @@
     2285.0,
     2335.0,
     2205.0,
-    2140.0
+    2150.0
    ],
    "exit": {
     "atr": 200.71,
     "trail": 2442.86,
     "hi22": 3045.0,
-    "sma50": 2864.1
+    "sma50": 2864.3
    },
    "bar": {
     "t": "2026-12-16",
     "o": 2195.0,
     "h": 2205.0,
     "l": 2040.0,
-    "c": 2140.0,
-    "v": 1972000
+    "c": 2150.0,
+    "v": 2037000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 25.8,
-   "score_chg": 0.1,
+   "score_chg": 0.2,
    "reasons": [
     "資金流出",
     "空頭排列",
@@ -4535,14 +4544,14 @@
    "score": 23.6,
    "components": {
     "rs": 23.4,
-    "mf": 50.4,
+    "mf": 50.3,
     "trend": 0.0,
     "rebound": 0.0,
-    "risk": 60.3
+    "risk": 60.4
    },
-   "price": 37.95,
+   "price": 37.9,
    "prev_close": 38.7,
-   "chg_1d_pct": -1.94,
+   "chg_1d_pct": -2.07,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -4577,7 +4586,7 @@
     39.95,
     39.45,
     38.7,
-    37.95
+    37.9
    ],
    "exit": {
     "atr": 1.55,
@@ -4590,8 +4599,8 @@
     "o": 38.1,
     "h": 38.4,
     "l": 37.4,
-    "c": 37.95,
-    "v": 3455000
+    "c": 37.9,
+    "v": 3594000
    },
    "extended": false,
    "pullback_ok": false,
@@ -4616,17 +4625,17 @@
    "name": "欣興",
    "yahoo": "3037.TW",
    "theme": "AI伺服器",
-   "score": 23.1,
+   "score": 23.2,
    "components": {
     "rs": 15.6,
-    "mf": 57.2,
+    "mf": 57.4,
     "trend": 20.0,
     "rebound": 0.0,
-    "risk": 98.5
+    "risk": 98.3
    },
-   "price": 525.0,
+   "price": 529.0,
    "prev_close": 564.0,
-   "chg_1d_pct": -6.91,
+   "chg_1d_pct": -6.21,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -4661,27 +4670,27 @@
     604.0,
     605.0,
     564.0,
-    525.0
+    529.0
    ],
    "exit": {
     "atr": 62.07,
     "trail": 639.79,
     "hi22": 826.0,
-    "sma50": 854.36
+    "sma50": 854.44
    },
    "bar": {
     "t": "2026-12-16",
     "o": 555.0,
     "h": 555.0,
     "l": 508.0,
-    "c": 525.0,
-    "v": 23002000
+    "c": 529.0,
+    "v": 23564000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 25.6,
-   "score_chg": -2.5,
+   "score_chg": -2.4,
    "reasons": [
     "相對大盤弱勢",
     "空頭排列",
@@ -4698,17 +4707,17 @@
    "name": "雙鴻",
    "yahoo": "3324.TWO",
    "theme": "AI伺服器",
-   "score": 22.1,
+   "score": 22.2,
    "components": {
     "rs": 20.8,
-    "mf": 45.4,
+    "mf": 45.5,
     "trend": 20.0,
     "rebound": 0.0,
-    "risk": 94.5
+    "risk": 94.3
    },
-   "price": 708.0,
+   "price": 711.0,
    "prev_close": 765.0,
-   "chg_1d_pct": -7.45,
+   "chg_1d_pct": -7.06,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -4743,27 +4752,27 @@
     816.0,
     808.0,
     765.0,
-    708.0
+    711.0
    ],
    "exit": {
     "atr": 71.07,
     "trail": 769.79,
     "hi22": 983.0,
-    "sma50": 1129.66
+    "sma50": 1129.72
    },
    "bar": {
     "t": "2026-12-16",
     "o": 748.0,
     "h": 753.0,
     "l": 689.0,
-    "c": 708.0,
-    "v": 2576000
+    "c": 711.0,
+    "v": 2623000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 23.8,
-   "score_chg": -1.7,
+   "score_chg": -1.6,
    "reasons": [
     "相對大盤弱勢",
     "空頭排列",
@@ -4780,17 +4789,17 @@
    "name": "聯發科",
    "yahoo": "2454.TW",
    "theme": "半導體",
-   "score": 21.5,
+   "score": 22.0,
    "components": {
-    "rs": 37.7,
+    "rs": 39.0,
     "mf": 14.5,
     "trend": 20.0,
     "rebound": 0.0,
-    "risk": 73.9
+    "risk": 73.5
    },
-   "price": 3320.0,
+   "price": 3335.0,
    "prev_close": 3355.0,
-   "chg_1d_pct": -1.04,
+   "chg_1d_pct": -0.6,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -4825,109 +4834,27 @@
     3485.0,
     3450.0,
     3355.0,
-    3320.0
+    3335.0
    ],
    "exit": {
     "atr": 238.57,
     "trail": 3444.29,
     "hi22": 4160.0,
-    "sma50": 3934.5
+    "sma50": 3934.8
    },
    "bar": {
     "t": "2026-12-16",
     "o": 3310.0,
     "h": 3365.0,
     "l": 3165.0,
-    "c": 3320.0,
-    "v": 5290000
+    "c": 3335.0,
+    "v": 5374000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 21.9,
-   "score_chg": -0.4,
-   "reasons": [
-    "資金流出",
-    "空頭排列",
-    "波動大",
-    "跌破 50 日線"
-   ],
-   "alerts": [],
-   "signal": "none",
-   "signal_label": "未達標",
-   "swap": null
-  },
-  {
-   "ticker": "8299",
-   "name": "群聯",
-   "yahoo": "8299.TWO",
-   "theme": "半導體",
-   "score": 21.1,
-   "components": {
-    "rs": 39.0,
-    "mf": 27.5,
-    "trend": 0.0,
-    "rebound": 2.3,
-    "risk": 78.1
-   },
-   "price": 1400.0,
-   "prev_close": 1420.0,
-   "chg_1d_pct": -1.41,
-   "above_sma20": false,
-   "above_sma50": false,
-   "limit": null,
-   "data_date": "2026-12-16",
-   "spark": [
-    1560.0,
-    1500.0,
-    1650.0,
-    1675.0,
-    1730.0,
-    1635.0,
-    1640.0,
-    1515.0,
-    1535.0,
-    1520.0,
-    1455.0,
-    1320.0,
-    1450.0,
-    1595.0,
-    1485.0,
-    1630.0,
-    1580.0,
-    1735.0,
-    1830.0,
-    1770.0,
-    1835.0,
-    1760.0,
-    1750.0,
-    1660.0,
-    1645.0,
-    1665.0,
-    1540.0,
-    1495.0,
-    1420.0,
-    1400.0
-   ],
-   "exit": {
-    "atr": 122.5,
-    "trail": 1467.5,
-    "hi22": 1835.0,
-    "sma50": 1729.6
-   },
-   "bar": {
-    "t": "2026-12-16",
-    "o": 1390.0,
-    "h": 1405.0,
-    "l": 1325.0,
-    "c": 1400.0,
-    "v": 1860000
-   },
-   "extended": false,
-   "pullback_ok": false,
-   "entry_ok": false,
-   "score_prev": 22.3,
-   "score_chg": -1.2,
+   "score_chg": 0.1,
    "reasons": [
     "資金流出",
     "空頭排列",
@@ -5003,7 +4930,7 @@
     "h": 280.5,
     "l": 260.0,
     "c": 273.0,
-    "v": 31319000
+    "v": 31697000
    },
    "extended": false,
    "pullback_ok": false,
@@ -5022,6 +4949,252 @@
    "swap": null
   },
   {
+   "ticker": "2891",
+   "name": "中信金",
+   "yahoo": "2891.TW",
+   "theme": "金融",
+   "score": 20.7,
+   "components": {
+    "rs": 32.5,
+    "mf": 4.5,
+    "trend": 20.0,
+    "rebound": 5.9,
+    "risk": 51.0
+   },
+   "price": 52.9,
+   "prev_close": 55.3,
+   "chg_1d_pct": -4.34,
+   "above_sma20": false,
+   "above_sma50": false,
+   "limit": null,
+   "data_date": "2026-12-16",
+   "spark": [
+    74.9,
+    73.4,
+    75.9,
+    73.7,
+    74.7,
+    75.4,
+    78.7,
+    76.8,
+    77.5,
+    73.4,
+    73.1,
+    68.0,
+    63.8,
+    69.9,
+    65.9,
+    68.9,
+    68.9,
+    68.8,
+    67.7,
+    66.5,
+    65.2,
+    63.6,
+    61.5,
+    61.7,
+    60.4,
+    60.3,
+    57.0,
+    57.2,
+    55.3,
+    52.9
+   ],
+   "exit": {
+    "atr": 2.19,
+    "trail": 70.92,
+    "hi22": 77.5,
+    "sma50": 69.74
+   },
+   "bar": {
+    "t": "2026-12-16",
+    "o": 53.7,
+    "h": 53.9,
+    "l": 50.6,
+    "c": 52.9,
+    "v": 64837000
+   },
+   "extended": false,
+   "pullback_ok": false,
+   "entry_ok": false,
+   "score_prev": 25.9,
+   "score_chg": -5.2,
+   "reasons": [
+    "資金流出",
+    "空頭排列",
+    "跌破 50 日線"
+   ],
+   "alerts": [
+    "跌破支撐區"
+   ],
+   "signal": "none",
+   "signal_label": "未達標",
+   "swap": null
+  },
+  {
+   "ticker": "2883",
+   "name": "凱基金",
+   "yahoo": "2883.TW",
+   "theme": "金融",
+   "score": 20.6,
+   "components": {
+    "rs": 31.2,
+    "mf": 11.8,
+    "trend": 20.0,
+    "rebound": 0.0,
+    "risk": 57.5
+   },
+   "price": 24.9,
+   "prev_close": 26.95,
+   "chg_1d_pct": -7.61,
+   "above_sma20": false,
+   "above_sma50": false,
+   "limit": null,
+   "data_date": "2026-12-16",
+   "spark": [
+    34.35,
+    33.65,
+    34.55,
+    35.2,
+    35.9,
+    35.35,
+    36.3,
+    34.55,
+    34.15,
+    33.75,
+    31.85,
+    29.9,
+    29.6,
+    32.25,
+    30.05,
+    31.1,
+    29.95,
+    30.65,
+    30.7,
+    30.75,
+    30.3,
+    29.65,
+    29.05,
+    29.25,
+    28.8,
+    28.9,
+    28.2,
+    27.9,
+    26.95,
+    24.9
+   ],
+   "exit": {
+    "atr": 1.05,
+    "trail": 31.0,
+    "hi22": 34.15,
+    "sma50": 33.91
+   },
+   "bar": {
+    "t": "2026-12-16",
+    "o": 26.1,
+    "h": 26.3,
+    "l": 24.4,
+    "c": 24.9,
+    "v": 47450000
+   },
+   "extended": false,
+   "pullback_ok": false,
+   "entry_ok": false,
+   "score_prev": 28.6,
+   "score_chg": -8.0,
+   "reasons": [
+    "資金流出",
+    "空頭排列",
+    "跌破 50 日線"
+   ],
+   "alerts": [],
+   "signal": "none",
+   "signal_label": "未達標",
+   "swap": null
+  },
+  {
+   "ticker": "8299",
+   "name": "群聯",
+   "yahoo": "8299.TWO",
+   "theme": "半導體",
+   "score": 20.4,
+   "components": {
+    "rs": 37.7,
+    "mf": 27.2,
+    "trend": 0.0,
+    "rebound": 1.1,
+    "risk": 78.2
+   },
+   "price": 1390.0,
+   "prev_close": 1420.0,
+   "chg_1d_pct": -2.11,
+   "above_sma20": false,
+   "above_sma50": false,
+   "limit": null,
+   "data_date": "2026-12-16",
+   "spark": [
+    1560.0,
+    1500.0,
+    1650.0,
+    1675.0,
+    1730.0,
+    1635.0,
+    1640.0,
+    1515.0,
+    1535.0,
+    1520.0,
+    1455.0,
+    1320.0,
+    1450.0,
+    1595.0,
+    1485.0,
+    1630.0,
+    1580.0,
+    1735.0,
+    1830.0,
+    1770.0,
+    1835.0,
+    1760.0,
+    1750.0,
+    1660.0,
+    1645.0,
+    1665.0,
+    1540.0,
+    1495.0,
+    1420.0,
+    1390.0
+   ],
+   "exit": {
+    "atr": 122.5,
+    "trail": 1467.5,
+    "hi22": 1835.0,
+    "sma50": 1729.4
+   },
+   "bar": {
+    "t": "2026-12-16",
+    "o": 1390.0,
+    "h": 1405.0,
+    "l": 1325.0,
+    "c": 1390.0,
+    "v": 1913000
+   },
+   "extended": false,
+   "pullback_ok": false,
+   "entry_ok": false,
+   "score_prev": 22.3,
+   "score_chg": -1.9,
+   "reasons": [
+    "資金流出",
+    "空頭排列",
+    "波動大",
+    "跌破 50 日線"
+   ],
+   "alerts": [],
+   "signal": "none",
+   "signal_label": "未達標",
+   "swap": null
+  },
+  {
    "ticker": "2376",
    "name": "技嘉",
    "yahoo": "2376.TW",
@@ -5029,7 +5202,7 @@
    "score": 20.4,
    "components": {
     "rs": 22.1,
-    "mf": 17.1,
+    "mf": 17.2,
     "trend": 0.0,
     "rebound": 45.0,
     "risk": 72.7
@@ -5085,7 +5258,7 @@
     "h": 209.0,
     "l": 200.5,
     "c": 207.5,
-    "v": 4241000
+    "v": 4382000
    },
    "extended": false,
    "pullback_ok": false,
@@ -5105,185 +5278,21 @@
    "swap": null
   },
   {
-   "ticker": "2883",
-   "name": "凱基金",
-   "yahoo": "2883.TW",
-   "theme": "金融",
-   "score": 20.4,
-   "components": {
-    "rs": 31.2,
-    "mf": 11.5,
-    "trend": 20.0,
-    "rebound": 0.0,
-    "risk": 58.3
-   },
-   "price": 24.75,
-   "prev_close": 26.95,
-   "chg_1d_pct": -8.16,
-   "above_sma20": false,
-   "above_sma50": false,
-   "limit": null,
-   "data_date": "2026-12-16",
-   "spark": [
-    34.35,
-    33.65,
-    34.55,
-    35.2,
-    35.9,
-    35.35,
-    36.3,
-    34.55,
-    34.15,
-    33.75,
-    31.85,
-    29.9,
-    29.6,
-    32.25,
-    30.05,
-    31.1,
-    29.95,
-    30.65,
-    30.7,
-    30.75,
-    30.3,
-    29.65,
-    29.05,
-    29.25,
-    28.8,
-    28.9,
-    28.2,
-    27.9,
-    26.95,
-    24.75
-   ],
-   "exit": {
-    "atr": 1.05,
-    "trail": 31.0,
-    "hi22": 34.15,
-    "sma50": 33.9
-   },
-   "bar": {
-    "t": "2026-12-16",
-    "o": 26.1,
-    "h": 26.3,
-    "l": 24.4,
-    "c": 24.75,
-    "v": 46284000
-   },
-   "extended": false,
-   "pullback_ok": false,
-   "entry_ok": false,
-   "score_prev": 28.6,
-   "score_chg": -8.2,
-   "reasons": [
-    "資金流出",
-    "空頭排列",
-    "跌破 50 日線"
-   ],
-   "alerts": [],
-   "signal": "none",
-   "signal_label": "未達標",
-   "swap": null
-  },
-  {
-   "ticker": "2891",
-   "name": "中信金",
-   "yahoo": "2891.TW",
-   "theme": "金融",
-   "score": 20.2,
-   "components": {
-    "rs": 32.5,
-    "mf": 3.9,
-    "trend": 20.0,
-    "rebound": 4.6,
-    "risk": 51.8
-   },
-   "price": 52.5,
-   "prev_close": 55.3,
-   "chg_1d_pct": -5.06,
-   "above_sma20": false,
-   "above_sma50": false,
-   "limit": null,
-   "data_date": "2026-12-16",
-   "spark": [
-    74.9,
-    73.4,
-    75.9,
-    73.7,
-    74.7,
-    75.4,
-    78.7,
-    76.8,
-    77.5,
-    73.4,
-    73.1,
-    68.0,
-    63.8,
-    69.9,
-    65.9,
-    68.9,
-    68.9,
-    68.8,
-    67.7,
-    66.5,
-    65.2,
-    63.6,
-    61.5,
-    61.7,
-    60.4,
-    60.3,
-    57.0,
-    57.2,
-    55.3,
-    52.5
-   ],
-   "exit": {
-    "atr": 2.19,
-    "trail": 70.92,
-    "hi22": 77.5,
-    "sma50": 69.73
-   },
-   "bar": {
-    "t": "2026-12-16",
-    "o": 53.7,
-    "h": 53.9,
-    "l": 50.6,
-    "c": 52.5,
-    "v": 62221000
-   },
-   "extended": false,
-   "pullback_ok": false,
-   "entry_ok": false,
-   "score_prev": 25.9,
-   "score_chg": -5.7,
-   "reasons": [
-    "資金流出",
-    "空頭排列",
-    "跌破 50 日線"
-   ],
-   "alerts": [
-    "跌破支撐區"
-   ],
-   "signal": "none",
-   "signal_label": "未達標",
-   "swap": null
-  },
-  {
    "ticker": "2059",
    "name": "川湖",
    "yahoo": "2059.TW",
    "theme": "AI伺服器",
-   "score": 19.9,
+   "score": 19.8,
    "components": {
     "rs": 19.5,
-    "mf": 38.0,
+    "mf": 37.9,
     "trend": 20.0,
     "rebound": 0.0,
-    "risk": 94.9
+    "risk": 95.0
    },
-   "price": 5250.0,
+   "price": 5235.0,
    "prev_close": 5540.0,
-   "chg_1d_pct": -5.23,
+   "chg_1d_pct": -5.51,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -5318,27 +5327,27 @@
     5875.0,
     5830.0,
     5540.0,
-    5250.0
+    5235.0
    ],
    "exit": {
     "atr": 565.0,
     "trail": 6150.0,
     "hi22": 7845.0,
-    "sma50": 8182.9
+    "sma50": 8182.6
    },
    "bar": {
     "t": "2026-12-16",
     "o": 5555.0,
     "h": 5555.0,
     "l": 5135.0,
-    "c": 5250.0,
-    "v": 291000
+    "c": 5235.0,
+    "v": 295000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 20.5,
-   "score_chg": -0.6,
+   "score_chg": -0.7,
    "reasons": [
     "相對大盤弱勢",
     "空頭排列",
@@ -5361,11 +5370,11 @@
     "mf": 20.4,
     "trend": 0.0,
     "rebound": 0.0,
-    "risk": 60.7
+    "risk": 60.4
    },
-   "price": 26.25,
+   "price": 26.35,
    "prev_close": 26.9,
-   "chg_1d_pct": -2.42,
+   "chg_1d_pct": -2.04,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -5400,7 +5409,7 @@
     27.8,
     27.55,
     26.9,
-    26.25
+    26.35
    ],
    "exit": {
     "atr": 1.15,
@@ -5413,8 +5422,8 @@
     "o": 26.8,
     "h": 26.8,
     "l": 25.65,
-    "c": 26.25,
-    "v": 8127000
+    "c": 26.35,
+    "v": 8213000
    },
    "extended": false,
    "pullback_ok": false,
@@ -5437,17 +5446,17 @@
    "name": "亞力",
    "yahoo": "1514.TW",
    "theme": "重電",
-   "score": 16.9,
+   "score": 17.0,
    "components": {
     "rs": 26.0,
-    "mf": 22.9,
+    "mf": 23.0,
     "trend": 0.0,
     "rebound": 0.0,
-    "risk": 66.0
+    "risk": 65.8
    },
-   "price": 66.1,
+   "price": 66.3,
    "prev_close": 68.5,
-   "chg_1d_pct": -3.5,
+   "chg_1d_pct": -3.21,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -5482,7 +5491,7 @@
     71.8,
     70.5,
     68.5,
-    66.1
+    66.3
    ],
    "exit": {
     "atr": 3.41,
@@ -5495,14 +5504,14 @@
     "o": 68.0,
     "h": 68.0,
     "l": 65.0,
-    "c": 66.1,
-    "v": 412000
+    "c": 66.3,
+    "v": 422000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 19.1,
-   "score_chg": -2.2,
+   "score_chg": -2.1,
    "reasons": [
     "相對大盤弱勢",
     "資金流出",
@@ -5522,7 +5531,7 @@
    "score": 16.4,
    "components": {
     "rs": 11.7,
-    "mf": 51.7,
+    "mf": 51.5,
     "trend": 0.0,
     "rebound": 0.0,
     "risk": 100.0
@@ -5578,7 +5587,7 @@
     "h": 1335.0,
     "l": 1230.0,
     "c": 1270.0,
-    "v": 3168000
+    "v": 3276000
    },
    "extended": false,
    "pullback_ok": false,
@@ -5603,17 +5612,17 @@
    "name": "波若威",
    "yahoo": "3163.TWO",
    "theme": "光通訊",
-   "score": 15.8,
+   "score": 15.7,
    "components": {
     "rs": 6.5,
-    "mf": 55.1,
+    "mf": 55.0,
     "trend": 0.0,
     "rebound": 0.0,
-    "risk": 99.4
+    "risk": 99.5
    },
-   "price": 297.5,
+   "price": 297.0,
    "prev_close": 320.5,
-   "chg_1d_pct": -7.18,
+   "chg_1d_pct": -7.33,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -5648,27 +5657,27 @@
     379.5,
     346.5,
     320.5,
-    297.5
+    297.0
    ],
    "exit": {
     "atr": 41.54,
     "trail": 316.39,
     "hi22": 441.0,
-    "sma50": 473.1
+    "sma50": 473.09
    },
    "bar": {
     "t": "2026-12-16",
     "o": 312.0,
     "h": 314.5,
     "l": 288.5,
-    "c": 297.5,
-    "v": 2092000
+    "c": 297.0,
+    "v": 2132000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 16.2,
-   "score_chg": -0.4,
+   "score_chg": -0.5,
    "reasons": [
     "相對大盤弱勢",
     "空頭排列",
@@ -5829,7 +5838,7 @@
     "h": 236.0,
     "l": 216.0,
     "c": 224.0,
-    "v": 2433000
+    "v": 2461000
    },
    "extended": false,
    "pullback_ok": false,
@@ -5850,106 +5859,21 @@
    "swap": null
   },
   {
-   "ticker": "2303",
-   "name": "聯電",
-   "yahoo": "2303.TW",
-   "theme": "半導體",
-   "score": 14.5,
-   "components": {
-    "rs": 18.2,
-    "mf": 29.2,
-    "trend": 0.0,
-    "rebound": 0.0,
-    "risk": 82.2
-   },
-   "price": 77.7,
-   "prev_close": 79.7,
-   "chg_1d_pct": -2.51,
-   "above_sma20": false,
-   "above_sma50": false,
-   "limit": null,
-   "data_date": "2026-12-16",
-   "spark": [
-    98.4,
-    92.0,
-    96.7,
-    100.5,
-    104.0,
-    101.0,
-    101.5,
-    95.2,
-    92.4,
-    93.0,
-    88.2,
-    80.3,
-    88.3,
-    97.1,
-    87.4,
-    88.8,
-    87.5,
-    91.6,
-    94.8,
-    92.9,
-    94.7,
-    91.5,
-    87.1,
-    88.9,
-    86.5,
-    88.1,
-    83.4,
-    82.5,
-    79.7,
-    77.7
-   ],
-   "exit": {
-    "atr": 4.77,
-    "trail": 82.79,
-    "hi22": 97.1,
-    "sma50": 106.08
-   },
-   "bar": {
-    "t": "2026-12-16",
-    "o": 78.5,
-    "h": 79.2,
-    "l": 75.3,
-    "c": 77.7,
-    "v": 50308000
-   },
-   "extended": false,
-   "pullback_ok": false,
-   "entry_ok": false,
-   "score_prev": 17.4,
-   "score_chg": -2.9,
-   "reasons": [
-    "相對大盤弱勢",
-    "資金流出",
-    "空頭排列",
-    "波動大",
-    "跌破 50 日線"
-   ],
-   "alerts": [
-    "跌破支撐區"
-   ],
-   "signal": "none",
-   "signal_label": "未達標",
-   "swap": null
-  },
-  {
    "ticker": "2308",
    "name": "台達電",
    "yahoo": "2308.TW",
    "theme": "重電",
-   "score": 14.5,
+   "score": 14.6,
    "components": {
     "rs": 14.3,
-    "mf": 36.1,
+    "mf": 36.2,
     "trend": 0.0,
     "rebound": 0.0,
-    "risk": 87.6
+    "risk": 87.7
    },
-   "price": 917.0,
+   "price": 919.0,
    "prev_close": 919.0,
-   "chg_1d_pct": -0.22,
+   "chg_1d_pct": 0.0,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -5984,27 +5908,27 @@
     955.0,
     940.0,
     919.0,
-    917.0
+    919.0
    ],
    "exit": {
     "atr": 75.14,
     "trail": 1009.57,
     "hi22": 1235.0,
-    "sma50": 1304.12
+    "sma50": 1304.16
    },
    "bar": {
     "t": "2026-12-16",
     "o": 916.0,
     "h": 925.0,
     "l": 870.0,
-    "c": 917.0,
-    "v": 10138000
+    "c": 919.0,
+    "v": 10482000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 14.8,
-   "score_chg": -0.3,
+   "score_chg": -0.2,
    "reasons": [
     "相對大盤弱勢",
     "空頭排列",
@@ -6017,14 +5941,99 @@
    "swap": null
   },
   {
+   "ticker": "2303",
+   "name": "聯電",
+   "yahoo": "2303.TW",
+   "theme": "半導體",
+   "score": 14.5,
+   "components": {
+    "rs": 18.2,
+    "mf": 29.2,
+    "trend": 0.0,
+    "rebound": 0.0,
+    "risk": 82.2
+   },
+   "price": 77.9,
+   "prev_close": 79.7,
+   "chg_1d_pct": -2.26,
+   "above_sma20": false,
+   "above_sma50": false,
+   "limit": null,
+   "data_date": "2026-12-16",
+   "spark": [
+    98.4,
+    92.0,
+    96.7,
+    100.5,
+    104.0,
+    101.0,
+    101.5,
+    95.2,
+    92.4,
+    93.0,
+    88.2,
+    80.3,
+    88.3,
+    97.1,
+    87.4,
+    88.8,
+    87.5,
+    91.6,
+    94.8,
+    92.9,
+    94.7,
+    91.5,
+    87.1,
+    88.9,
+    86.5,
+    88.1,
+    83.4,
+    82.5,
+    79.7,
+    77.9
+   ],
+   "exit": {
+    "atr": 4.77,
+    "trail": 82.79,
+    "hi22": 97.1,
+    "sma50": 106.09
+   },
+   "bar": {
+    "t": "2026-12-16",
+    "o": 78.5,
+    "h": 79.2,
+    "l": 75.3,
+    "c": 77.9,
+    "v": 51054000
+   },
+   "extended": false,
+   "pullback_ok": false,
+   "entry_ok": false,
+   "score_prev": 17.4,
+   "score_chg": -2.9,
+   "reasons": [
+    "相對大盤弱勢",
+    "資金流出",
+    "空頭排列",
+    "波動大",
+    "跌破 50 日線"
+   ],
+   "alerts": [
+    "跌破支撐區"
+   ],
+   "signal": "none",
+   "signal_label": "未達標",
+   "swap": null
+  },
+  {
    "ticker": "4979",
    "name": "華星光",
    "yahoo": "4979.TWO",
    "theme": "光通訊",
-   "score": 12.9,
+   "score": 12.8,
    "components": {
     "rs": 5.2,
-    "mf": 45.2,
+    "mf": 45.1,
     "trend": 0.0,
     "rebound": 0.0,
     "risk": 100.0
@@ -6080,13 +6089,13 @@
     "h": 239.0,
     "l": 217.0,
     "c": 222.0,
-    "v": 5003000
+    "v": 5087000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 15.4,
-   "score_chg": -2.5,
+   "score_chg": -2.6,
    "reasons": [
     "相對大盤弱勢",
     "空頭排列",
@@ -6109,14 +6118,14 @@
    "score": 12.4,
    "components": {
     "rs": 13.0,
-    "mf": 32.2,
+    "mf": 32.3,
     "trend": 0.0,
     "rebound": 0.0,
-    "risk": 95.4
+    "risk": 95.3
    },
-   "price": 454.5,
+   "price": 457.0,
    "prev_close": 473.0,
-   "chg_1d_pct": -3.91,
+   "chg_1d_pct": -3.38,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -6151,21 +6160,21 @@
     505.0,
     491.0,
     473.0,
-    454.5
+    457.0
    ],
    "exit": {
     "atr": 45.89,
     "trail": 480.32,
     "hi22": 618.0,
-    "sma50": 685.81
+    "sma50": 685.86
    },
    "bar": {
     "t": "2026-12-16",
     "o": 464.0,
     "h": 467.0,
     "l": 433.0,
-    "c": 454.5,
-    "v": 3068000
+    "c": 457.0,
+    "v": 3168000
    },
    "extended": false,
    "pullback_ok": false,
@@ -6192,7 +6201,7 @@
    "score": 11.8,
    "components": {
     "rs": 3.9,
-    "mf": 42.4,
+    "mf": 42.3,
     "trend": 0.0,
     "rebound": 0.0,
     "risk": 99.8
@@ -6248,7 +6257,7 @@
     "h": 2870.0,
     "l": 2650.0,
     "c": 2735.0,
-    "v": 436000
+    "v": 449000
    },
    "extended": false,
    "pullback_ok": false,
@@ -6274,14 +6283,14 @@
    "score": 11.8,
    "components": {
     "rs": 16.9,
-    "mf": 21.4,
+    "mf": 21.3,
     "trend": 0.0,
     "rebound": 0.0,
-    "risk": 86.1
+    "risk": 85.9
    },
-   "price": 110.0,
+   "price": 110.5,
    "prev_close": 112.0,
-   "chg_1d_pct": -1.79,
+   "chg_1d_pct": -1.34,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -6316,21 +6325,21 @@
     120.0,
     116.0,
     112.0,
-    110.0
+    110.5
    ],
    "exit": {
     "atr": 11.5,
     "trail": 162.5,
     "hi22": 197.0,
-    "sma50": 161.77
+    "sma50": 161.78
    },
    "bar": {
     "t": "2026-12-16",
     "o": 111.0,
     "h": 112.0,
     "l": 103.0,
-    "c": 110.0,
-    "v": 1844000
+    "c": 110.5,
+    "v": 1890000
    },
    "extended": false,
    "pullback_ok": false,
@@ -6357,14 +6366,14 @@
    "score": 10.3,
    "components": {
     "rs": 9.1,
-    "mf": 29.1,
+    "mf": 29.2,
     "trend": 0.0,
     "rebound": 0.0,
-    "risk": 97.3
+    "risk": 97.2
    },
-   "price": 783.0,
+   "price": 786.0,
    "prev_close": 826.0,
-   "chg_1d_pct": -5.21,
+   "chg_1d_pct": -4.84,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -6399,21 +6408,21 @@
     898.0,
     870.0,
     826.0,
-    783.0
+    786.0
    ],
    "exit": {
     "atr": 88.93,
     "trail": 933.21,
     "hi22": 1200.0,
-    "sma50": 1194.62
+    "sma50": 1194.68
    },
    "bar": {
     "t": "2026-12-16",
     "o": 809.0,
     "h": 818.0,
     "l": 744.0,
-    "c": 783.0,
-    "v": 1081000
+    "c": 786.0,
+    "v": 1102000
    },
    "extended": false,
    "pullback_ok": false,
@@ -6437,17 +6446,17 @@
    "name": "金像電",
    "yahoo": "2368.TW",
    "theme": "AI伺服器",
-   "score": 8.1,
+   "score": 8.2,
    "components": {
     "rs": 10.4,
-    "mf": 19.2,
+    "mf": 19.7,
     "trend": 0.0,
     "rebound": 0.0,
-    "risk": 98.7
+    "risk": 98.6
    },
-   "price": 590.0,
+   "price": 596.0,
    "prev_close": 623.0,
-   "chg_1d_pct": -5.3,
+   "chg_1d_pct": -4.33,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -6482,27 +6491,27 @@
     648.0,
     640.0,
     623.0,
-    590.0
+    596.0
    ],
    "exit": {
     "atr": 70.71,
     "trail": 807.86,
     "hi22": 1020.0,
-    "sma50": 973.14
+    "sma50": 973.26
    },
    "bar": {
     "t": "2026-12-16",
     "o": 611.0,
     "h": 618.0,
     "l": 566.0,
-    "c": 590.0,
-    "v": 9203000
+    "c": 596.0,
+    "v": 9386000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 9.8,
-   "score_chg": -1.7,
+   "score_chg": -1.6,
    "reasons": [
     "相對大盤弱勢",
     "資金流出",
@@ -6522,17 +6531,17 @@
    "name": "上詮",
    "yahoo": "3363.TWO",
    "theme": "光通訊",
-   "score": 7.9,
+   "score": 8.0,
    "components": {
     "rs": 2.6,
-    "mf": 28.4,
+    "mf": 28.5,
     "trend": 0.0,
     "rebound": 0.0,
-    "risk": 99.6
+    "risk": 99.5
    },
-   "price": 199.0,
+   "price": 200.0,
    "prev_close": 214.5,
-   "chg_1d_pct": -7.23,
+   "chg_1d_pct": -6.76,
    "above_sma20": false,
    "above_sma50": false,
    "limit": null,
@@ -6567,27 +6576,27 @@
     243.5,
     227.5,
     214.5,
-    199.0
+    200.0
    ],
    "exit": {
     "atr": 24.68,
     "trail": 247.96,
     "hi22": 322.0,
-    "sma50": 393.68
+    "sma50": 393.7
    },
    "bar": {
     "t": "2026-12-16",
     "o": 208.5,
     "h": 211.5,
     "l": 193.5,
-    "c": 199.0,
-    "v": 1439000
+    "c": 200.0,
+    "v": 1470000
    },
    "extended": false,
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 9.7,
-   "score_chg": -1.8,
+   "score_chg": -1.7,
    "reasons": [
     "相對大盤弱勢",
     "資金流出",
@@ -6879,9 +6888,9 @@
      "name": "合一",
      "yahoo": "4743.TWO",
      "theme": "生技醫療",
-     "price": 43.3,
+     "price": 43.45,
      "prev_close": 41.5,
-     "chg_1d_pct": 4.34,
+     "chg_1d_pct": 4.7,
      "above_sma20": true,
      "above_sma50": false,
      "limit": null,
@@ -6916,21 +6925,21 @@
       40.9,
       41.05,
       41.5,
-      43.3
+      43.45
      ],
      "exit": {
       "atr": 2.13,
       "trail": 39.86,
       "hi22": 46.25,
-      "sma50": 43.89
+      "sma50": 43.9
      },
      "bar": {
       "t": "2026-12-16",
       "o": 41.8,
       "h": 43.65,
       "l": 41.7,
-      "c": 43.3,
-      "v": 2708000
+      "c": 43.45,
+      "v": 2741000
      },
      "extended": true,
      "pullback_ok": false,
@@ -6940,15 +6949,15 @@
       "oversold": 14.0,
       "reversal": 100.0,
       "mfturn": 0.0,
-      "risk": 58.1
+      "risk": 58.2
      },
-     "dd126": 0.275,
+     "dd126": 0.272,
      "new_low": false,
      "entry_ok": true,
      "score_prev": 55.7,
      "score_chg": 5.6,
      "reasons": [
-      "距半年高點 −28%",
+      "距半年高點 −27%",
       "止跌訊號"
      ],
      "alerts": [],
@@ -6962,9 +6971,9 @@
      "name": "兆豐金",
      "yahoo": "2886.TW",
      "theme": "金融",
-     "price": 46.05,
+     "price": 46.0,
      "prev_close": 47.0,
-     "chg_1d_pct": -2.02,
+     "chg_1d_pct": -2.13,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -6999,21 +7008,21 @@
       46.75,
       47.1,
       47.0,
-      46.05
+      46.0
      ],
      "exit": {
       "atr": 1.65,
       "trail": 50.04,
       "hi22": 55.0,
-      "sma50": 51.29
+      "sma50": 51.28
      },
      "bar": {
       "t": "2026-12-16",
       "o": 46.2,
       "h": 46.95,
       "l": 45.8,
-      "c": 46.05,
-      "v": 7204000
+      "c": 46.0,
+      "v": 7429000
      },
      "extended": false,
      "pullback_ok": false,
@@ -7025,7 +7034,7 @@
       "mfturn": 100.0,
       "risk": 34.2
      },
-     "dd126": 0.169,
+     "dd126": 0.17,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 71.6,
@@ -7045,9 +7054,9 @@
      "name": "永豐金",
      "yahoo": "2890.TW",
      "theme": "金融",
-     "price": 33.75,
+     "price": 33.9,
      "prev_close": 35.65,
-     "chg_1d_pct": -5.33,
+     "chg_1d_pct": -4.91,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -7082,7 +7091,7 @@
       36.15,
       36.8,
       35.65,
-      33.75
+      33.9
      ],
      "exit": {
       "atr": 1.87,
@@ -7095,24 +7104,24 @@
       "o": 34.55,
       "h": 35.15,
       "l": 33.05,
-      "c": 33.75,
-      "v": 17977000
+      "c": 33.9,
+      "v": 18189000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 44.8,
+     "score": 44.3,
      "components": {
       "depth": 100.0,
-      "oversold": 37.3,
+      "oversold": 35.1,
       "reversal": 0.0,
       "mfturn": 0.0,
-      "risk": 51.2
+      "risk": 50.6
      },
-     "dd126": 0.274,
+     "dd126": 0.271,
      "new_low": true,
      "entry_ok": false,
      "score_prev": 47.1,
-     "score_chg": -2.3,
+     "score_chg": -2.8,
      "reasons": [
       "距半年高點 −27%",
       "創 20 日新低"
@@ -7130,9 +7139,9 @@
      "name": "寶齡富錦",
      "yahoo": "1760.TW",
      "theme": "生技醫療",
-     "price": 47.1,
+     "price": 46.95,
      "prev_close": 47.05,
-     "chg_1d_pct": 0.11,
+     "chg_1d_pct": -0.21,
      "above_sma20": true,
      "above_sma50": false,
      "limit": null,
@@ -7167,21 +7176,21 @@
       47.2,
       47.4,
       47.05,
-      47.1
+      46.95
      ],
      "exit": {
       "atr": 2.4,
       "trail": 45.11,
       "hi22": 52.3,
-      "sma50": 48.2
+      "sma50": 48.19
      },
      "bar": {
       "t": "2026-12-16",
       "o": 47.35,
       "h": 47.35,
       "l": 46.7,
-      "c": 47.1,
-      "v": 79000
+      "c": 46.95,
+      "v": 86000
      },
      "extended": false,
      "pullback_ok": false,
@@ -7193,13 +7202,13 @@
       "mfturn": 0.0,
       "risk": 53.2
      },
-     "dd126": 0.285,
+     "dd126": 0.288,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 44.9,
      "score_chg": -8.7,
      "reasons": [
-      "距半年高點 −28%"
+      "距半年高點 −29%"
      ],
      "alerts": [],
      "signal": "swap_out",
@@ -7265,7 +7274,7 @@
       "h": 148.0,
       "l": 138.0,
       "c": 143.5,
-      "v": 7104000
+      "v": 7172000
      },
      "extended": true,
      "pullback_ok": false,
@@ -7357,7 +7366,7 @@
       "h": 24.75,
       "l": 24.3,
       "c": 24.5,
-      "v": 6903000
+      "v": 6975000
      },
      "extended": false,
      "pullback_ok": false,
@@ -7366,7 +7375,7 @@
       "depth": 100.0,
       "oversold": 72.3,
       "reversal": 0.0,
-      "mfturn": 26.3,
+      "mfturn": 26.2,
       "risk": 20.3
      },
      "dd126": 0.157,
@@ -7395,9 +7404,9 @@
      "name": "中信金",
      "yahoo": "2891.TW",
      "theme": "金融",
-     "price": 52.5,
+     "price": 52.9,
      "prev_close": 55.3,
-     "chg_1d_pct": -5.06,
+     "chg_1d_pct": -4.34,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -7432,37 +7441,37 @@
       57.0,
       57.2,
       55.3,
-      52.5
+      52.9
      ],
      "exit": {
       "atr": 2.19,
       "trail": 70.92,
       "hi22": 77.5,
-      "sma50": 69.73
+      "sma50": 69.74
      },
      "bar": {
       "t": "2026-12-16",
       "o": 53.7,
       "h": 53.9,
       "l": 50.6,
-      "c": 52.5,
-      "v": 62221000
+      "c": 52.9,
+      "v": 64837000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 58.8,
+     "score": 58.9,
      "components": {
       "depth": 100.0,
       "oversold": 100.0,
       "reversal": 0.0,
       "mfturn": 0.0,
-      "risk": 51.8
+      "risk": 51.0
      },
-     "dd126": 0.333,
+     "dd126": 0.328,
      "new_low": true,
      "entry_ok": false,
      "score_prev": 57.6,
-     "score_chg": 1.2,
+     "score_chg": 1.3,
      "reasons": [
       "距半年高點 −33%",
       "超賣",
@@ -7477,7 +7486,7 @@
       "status": "building",
       "streak": 1,
       "need": 3,
-      "gap": 22.6,
+      "gap": 22.7,
       "out": "1760"
      }
     },
@@ -7486,9 +7495,9 @@
      "name": "元大金",
      "yahoo": "2885.TW",
      "theme": "金融",
-     "price": 52.2,
+     "price": 52.4,
      "prev_close": 55.0,
-     "chg_1d_pct": -5.09,
+     "chg_1d_pct": -4.73,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -7523,7 +7532,7 @@
       59.4,
       58.0,
       55.0,
-      52.2
+      52.4
      ],
      "exit": {
       "atr": 2.46,
@@ -7536,24 +7545,24 @@
       "o": 54.0,
       "h": 54.5,
       "l": 51.6,
-      "c": 52.2,
-      "v": 11946000
+      "c": 52.4,
+      "v": 12124000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 58.4,
+     "score": 58.1,
      "components": {
       "depth": 100.0,
-      "oversold": 90.5,
+      "oversold": 89.0,
       "reversal": 0.0,
-      "mfturn": 9.1,
-      "risk": 46.6
+      "mfturn": 9.0,
+      "risk": 46.1
      },
-     "dd126": 0.289,
+     "dd126": 0.286,
      "new_low": true,
      "entry_ok": false,
      "score_prev": 60.3,
-     "score_chg": -1.9,
+     "score_chg": -2.2,
      "reasons": [
       "距半年高點 −29%",
       "超賣",
@@ -7566,7 +7575,7 @@
       "status": "building",
       "streak": 2,
       "need": 3,
-      "gap": 22.2,
+      "gap": 21.9,
       "out": "1760"
      }
     },
@@ -7626,7 +7635,7 @@
       "h": 116.5,
       "l": 113.0,
       "c": 115.5,
-      "v": 10685000
+      "v": 11153000
      },
      "extended": false,
      "pullback_ok": false,
@@ -7635,7 +7644,7 @@
       "depth": 100.0,
       "oversold": 80.1,
       "reversal": 0.0,
-      "mfturn": 17.8,
+      "mfturn": 17.5,
       "risk": 47.8
      },
      "dd126": 0.287,
@@ -7660,104 +7669,13 @@
      }
     },
     {
-     "ticker": "2801",
-     "name": "彰銀",
-     "yahoo": "2801.TW",
-     "theme": "金融",
-     "price": 23.25,
-     "prev_close": 23.85,
-     "chg_1d_pct": -2.52,
-     "above_sma20": false,
-     "above_sma50": false,
-     "limit": null,
-     "data_date": "2026-12-16",
-     "spark": [
-      28.7,
-      27.9,
-      28.15,
-      27.65,
-      28.3,
-      28.4,
-      29.0,
-      28.4,
-      28.15,
-      27.55,
-      26.9,
-      25.4,
-      25.1,
-      26.8,
-      25.3,
-      25.7,
-      25.55,
-      25.8,
-      25.95,
-      25.75,
-      26.0,
-      25.7,
-      25.2,
-      25.3,
-      25.15,
-      25.45,
-      25.0,
-      24.8,
-      23.85,
-      23.25
-     ],
-     "exit": {
-      "atr": 0.6143,
-      "trail": 26.31,
-      "hi22": 28.15,
-      "sma50": 27.52
-     },
-     "bar": {
-      "t": "2026-12-16",
-      "o": 23.5,
-      "h": 23.55,
-      "l": 23.1,
-      "c": 23.25,
-      "v": 12163000
-     },
-     "extended": false,
-     "pullback_ok": false,
-     "score": 56.5,
-     "components": {
-      "depth": 100.0,
-      "oversold": 81.3,
-      "reversal": 0.0,
-      "mfturn": 0.0,
-      "risk": 33.3
-     },
-     "dd126": 0.246,
-     "new_low": true,
-     "entry_ok": false,
-     "score_prev": 57.1,
-     "score_chg": -0.6,
-     "reasons": [
-      "距半年高點 −25%",
-      "超賣",
-      "創 20 日新低"
-     ],
-     "alerts": [
-      "跌破支撐區"
-     ],
-     "signal": "watch",
-     "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 20.3,
-      "out": "1760"
-     }
-    },
-    {
      "ticker": "6285",
      "name": "啟碁",
      "yahoo": "6285.TW",
      "theme": "低軌衛星",
-     "price": 209.0,
+     "price": 211.5,
      "prev_close": 211.5,
-     "chg_1d_pct": -1.18,
+     "chg_1d_pct": 0.0,
      "above_sma20": true,
      "above_sma50": false,
      "limit": null,
@@ -7792,21 +7710,21 @@
       198.0,
       204.5,
       211.5,
-      209.0
+      211.5
      ],
      "exit": {
       "atr": 16.36,
       "trail": 171.43,
       "hi22": 220.5,
-      "sma50": 212.38
+      "sma50": 212.43
      },
      "bar": {
       "t": "2026-12-16",
       "o": 210.0,
       "h": 214.5,
       "l": 198.0,
-      "c": 209.0,
-      "v": 15677000
+      "c": 211.5,
+      "v": 16285000
      },
      "extended": false,
      "pullback_ok": false,
@@ -7818,7 +7736,7 @@
       "mfturn": 0.0,
       "risk": 74.8
      },
-     "dd126": 0.224,
+     "dd126": 0.215,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 56.2,
@@ -7844,9 +7762,9 @@
      "name": "世芯-KY",
      "yahoo": "3661.TW",
      "theme": "半導體",
-     "price": 4200.0,
+     "price": 4225.0,
      "prev_close": 4090.0,
-     "chg_1d_pct": 2.69,
+     "chg_1d_pct": 3.3,
      "above_sma20": true,
      "above_sma50": true,
      "limit": null,
@@ -7881,21 +7799,21 @@
       3765.0,
       4040.0,
       4090.0,
-      4200.0
+      4225.0
      ],
      "exit": {
-      "atr": 345.0,
-      "trail": 3195.0,
+      "atr": 346.43,
+      "trail": 3190.71,
       "hi22": 4230.0,
-      "sma50": 3757.1
+      "sma50": 3757.6
      },
      "bar": {
       "t": "2026-12-16",
       "o": 4065.0,
-      "h": 4245.0,
+      "h": 4265.0,
       "l": 3810.0,
-      "c": 4200.0,
-      "v": 3653000
+      "c": 4225.0,
+      "v": 3872000
      },
      "extended": false,
      "pullback_ok": false,
@@ -7905,19 +7823,110 @@
       "oversold": 0.0,
       "reversal": 100.0,
       "mfturn": 0.0,
-      "risk": 78.1
+      "risk": 78.2
      },
-     "dd126": 0.135,
+     "dd126": 0.13,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 49.2,
      "score_chg": 7.0,
      "reasons": [
-      "距半年高點 −14%",
+      "距半年高點 −13%",
       "止跌訊號",
       "波動大"
      ],
      "alerts": [],
+     "signal": "watch",
+     "signal_label": "觀察",
+     "swap": {
+      "status": "building",
+      "streak": 1,
+      "need": 3,
+      "gap": 20.0,
+      "out": "1760"
+     }
+    },
+    {
+     "ticker": "2801",
+     "name": "彰銀",
+     "yahoo": "2801.TW",
+     "theme": "金融",
+     "price": 23.3,
+     "prev_close": 23.85,
+     "chg_1d_pct": -2.31,
+     "above_sma20": false,
+     "above_sma50": false,
+     "limit": null,
+     "data_date": "2026-12-16",
+     "spark": [
+      28.7,
+      27.9,
+      28.15,
+      27.65,
+      28.3,
+      28.4,
+      29.0,
+      28.4,
+      28.15,
+      27.55,
+      26.9,
+      25.4,
+      25.1,
+      26.8,
+      25.3,
+      25.7,
+      25.55,
+      25.8,
+      25.95,
+      25.75,
+      26.0,
+      25.7,
+      25.2,
+      25.3,
+      25.15,
+      25.45,
+      25.0,
+      24.8,
+      23.85,
+      23.3
+     ],
+     "exit": {
+      "atr": 0.6143,
+      "trail": 26.31,
+      "hi22": 28.15,
+      "sma50": 27.52
+     },
+     "bar": {
+      "t": "2026-12-16",
+      "o": 23.5,
+      "h": 23.55,
+      "l": 23.1,
+      "c": 23.3,
+      "v": 12492000
+     },
+     "extended": false,
+     "pullback_ok": false,
+     "score": 56.2,
+     "components": {
+      "depth": 100.0,
+      "oversold": 79.8,
+      "reversal": 0.0,
+      "mfturn": 0.0,
+      "risk": 33.1
+     },
+     "dd126": 0.245,
+     "new_low": true,
+     "entry_ok": false,
+     "score_prev": 57.1,
+     "score_chg": -0.9,
+     "reasons": [
+      "距半年高點 −24%",
+      "超賣",
+      "創 20 日新低"
+     ],
+     "alerts": [
+      "跌破支撐區"
+     ],
      "signal": "watch",
      "signal_label": "觀察",
      "swap": {
@@ -7973,8 +7982,8 @@
       202.0
      ],
      "exit": {
-      "atr": 3.54,
-      "trail": 203.39,
+      "atr": 3.57,
+      "trail": 203.29,
       "hi22": 214.0,
       "sma50": 213.17
      },
@@ -7982,25 +7991,25 @@
       "t": "2026-12-16",
       "o": 203.5,
       "h": 204.5,
-      "l": 202.0,
+      "l": 201.5,
       "c": 202.0,
-      "v": 495000
+      "v": 543000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 56.0,
+     "score": 55.9,
      "components": {
       "depth": 100.0,
       "oversold": 32.8,
       "reversal": 0.0,
-      "mfturn": 60.4,
+      "mfturn": 59.8,
       "risk": 10.7
      },
      "dd126": 0.145,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 47.8,
-     "score_chg": 8.2,
+     "score_chg": 8.1,
      "reasons": [
       "距半年高點 −14%",
       "資金回流"
@@ -8014,7 +8023,7 @@
       "status": "building",
       "streak": 1,
       "need": 3,
-      "gap": 19.8,
+      "gap": 19.7,
       "out": "1760"
      }
     },
@@ -8023,9 +8032,9 @@
      "name": "第一金",
      "yahoo": "2892.TW",
      "theme": "金融",
-     "price": 33.2,
+     "price": 33.25,
      "prev_close": 34.25,
-     "chg_1d_pct": -3.07,
+     "chg_1d_pct": -2.92,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -8060,7 +8069,7 @@
       35.7,
       35.5,
       34.25,
-      33.2
+      33.25
      ],
      "exit": {
       "atr": 1.7,
@@ -8073,37 +8082,37 @@
       "o": 33.95,
       "h": 34.2,
       "l": 32.85,
-      "c": 33.2,
-      "v": 10102000
+      "c": 33.25,
+      "v": 10336000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 55.1,
+     "score": 54.9,
      "components": {
       "depth": 100.0,
-      "oversold": 64.3,
+      "oversold": 63.4,
       "reversal": 0.0,
       "mfturn": 22.7,
-      "risk": 39.5
+      "risk": 39.3
      },
-     "dd126": 0.256,
+     "dd126": 0.254,
      "new_low": true,
      "entry_ok": false,
      "score_prev": 48.8,
-     "score_chg": 6.3,
+     "score_chg": 6.1,
      "reasons": [
-      "距半年高點 −26%",
+      "距半年高點 −25%",
       "超賣",
       "創 20 日新低"
      ],
      "alerts": [],
-     "signal": "watch",
-     "signal_label": "觀察",
+     "signal": "none",
+     "signal_label": "未達標",
      "swap": {
       "status": "building",
       "streak": 1,
       "need": 3,
-      "gap": 18.9,
+      "gap": 18.7,
       "out": "1760"
      }
     },
@@ -8163,7 +8172,7 @@
       "h": 37.5,
       "l": 35.9,
       "c": 36.2,
-      "v": 15912000
+      "v": 16167000
      },
      "extended": false,
      "pullback_ok": false,
@@ -8203,9 +8212,9 @@
      "name": "瑞昱",
      "yahoo": "2379.TW",
      "theme": "半導體",
-     "price": 631.0,
+     "price": 634.0,
      "prev_close": 629.0,
-     "chg_1d_pct": 0.32,
+     "chg_1d_pct": 0.79,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -8240,21 +8249,21 @@
       643.0,
       657.0,
       629.0,
-      631.0
+      634.0
      ],
      "exit": {
       "atr": 35.07,
       "trail": 649.79,
       "hi22": 755.0,
-      "sma50": 733.8
+      "sma50": 733.86
      },
      "bar": {
       "t": "2026-12-16",
       "o": 618.0,
       "h": 642.0,
       "l": 607.0,
-      "c": 631.0,
-      "v": 1857000
+      "c": 634.0,
+      "v": 1895000
      },
      "extended": false,
      "pullback_ok": false,
@@ -8266,7 +8275,7 @@
       "mfturn": 0.0,
       "risk": 36.2
      },
-     "dd126": 0.274,
+     "dd126": 0.271,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 46.0,
@@ -8286,100 +8295,13 @@
      }
     },
     {
-     "ticker": "2330",
-     "name": "台積電",
-     "yahoo": "2330.TW",
-     "theme": "半導體",
-     "price": 1990.0,
-     "prev_close": 2000.0,
-     "chg_1d_pct": -0.5,
-     "above_sma20": false,
-     "above_sma50": false,
-     "limit": null,
-     "data_date": "2026-12-16",
-     "spark": [
-      2240.0,
-      2135.0,
-      2235.0,
-      2285.0,
-      2395.0,
-      2340.0,
-      2350.0,
-      2215.0,
-      2170.0,
-      2175.0,
-      2100.0,
-      2000.0,
-      2030.0,
-      2230.0,
-      2150.0,
-      2145.0,
-      2180.0,
-      2280.0,
-      2280.0,
-      2310.0,
-      2315.0,
-      2260.0,
-      2140.0,
-      2130.0,
-      2120.0,
-      2110.0,
-      2010.0,
-      2050.0,
-      2000.0,
-      1990.0
-     ],
-     "exit": {
-      "atr": 67.86,
-      "trail": 2111.43,
-      "hi22": 2315.0,
-      "sma50": 2279.6
-     },
-     "bar": {
-      "t": "2026-12-16",
-      "o": 1980.0,
-      "h": 2000.0,
-      "l": 1960.0,
-      "c": 1990.0,
-      "v": 15077000
-     },
-     "extended": false,
-     "pullback_ok": false,
-     "score": 52.6,
-     "components": {
-      "depth": 100.0,
-      "oversold": 34.2,
-      "reversal": 30.0,
-      "mfturn": 3.4,
-      "risk": 37.7
-     },
-     "dd126": 0.228,
-     "new_low": false,
-     "entry_ok": false,
-     "score_prev": 51.1,
-     "score_chg": 1.5,
-     "reasons": [
-      "距半年高點 −23%"
-     ],
-     "alerts": [],
-     "signal": "none",
-     "signal_label": "未達標",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 16.4,
-      "out": "1760"
-     }
-    },
-    {
      "ticker": "2883",
      "name": "凱基金",
      "yahoo": "2883.TW",
      "theme": "金融",
-     "price": 24.75,
+     "price": 24.9,
      "prev_close": 26.95,
-     "chg_1d_pct": -8.16,
+     "chg_1d_pct": -7.61,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -8414,39 +8336,39 @@
       28.2,
       27.9,
       26.95,
-      24.75
+      24.9
      ],
      "exit": {
       "atr": 1.05,
       "trail": 31.0,
       "hi22": 34.15,
-      "sma50": 33.9
+      "sma50": 33.91
      },
      "bar": {
       "t": "2026-12-16",
       "o": 26.1,
       "h": 26.3,
       "l": 24.4,
-      "c": 24.75,
-      "v": 46284000
+      "c": 24.9,
+      "v": 47450000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 52.2,
+     "score": 52.8,
      "components": {
-      "depth": 80.9,
+      "depth": 82.8,
       "oversold": 100.0,
       "reversal": 0.0,
       "mfturn": 0.0,
-      "risk": 58.3
+      "risk": 57.5
      },
-     "dd126": 0.388,
+     "dd126": 0.384,
      "new_low": true,
      "entry_ok": false,
      "score_prev": 58.0,
-     "score_chg": -5.8,
+     "score_chg": -5.2,
      "reasons": [
-      "距半年高點 −39%",
+      "距半年高點 −38%",
       "超賣",
       "創 20 日新低"
      ],
@@ -8457,7 +8379,94 @@
       "status": "building",
       "streak": 1,
       "need": 3,
-      "gap": 16.0,
+      "gap": 16.6,
+      "out": "1760"
+     }
+    },
+    {
+     "ticker": "2330",
+     "name": "台積電",
+     "yahoo": "2330.TW",
+     "theme": "半導體",
+     "price": 1985.0,
+     "prev_close": 2000.0,
+     "chg_1d_pct": -0.75,
+     "above_sma20": false,
+     "above_sma50": false,
+     "limit": null,
+     "data_date": "2026-12-16",
+     "spark": [
+      2240.0,
+      2135.0,
+      2235.0,
+      2285.0,
+      2395.0,
+      2340.0,
+      2350.0,
+      2215.0,
+      2170.0,
+      2175.0,
+      2100.0,
+      2000.0,
+      2030.0,
+      2230.0,
+      2150.0,
+      2145.0,
+      2180.0,
+      2280.0,
+      2280.0,
+      2310.0,
+      2315.0,
+      2260.0,
+      2140.0,
+      2130.0,
+      2120.0,
+      2110.0,
+      2010.0,
+      2050.0,
+      2000.0,
+      1985.0
+     ],
+     "exit": {
+      "atr": 67.86,
+      "trail": 2111.43,
+      "hi22": 2315.0,
+      "sma50": 2279.5
+     },
+     "bar": {
+      "t": "2026-12-16",
+      "o": 1980.0,
+      "h": 2000.0,
+      "l": 1960.0,
+      "c": 1985.0,
+      "v": 15424000
+     },
+     "extended": false,
+     "pullback_ok": false,
+     "score": 52.6,
+     "components": {
+      "depth": 100.0,
+      "oversold": 34.2,
+      "reversal": 30.0,
+      "mfturn": 3.2,
+      "risk": 38.0
+     },
+     "dd126": 0.23,
+     "new_low": false,
+     "entry_ok": false,
+     "score_prev": 51.1,
+     "score_chg": 1.5,
+     "reasons": [
+      "距半年高點 −23%"
+     ],
+     "alerts": [],
+     "signal": "none",
+     "signal_label": "未達標",
+     "swap": {
+      "status": "building",
+      "streak": 1,
+      "need": 3,
+      "gap": 16.4,
       "out": "1760"
      }
     },
@@ -8517,7 +8526,7 @@
       "h": 53.8,
       "l": 52.7,
       "c": 53.4,
-      "v": 341000
+      "v": 347000
      },
      "extended": false,
      "pullback_ok": false,
@@ -8553,9 +8562,9 @@
      "name": "國泰金",
      "yahoo": "2882.TW",
      "theme": "金融",
-     "price": 87.2,
+     "price": 87.7,
      "prev_close": 90.6,
-     "chg_1d_pct": -3.75,
+     "chg_1d_pct": -3.2,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -8590,40 +8599,39 @@
       93.1,
       93.5,
       90.6,
-      87.2
+      87.7
      ],
      "exit": {
       "atr": 3.71,
       "trail": 99.88,
       "hi22": 111.0,
-      "sma50": 106.81
+      "sma50": 106.82
      },
      "bar": {
       "t": "2026-12-16",
       "o": 88.5,
       "h": 89.7,
       "l": 85.9,
-      "c": 87.2,
-      "v": 13340000
+      "c": 87.7,
+      "v": 13662000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 50.8,
+     "score": 50.2,
      "components": {
       "depth": 100.0,
-      "oversold": 60.1,
+      "oversold": 57.1,
       "reversal": 0.0,
       "mfturn": 0.0,
-      "risk": 42.2
+      "risk": 41.6
      },
-     "dd126": 0.252,
+     "dd126": 0.247,
      "new_low": true,
      "entry_ok": false,
      "score_prev": 48.1,
-     "score_chg": 2.7,
+     "score_chg": 2.1,
      "reasons": [
       "距半年高點 −25%",
-      "超賣",
       "創 20 日新低"
      ],
      "alerts": [],
@@ -8636,9 +8644,9 @@
      "name": "華碩",
      "yahoo": "2357.TW",
      "theme": "電信與電腦",
-     "price": 721.0,
+     "price": 720.0,
      "prev_close": 713.0,
-     "chg_1d_pct": 1.12,
+     "chg_1d_pct": 0.98,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -8673,21 +8681,21 @@
       750.0,
       742.0,
       713.0,
-      721.0
+      720.0
      ],
      "exit": {
       "atr": 31.36,
       "trail": 746.93,
       "hi22": 841.0,
-      "sma50": 867.48
+      "sma50": 867.46
      },
      "bar": {
       "t": "2026-12-16",
       "o": 709.0,
       "h": 728.0,
       "l": 700.0,
-      "c": 721.0,
-      "v": 979000
+      "c": 720.0,
+      "v": 994000
      },
      "extended": false,
      "pullback_ok": false,
@@ -8699,7 +8707,7 @@
       "mfturn": 0.0,
       "risk": 45.1
      },
-     "dd126": 0.297,
+     "dd126": 0.298,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 49.7,
@@ -8717,9 +8725,9 @@
      "name": "緯創",
      "yahoo": "3231.TW",
      "theme": "AI伺服器",
-     "price": 136.0,
+     "price": 135.5,
      "prev_close": 141.0,
-     "chg_1d_pct": -3.55,
+     "chg_1d_pct": -3.9,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -8754,39 +8762,39 @@
       149.0,
       146.5,
       141.0,
-      136.0
+      135.5
      ],
      "exit": {
       "atr": 7.0,
       "trail": 146.0,
       "hi22": 167.0,
-      "sma50": 170.15
+      "sma50": 170.14
      },
      "bar": {
       "t": "2026-12-16",
       "o": 138.0,
       "h": 138.5,
       "l": 130.5,
-      "c": 136.0,
-      "v": 28189000
+      "c": 135.5,
+      "v": 28602000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 49.1,
+     "score": 49.4,
      "components": {
       "depth": 100.0,
-      "oversold": 57.4,
+      "oversold": 59.0,
       "reversal": 0.0,
       "mfturn": 0.0,
-      "risk": 53.4
+      "risk": 53.8
      },
-     "dd126": 0.313,
+     "dd126": 0.316,
      "new_low": true,
      "entry_ok": false,
      "score_prev": 45.5,
-     "score_chg": 3.6,
+     "score_chg": 3.9,
      "reasons": [
-      "距半年高點 −31%",
+      "距半年高點 −32%",
       "創 20 日新低"
      ],
      "alerts": [
@@ -8801,9 +8809,9 @@
      "name": "萬海",
      "yahoo": "2615.TW",
      "theme": "航運原物料",
-     "price": 89.4,
+     "price": 89.5,
      "prev_close": 97.9,
-     "chg_1d_pct": -8.68,
+     "chg_1d_pct": -8.58,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -8838,37 +8846,37 @@
       98.7,
       100.0,
       97.9,
-      89.4
+      89.5
      ],
      "exit": {
       "atr": 4.76,
       "trail": 96.73,
       "hi22": 111.0,
-      "sma50": 108.9
+      "sma50": 108.91
      },
      "bar": {
       "t": "2026-12-16",
       "o": 97.0,
       "h": 97.1,
       "l": 88.5,
-      "c": 89.4,
-      "v": 8974000
+      "c": 89.5,
+      "v": 9158000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 48.6,
+     "score": 48.5,
      "components": {
       "depth": 100.0,
-      "oversold": 51.7,
+      "oversold": 51.1,
       "reversal": 0.0,
       "mfturn": 0.0,
-      "risk": 45.5
+      "risk": 45.4
      },
-     "dd126": 0.293,
+     "dd126": 0.292,
      "new_low": true,
      "entry_ok": false,
      "score_prev": 37.7,
-     "score_chg": 10.9,
+     "score_chg": 10.8,
      "reasons": [
       "距半年高點 −29%",
       "創 20 日新低"
@@ -8886,9 +8894,9 @@
      "name": "華南金",
      "yahoo": "2880.TW",
      "theme": "金融",
-     "price": 38.3,
+     "price": 38.45,
      "prev_close": 40.35,
-     "chg_1d_pct": -5.08,
+     "chg_1d_pct": -4.71,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -8923,37 +8931,37 @@
       40.55,
       41.75,
       40.35,
-      38.3
+      38.45
      ],
      "exit": {
       "atr": 1.97,
       "trail": 44.89,
       "hi22": 50.8,
-      "sma50": 46.7
+      "sma50": 46.71
      },
      "bar": {
       "t": "2026-12-16",
       "o": 40.1,
       "h": 40.15,
       "l": 38.2,
-      "c": 38.3,
-      "v": 8169000
+      "c": 38.45,
+      "v": 8404000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 47.8,
+     "score": 47.4,
      "components": {
       "depth": 100.0,
-      "oversold": 40.7,
+      "oversold": 38.8,
       "reversal": 0.0,
-      "mfturn": 14.7,
-      "risk": 48.3
+      "mfturn": 14.6,
+      "risk": 47.8
      },
-     "dd126": 0.262,
+     "dd126": 0.259,
      "new_low": true,
      "entry_ok": false,
      "score_prev": 46.3,
-     "score_chg": 1.5,
+     "score_chg": 1.1,
      "reasons": [
       "距半年高點 −26%",
       "創 20 日新低"
@@ -9021,7 +9029,7 @@
       "h": 262.5,
       "l": 253.5,
       "c": 261.0,
-      "v": 5342000
+      "v": 5465000
      },
      "extended": false,
      "pullback_ok": false,
@@ -9104,7 +9112,7 @@
       "h": 309.5,
       "l": 294.0,
       "c": 303.0,
-      "v": 624000
+      "v": 633000
      },
      "extended": false,
      "pullback_ok": false,
@@ -9185,7 +9193,7 @@
       "h": 206.0,
       "l": 201.0,
       "c": 204.5,
-      "v": 18415000
+      "v": 18679000
      },
      "extended": false,
      "pullback_ok": false,
@@ -9194,7 +9202,7 @@
       "depth": 100.0,
       "oversold": 13.3,
       "reversal": 0.0,
-      "mfturn": 35.9,
+      "mfturn": 35.8,
       "risk": 37.6
      },
      "dd126": 0.243,
@@ -9215,9 +9223,9 @@
      "name": "寶成",
      "yahoo": "9904.TW",
      "theme": "民生消費",
-     "price": 23.75,
+     "price": 23.8,
      "prev_close": 24.15,
-     "chg_1d_pct": -1.66,
+     "chg_1d_pct": -1.45,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -9252,7 +9260,7 @@
       24.35,
       24.55,
       24.15,
-      23.75
+      23.8
      ],
      "exit": {
       "atr": 0.4714,
@@ -9265,110 +9273,26 @@
       "o": 24.1,
       "h": 24.2,
       "l": 23.65,
-      "c": 23.75,
-      "v": 4834000
+      "c": 23.8,
+      "v": 4994000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 45.2,
+     "score": 44.6,
      "components": {
       "depth": 100.0,
-      "oversold": 15.2,
+      "oversold": 12.5,
       "reversal": 0.0,
-      "mfturn": 12.4,
-      "risk": 14.2
+      "mfturn": 12.1,
+      "risk": 14.0
      },
-     "dd126": 0.114,
+     "dd126": 0.112,
      "new_low": true,
      "entry_ok": false,
      "score_prev": 36.9,
-     "score_chg": 8.3,
+     "score_chg": 7.7,
      "reasons": [
       "距半年高點 −11%",
-      "創 20 日新低"
-     ],
-     "alerts": [
-      "跌破支撐區"
-     ],
-     "signal": "none",
-     "signal_label": "未達標",
-     "swap": null
-    },
-    {
-     "ticker": "2002",
-     "name": "中鋼",
-     "yahoo": "2002.TW",
-     "theme": "航運原物料",
-     "price": 16.8,
-     "prev_close": 16.95,
-     "chg_1d_pct": -0.88,
-     "above_sma20": false,
-     "above_sma50": false,
-     "limit": null,
-     "data_date": "2026-12-16",
-     "spark": [
-      18.95,
-      18.55,
-      18.55,
-      18.65,
-      18.8,
-      18.6,
-      18.4,
-      18.0,
-      17.95,
-      17.95,
-      17.6,
-      17.1,
-      16.85,
-      17.55,
-      17.1,
-      17.35,
-      17.25,
-      18.45,
-      17.75,
-      17.45,
-      17.65,
-      17.4,
-      17.25,
-      17.5,
-      17.55,
-      17.7,
-      17.1,
-      17.1,
-      16.95,
-      16.8
-     ],
-     "exit": {
-      "atr": 0.4107,
-      "trail": 17.22,
-      "hi22": 18.45,
-      "sma50": 18.39
-     },
-     "bar": {
-      "t": "2026-12-16",
-      "o": 16.95,
-      "h": 17.0,
-      "l": 16.7,
-      "c": 16.8,
-      "v": 12574000
-     },
-     "extended": false,
-     "pullback_ok": false,
-     "score": 43.8,
-     "components": {
-      "depth": 100.0,
-      "oversold": 19.6,
-      "reversal": 0.0,
-      "mfturn": 0.0,
-      "risk": 21.3
-     },
-     "dd126": 0.149,
-     "new_low": true,
-     "entry_ok": false,
-     "score_prev": 47.1,
-     "score_chg": -3.3,
-     "reasons": [
-      "距半年高點 −15%",
       "創 20 日新低"
      ],
      "alerts": [],
@@ -9432,7 +9356,7 @@
       "h": 243.5,
       "l": 233.0,
       "c": 235.5,
-      "v": 6000000
+      "v": 6073000
      },
      "extended": false,
      "pullback_ok": false,
@@ -9465,9 +9389,9 @@
      "name": "華新",
      "yahoo": "1605.TW",
      "theme": "重電",
-     "price": 26.25,
+     "price": 26.35,
      "prev_close": 26.9,
-     "chg_1d_pct": -2.42,
+     "chg_1d_pct": -2.04,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -9502,7 +9426,7 @@
       27.8,
       27.55,
       26.9,
-      26.25
+      26.35
      ],
      "exit": {
       "atr": 1.15,
@@ -9515,27 +9439,108 @@
       "o": 26.8,
       "h": 26.8,
       "l": 25.65,
-      "c": 26.25,
-      "v": 8127000
+      "c": 26.35,
+      "v": 8213000
      },
      "extended": false,
      "pullback_ok": false,
      "score": 43.3,
      "components": {
-      "depth": 97.1,
-      "oversold": 39.1,
+      "depth": 98.3,
+      "oversold": 37.2,
       "reversal": 0.0,
       "mfturn": 0.0,
-      "risk": 60.7
+      "risk": 60.4
      },
-     "dd126": 0.356,
+     "dd126": 0.353,
      "new_low": true,
      "entry_ok": false,
      "score_prev": 42.7,
      "score_chg": 0.6,
      "reasons": [
-      "距半年高點 −36%",
+      "距半年高點 −35%",
       "創 20 日新低"
+     ],
+     "alerts": [],
+     "signal": "none",
+     "signal_label": "未達標",
+     "swap": null
+    },
+    {
+     "ticker": "3034",
+     "name": "聯詠",
+     "yahoo": "3034.TW",
+     "theme": "半導體",
+     "price": 421.0,
+     "prev_close": 427.0,
+     "chg_1d_pct": -1.41,
+     "above_sma20": false,
+     "above_sma50": false,
+     "limit": null,
+     "data_date": "2026-12-16",
+     "spark": [
+      510.0,
+      495.5,
+      486.5,
+      477.5,
+      481.0,
+      462.0,
+      474.0,
+      451.0,
+      456.0,
+      458.0,
+      436.5,
+      416.5,
+      431.0,
+      435.5,
+      427.5,
+      446.0,
+      443.0,
+      456.5,
+      450.0,
+      454.5,
+      456.0,
+      449.0,
+      438.5,
+      450.5,
+      439.0,
+      444.0,
+      429.5,
+      438.5,
+      427.0,
+      421.0
+     ],
+     "exit": {
+      "atr": 15.54,
+      "trail": 411.39,
+      "hi22": 458.0,
+      "sma50": 497.03
+     },
+     "bar": {
+      "t": "2026-12-16",
+      "o": 424.0,
+      "h": 427.5,
+      "l": 415.5,
+      "c": 421.0,
+      "v": 789000
+     },
+     "extended": false,
+     "pullback_ok": false,
+     "score": 43.2,
+     "components": {
+      "depth": 100.0,
+      "oversold": 25.0,
+      "reversal": 0.0,
+      "mfturn": 0.0,
+      "risk": 39.5
+     },
+     "dd126": 0.297,
+     "new_low": false,
+     "entry_ok": false,
+     "score_prev": 41.7,
+     "score_chg": 1.5,
+     "reasons": [
+      "距半年高點 −30%"
      ],
      "alerts": [],
      "signal": "none",
@@ -9598,7 +9603,7 @@
       "h": 132.5,
       "l": 130.5,
       "c": 130.5,
-      "v": 4445000
+      "v": 4536000
      },
      "extended": false,
      "pullback_ok": false,
@@ -9625,13 +9630,95 @@
      "swap": null
     },
     {
+     "ticker": "2002",
+     "name": "中鋼",
+     "yahoo": "2002.TW",
+     "theme": "航運原物料",
+     "price": 16.85,
+     "prev_close": 16.95,
+     "chg_1d_pct": -0.59,
+     "above_sma20": false,
+     "above_sma50": false,
+     "limit": null,
+     "data_date": "2026-12-16",
+     "spark": [
+      18.95,
+      18.55,
+      18.55,
+      18.65,
+      18.8,
+      18.6,
+      18.4,
+      18.0,
+      17.95,
+      17.95,
+      17.6,
+      17.1,
+      16.85,
+      17.55,
+      17.1,
+      17.35,
+      17.25,
+      18.45,
+      17.75,
+      17.45,
+      17.65,
+      17.4,
+      17.25,
+      17.5,
+      17.55,
+      17.7,
+      17.1,
+      17.1,
+      16.95,
+      16.85
+     ],
+     "exit": {
+      "atr": 0.4107,
+      "trail": 17.22,
+      "hi22": 18.45,
+      "sma50": 18.39
+     },
+     "bar": {
+      "t": "2026-12-16",
+      "o": 16.95,
+      "h": 17.0,
+      "l": 16.7,
+      "c": 16.85,
+      "v": 12668000
+     },
+     "extended": false,
+     "pullback_ok": false,
+     "score": 43.0,
+     "components": {
+      "depth": 100.0,
+      "oversold": 16.1,
+      "reversal": 0.0,
+      "mfturn": 0.0,
+      "risk": 21.0
+     },
+     "dd126": 0.147,
+     "new_low": true,
+     "entry_ok": false,
+     "score_prev": 47.1,
+     "score_chg": -4.1,
+     "reasons": [
+      "距半年高點 −15%",
+      "創 20 日新低"
+     ],
+     "alerts": [],
+     "signal": "none",
+     "signal_label": "未達標",
+     "swap": null
+    },
+    {
      "ticker": "2395",
      "name": "研華",
      "yahoo": "2395.TW",
      "theme": "電信與電腦",
-     "price": 659.0,
+     "price": 661.0,
      "prev_close": 660.0,
-     "chg_1d_pct": -0.15,
+     "chg_1d_pct": 0.15,
      "above_sma20": true,
      "above_sma50": true,
      "limit": null,
@@ -9666,24 +9753,24 @@
       649.0,
       676.0,
       660.0,
-      659.0
+      661.0
      ],
      "exit": {
       "atr": 36.57,
       "trail": 566.29,
       "hi22": 676.0,
-      "sma50": 638.56
+      "sma50": 638.6
      },
      "bar": {
       "t": "2026-12-16",
       "o": 651.0,
       "h": 677.0,
       "l": 628.0,
-      "c": 659.0,
-      "v": 2303000
+      "c": 661.0,
+      "v": 2355000
      },
      "extended": false,
-     "pullback_ok": false,
+     "pullback_ok": true,
      "score": 42.9,
      "components": {
       "depth": 100.0,
@@ -9692,94 +9779,13 @@
       "mfturn": 0.0,
       "risk": 53.8
      },
-     "dd126": 0.109,
+     "dd126": 0.107,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 36.1,
      "score_chg": 6.8,
      "reasons": [
       "距半年高點 −11%"
-     ],
-     "alerts": [],
-     "signal": "none",
-     "signal_label": "未達標",
-     "swap": null
-    },
-    {
-     "ticker": "3034",
-     "name": "聯詠",
-     "yahoo": "3034.TW",
-     "theme": "半導體",
-     "price": 422.5,
-     "prev_close": 427.0,
-     "chg_1d_pct": -1.05,
-     "above_sma20": false,
-     "above_sma50": false,
-     "limit": null,
-     "data_date": "2026-12-16",
-     "spark": [
-      510.0,
-      495.5,
-      486.5,
-      477.5,
-      481.0,
-      462.0,
-      474.0,
-      451.0,
-      456.0,
-      458.0,
-      436.5,
-      416.5,
-      431.0,
-      435.5,
-      427.5,
-      446.0,
-      443.0,
-      456.5,
-      450.0,
-      454.5,
-      456.0,
-      449.0,
-      438.5,
-      450.5,
-      439.0,
-      444.0,
-      429.5,
-      438.5,
-      427.0,
-      422.5
-     ],
-     "exit": {
-      "atr": 15.54,
-      "trail": 411.39,
-      "hi22": 458.0,
-      "sma50": 497.06
-     },
-     "bar": {
-      "t": "2026-12-16",
-      "o": 424.0,
-      "h": 427.5,
-      "l": 415.5,
-      "c": 422.5,
-      "v": 781000
-     },
-     "extended": false,
-     "pullback_ok": false,
-     "score": 42.6,
-     "components": {
-      "depth": 100.0,
-      "oversold": 22.3,
-      "reversal": 0.0,
-      "mfturn": 0.0,
-      "risk": 39.4
-     },
-     "dd126": 0.295,
-     "new_low": false,
-     "entry_ok": false,
-     "score_prev": 41.7,
-     "score_chg": 0.9,
-     "reasons": [
-      "距半年高點 −30%"
      ],
      "alerts": [],
      "signal": "none",
@@ -9925,7 +9931,7 @@
       "h": 130.5,
       "l": 127.0,
       "c": 129.5,
-      "v": 593000
+      "v": 598000
      },
      "extended": false,
      "pullback_ok": false,
@@ -9953,13 +9959,97 @@
      "swap": null
     },
     {
+     "ticker": "3443",
+     "name": "創意",
+     "yahoo": "3443.TW",
+     "theme": "半導體",
+     "price": 5935.0,
+     "prev_close": 6005.0,
+     "chg_1d_pct": -1.17,
+     "above_sma20": false,
+     "above_sma50": false,
+     "limit": null,
+     "data_date": "2026-12-16",
+     "spark": [
+      6405.0,
+      6205.0,
+      6705.0,
+      7170.0,
+      7885.0,
+      7860.0,
+      8610.0,
+      7750.0,
+      6975.0,
+      6665.0,
+      6000.0,
+      5400.0,
+      5120.0,
+      5630.0,
+      5070.0,
+      5390.0,
+      5090.0,
+      5595.0,
+      6150.0,
+      6380.0,
+      6620.0,
+      6730.0,
+      6460.0,
+      6390.0,
+      6695.0,
+      6570.0,
+      5915.0,
+      5985.0,
+      6005.0,
+      5935.0
+     ],
+     "exit": {
+      "atr": 566.43,
+      "trail": 5275.71,
+      "hi22": 6975.0,
+      "sma50": 6939.2
+     },
+     "bar": {
+      "t": "2026-12-16",
+      "o": 6000.0,
+      "h": 6000.0,
+      "l": 5405.0,
+      "c": 5935.0,
+      "v": 1628000
+     },
+     "extended": false,
+     "pullback_ok": false,
+     "score": 39.9,
+     "components": {
+      "depth": 100.0,
+      "oversold": 0.0,
+      "reversal": 30.0,
+      "mfturn": 0.0,
+      "risk": 83.7
+     },
+     "dd126": 0.311,
+     "new_low": false,
+     "entry_ok": false,
+     "score_prev": 33.1,
+     "score_chg": 6.8,
+     "reasons": [
+      "距半年高點 −31%",
+      "波動大"
+     ],
+     "alerts": [
+      "跌破支撐區"
+     ],
+     "signal": "none",
+     "signal_label": "未達標",
+     "swap": null
+    },
+    {
      "ticker": "1503",
      "name": "士電",
      "yahoo": "1503.TW",
      "theme": "重電",
-     "price": 152.5,
+     "price": 153.0,
      "prev_close": 154.5,
-     "chg_1d_pct": -1.29,
+     "chg_1d_pct": -0.97,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -9994,37 +10084,37 @@
       155.5,
       158.0,
       154.5,
-      152.5
+      153.0
      ],
      "exit": {
       "atr": 5.79,
       "trail": 153.64,
       "hi22": 171.0,
-      "sma50": 174.25
+      "sma50": 174.26
      },
      "bar": {
       "t": "2026-12-16",
       "o": 152.5,
       "h": 154.5,
       "l": 150.0,
-      "c": 152.5,
-      "v": 346000
+      "c": 153.0,
+      "v": 351000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 39.3,
+     "score": 39.6,
      "components": {
-      "depth": 89.9,
+      "depth": 90.9,
       "oversold": 0.0,
       "reversal": 0.0,
-      "mfturn": 46.3,
+      "mfturn": 46.1,
       "risk": 52.3
      },
-     "dd126": 0.37,
+     "dd126": 0.368,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 34.4,
-     "score_chg": 4.9,
+     "score_chg": 5.2,
      "reasons": [
       "距半年高點 −37%"
      ],
@@ -10038,9 +10128,9 @@
      "name": "中裕",
      "yahoo": "4147.TWO",
      "theme": "生技醫療",
-     "price": 52.3,
+     "price": 52.2,
      "prev_close": 55.8,
-     "chg_1d_pct": -6.27,
+     "chg_1d_pct": -6.45,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -10075,7 +10165,7 @@
       58.8,
       59.0,
       55.8,
-      52.3
+      52.2
      ],
      "exit": {
       "atr": 3.46,
@@ -10088,24 +10178,24 @@
       "o": 56.3,
       "h": 56.3,
       "l": 50.3,
-      "c": 52.3,
-      "v": 1274000
+      "c": 52.2,
+      "v": 1279000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 38.7,
+     "score": 38.9,
      "components": {
       "depth": 100.0,
-      "oversold": 6.2,
+      "oversold": 7.3,
       "reversal": 0.0,
       "mfturn": 0.0,
-      "risk": 42.2
+      "risk": 42.3
      },
-     "dd126": 0.28,
+     "dd126": 0.281,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 43.1,
-     "score_chg": -4.4,
+     "score_chg": -4.2,
      "reasons": [
       "距半年高點 −28%"
      ],
@@ -10170,7 +10260,7 @@
       "h": 55.7,
       "l": 53.6,
       "c": 54.5,
-      "v": 6019000
+      "v": 6077000
      },
      "extended": false,
      "pullback_ok": false,
@@ -10202,9 +10292,9 @@
      "name": "眾達-KY",
      "yahoo": "4977.TW",
      "theme": "光通訊",
-     "price": 110.0,
+     "price": 110.5,
      "prev_close": 112.0,
-     "chg_1d_pct": -1.79,
+     "chg_1d_pct": -1.34,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -10239,37 +10329,37 @@
       120.0,
       116.0,
       112.0,
-      110.0
+      110.5
      ],
      "exit": {
       "atr": 11.5,
       "trail": 162.5,
       "hi22": 197.0,
-      "sma50": 161.77
+      "sma50": 161.78
      },
      "bar": {
       "t": "2026-12-16",
       "o": 111.0,
       "h": 112.0,
       "l": 103.0,
-      "c": 110.0,
-      "v": 1844000
+      "c": 110.5,
+      "v": 1890000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 37.9,
+     "score": 38.0,
      "components": {
-      "depth": 54.2,
-      "oversold": 33.8,
+      "depth": 55.5,
+      "oversold": 32.8,
       "reversal": 0.0,
-      "mfturn": 87.5,
-      "risk": 86.1
+      "mfturn": 87.3,
+      "risk": 85.9
      },
-     "dd126": 0.442,
+     "dd126": 0.439,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 37.1,
-     "score_chg": 0.8,
+     "score_chg": 0.9,
      "reasons": [
       "距半年高點 −44%",
       "資金回流",
@@ -10281,97 +10371,13 @@
      "swap": null
     },
     {
-     "ticker": "1301",
-     "name": "台塑",
-     "yahoo": "1301.TW",
-     "theme": "航運原物料",
-     "price": 51.5,
-     "prev_close": 54.1,
-     "chg_1d_pct": -4.81,
-     "above_sma20": false,
-     "above_sma50": false,
-     "limit": null,
-     "data_date": "2026-12-16",
-     "spark": [
-      65.1,
-      62.7,
-      68.9,
-      69.9,
-      70.2,
-      68.3,
-      71.1,
-      67.0,
-      67.5,
-      64.4,
-      60.4,
-      56.1,
-      56.8,
-      60.9,
-      56.8,
-      60.2,
-      60.1,
-      62.5,
-      63.3,
-      61.4,
-      63.0,
-      61.4,
-      59.8,
-      60.5,
-      59.3,
-      59.7,
-      56.0,
-      56.1,
-      54.1,
-      51.5
-     ],
-     "exit": {
-      "atr": 2.83,
-      "trail": 59.01,
-      "hi22": 67.5,
-      "sma50": 67.59
-     },
-     "bar": {
-      "t": "2026-12-16",
-      "o": 53.4,
-      "h": 53.5,
-      "l": 50.5,
-      "c": 51.5,
-      "v": 14565000
-     },
-     "extended": false,
-     "pullback_ok": false,
-     "score": 37.3,
-     "components": {
-      "depth": 64.7,
-      "oversold": 57.3,
-      "reversal": 0.0,
-      "mfturn": 3.5,
-      "risk": 64.2
-     },
-     "dd126": 0.421,
-     "new_low": true,
-     "entry_ok": false,
-     "score_prev": 41.3,
-     "score_chg": -4.0,
-     "reasons": [
-      "距半年高點 −42%",
-      "創 20 日新低"
-     ],
-     "alerts": [
-      "跌破支撐區"
-     ],
-     "signal": "none",
-     "signal_label": "未達標",
-     "swap": null
-    },
-    {
      "ticker": "1519",
      "name": "華城",
      "yahoo": "1519.TW",
      "theme": "重電",
-     "price": 484.0,
+     "price": 486.0,
      "prev_close": 483.0,
-     "chg_1d_pct": 0.21,
+     "chg_1d_pct": 0.62,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -10406,37 +10412,37 @@
       483.0,
       485.5,
       483.0,
-      484.0
+      486.0
      ],
      "exit": {
-      "atr": 30.11,
-      "trail": 469.68,
+      "atr": 30.21,
+      "trail": 469.36,
       "hi22": 560.0,
-      "sma50": 543.59
+      "sma50": 543.63
      },
      "bar": {
       "t": "2026-12-16",
       "o": 478.0,
-      "h": 486.5,
+      "h": 488.0,
       "l": 474.5,
-      "c": 484.0,
-      "v": 796000
+      "c": 486.0,
+      "v": 870000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 37.2,
+     "score": 37.6,
      "components": {
-      "depth": 89.3,
+      "depth": 90.6,
       "oversold": 0.0,
       "reversal": 30.0,
       "mfturn": 0.0,
       "risk": 76.4
      },
-     "dd126": 0.371,
+     "dd126": 0.369,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 30.3,
-     "score_chg": 6.9,
+     "score_chg": 7.3,
      "reasons": [
       "距半年高點 −37%",
       "波動大"
@@ -10447,13 +10453,97 @@
      "swap": null
     },
     {
+     "ticker": "1301",
+     "name": "台塑",
+     "yahoo": "1301.TW",
+     "theme": "航運原物料",
+     "price": 51.6,
+     "prev_close": 54.1,
+     "chg_1d_pct": -4.62,
+     "above_sma20": false,
+     "above_sma50": false,
+     "limit": null,
+     "data_date": "2026-12-16",
+     "spark": [
+      65.1,
+      62.7,
+      68.9,
+      69.9,
+      70.2,
+      68.3,
+      71.1,
+      67.0,
+      67.5,
+      64.4,
+      60.4,
+      56.1,
+      56.8,
+      60.9,
+      56.8,
+      60.2,
+      60.1,
+      62.5,
+      63.3,
+      61.4,
+      63.0,
+      61.4,
+      59.8,
+      60.5,
+      59.3,
+      59.7,
+      56.0,
+      56.1,
+      54.1,
+      51.6
+     ],
+     "exit": {
+      "atr": 2.83,
+      "trail": 59.01,
+      "hi22": 67.5,
+      "sma50": 67.59
+     },
+     "bar": {
+      "t": "2026-12-16",
+      "o": 53.4,
+      "h": 53.5,
+      "l": 50.5,
+      "c": 51.6,
+      "v": 14992000
+     },
+     "extended": false,
+     "pullback_ok": false,
+     "score": 37.3,
+     "components": {
+      "depth": 65.2,
+      "oversold": 56.5,
+      "reversal": 0.0,
+      "mfturn": 3.2,
+      "risk": 64.1
+     },
+     "dd126": 0.42,
+     "new_low": true,
+     "entry_ok": false,
+     "score_prev": 41.3,
+     "score_chg": -4.0,
+     "reasons": [
+      "距半年高點 −42%",
+      "創 20 日新低"
+     ],
+     "alerts": [
+      "跌破支撐區"
+     ],
+     "signal": "none",
+     "signal_label": "未達標",
+     "swap": null
+    },
+    {
      "ticker": "6446",
      "name": "藥華藥",
      "yahoo": "6446.TW",
      "theme": "生技醫療",
-     "price": 1165.0,
+     "price": 1160.0,
      "prev_close": 1210.0,
-     "chg_1d_pct": -3.72,
+     "chg_1d_pct": -4.13,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -10488,21 +10578,21 @@
       1285.0,
       1210.0,
       1210.0,
-      1165.0
+      1160.0
      ],
      "exit": {
       "atr": 69.29,
       "trail": 1117.14,
       "hi22": 1325.0,
-      "sma50": 1223.0
+      "sma50": 1222.9
      },
      "bar": {
       "t": "2026-12-16",
       "o": 1200.0,
       "h": 1205.0,
       "l": 1135.0,
-      "c": 1165.0,
-      "v": 1290000
+      "c": 1160.0,
+      "v": 1308000
      },
      "extended": false,
      "pullback_ok": false,
@@ -10512,15 +10602,15 @@
       "oversold": 0.0,
       "reversal": 0.0,
       "mfturn": 0.0,
-      "risk": 45.9
+      "risk": 46.1
      },
-     "dd126": 0.265,
+     "dd126": 0.268,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 38.7,
      "score_chg": -1.8,
      "reasons": [
-      "距半年高點 −26%"
+      "距半年高點 −27%"
      ],
      "alerts": [],
      "signal": "none",
@@ -10583,7 +10673,7 @@
       "h": 209.0,
       "l": 200.5,
       "c": 207.5,
-      "v": 4241000
+      "v": 4382000
      },
      "extended": false,
      "pullback_ok": false,
@@ -10606,90 +10696,6 @@
       "波動大"
      ],
      "alerts": [],
-     "signal": "none",
-     "signal_label": "未達標",
-     "swap": null
-    },
-    {
-     "ticker": "3443",
-     "name": "創意",
-     "yahoo": "3443.TW",
-     "theme": "半導體",
-     "price": 5880.0,
-     "prev_close": 6005.0,
-     "chg_1d_pct": -2.08,
-     "above_sma20": false,
-     "above_sma50": false,
-     "limit": null,
-     "data_date": "2026-12-16",
-     "spark": [
-      6405.0,
-      6205.0,
-      6705.0,
-      7170.0,
-      7885.0,
-      7860.0,
-      8610.0,
-      7750.0,
-      6975.0,
-      6665.0,
-      6000.0,
-      5400.0,
-      5120.0,
-      5630.0,
-      5070.0,
-      5390.0,
-      5090.0,
-      5595.0,
-      6150.0,
-      6380.0,
-      6620.0,
-      6730.0,
-      6460.0,
-      6390.0,
-      6695.0,
-      6570.0,
-      5915.0,
-      5985.0,
-      6005.0,
-      5880.0
-     ],
-     "exit": {
-      "atr": 566.43,
-      "trail": 5275.71,
-      "hi22": 6975.0,
-      "sma50": 6938.1
-     },
-     "bar": {
-      "t": "2026-12-16",
-      "o": 6000.0,
-      "h": 6000.0,
-      "l": 5405.0,
-      "c": 5880.0,
-      "v": 1566000
-     },
-     "extended": false,
-     "pullback_ok": false,
-     "score": 33.1,
-     "components": {
-      "depth": 100.0,
-      "oversold": 0.0,
-      "reversal": 0.0,
-      "mfturn": 0.0,
-      "risk": 83.8
-     },
-     "dd126": 0.317,
-     "new_low": false,
-     "entry_ok": false,
-     "score_prev": 33.1,
-     "score_chg": 0.0,
-     "reasons": [
-      "距半年高點 −32%",
-      "波動大"
-     ],
-     "alerts": [
-      "跌破支撐區"
-     ],
      "signal": "none",
      "signal_label": "未達標",
      "swap": null
@@ -10750,7 +10756,7 @@
       "h": 1410.0,
       "l": 1290.0,
       "c": 1345.0,
-      "v": 1133000
+      "v": 1154000
      },
      "extended": false,
      "pullback_ok": false,
@@ -10834,7 +10840,7 @@
       "h": 477.0,
       "l": 446.0,
       "c": 471.5,
-      "v": 13304000
+      "v": 13512000
      },
      "extended": false,
      "pullback_ok": false,
@@ -10865,9 +10871,9 @@
      "name": "聯發科",
      "yahoo": "2454.TW",
      "theme": "半導體",
-     "price": 3320.0,
+     "price": 3335.0,
      "prev_close": 3355.0,
-     "chg_1d_pct": -1.04,
+     "chg_1d_pct": -0.6,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -10902,40 +10908,39 @@
       3485.0,
       3450.0,
       3355.0,
-      3320.0
+      3335.0
      ],
      "exit": {
       "atr": 238.57,
       "trail": 3444.29,
       "hi22": 4160.0,
-      "sma50": 3934.5
+      "sma50": 3934.8
      },
      "bar": {
       "t": "2026-12-16",
       "o": 3310.0,
       "h": 3365.0,
       "l": 3165.0,
-      "c": 3320.0,
-      "v": 5290000
+      "c": 3335.0,
+      "v": 5374000
      },
      "extended": false,
      "pullback_ok": false,
      "score": 31.6,
      "components": {
-      "depth": 89.1,
-      "oversold": 3.0,
+      "depth": 90.5,
+      "oversold": 1.2,
       "reversal": 0.0,
-      "mfturn": 1.6,
-      "risk": 73.9
+      "mfturn": 1.5,
+      "risk": 73.5
      },
-     "dd126": 0.372,
-     "new_low": true,
+     "dd126": 0.369,
+     "new_low": false,
      "entry_ok": false,
      "score_prev": 31.8,
      "score_chg": -0.2,
      "reasons": [
       "距半年高點 −37%",
-      "創 20 日新低",
       "波動大"
      ],
      "alerts": [],
@@ -10948,9 +10953,9 @@
      "name": "亞力",
      "yahoo": "1514.TW",
      "theme": "重電",
-     "price": 66.1,
+     "price": 66.3,
      "prev_close": 68.5,
-     "chg_1d_pct": -3.5,
+     "chg_1d_pct": -3.21,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -10985,7 +10990,7 @@
       71.8,
       70.5,
       68.5,
-      66.1
+      66.3
      ],
      "exit": {
       "atr": 3.41,
@@ -10998,20 +11003,20 @@
       "o": 68.0,
       "h": 68.0,
       "l": 65.0,
-      "c": 66.1,
-      "v": 412000
+      "c": 66.3,
+      "v": 422000
      },
      "extended": false,
      "pullback_ok": false,
      "score": 31.1,
      "components": {
-      "depth": 43.9,
-      "oversold": 44.4,
+      "depth": 44.7,
+      "oversold": 43.1,
       "reversal": 0.0,
-      "mfturn": 28.8,
-      "risk": 66.0
+      "mfturn": 28.6,
+      "risk": 65.8
      },
-     "dd126": 0.462,
+     "dd126": 0.461,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 37.4,
@@ -11029,9 +11034,9 @@
      "name": "英業達",
      "yahoo": "2356.TW",
      "theme": "AI伺服器",
-     "price": 37.95,
+     "price": 37.9,
      "prev_close": 38.7,
-     "chg_1d_pct": -1.94,
+     "chg_1d_pct": -2.07,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -11066,7 +11071,7 @@
       39.95,
       39.45,
       38.7,
-      37.95
+      37.9
      ],
      "exit": {
       "atr": 1.55,
@@ -11079,24 +11084,24 @@
       "o": 38.1,
       "h": 38.4,
       "l": 37.4,
-      "c": 37.95,
-      "v": 3455000
+      "c": 37.9,
+      "v": 3594000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 30.9,
+     "score": 30.8,
      "components": {
-      "depth": 46.5,
+      "depth": 46.1,
       "oversold": 54.5,
       "reversal": 0.0,
       "mfturn": 0.0,
-      "risk": 60.3
+      "risk": 60.4
      },
-     "dd126": 0.457,
+     "dd126": 0.458,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 32.7,
-     "score_chg": -1.8,
+     "score_chg": -1.9,
      "reasons": [
       "距半年高點 −46%"
      ],
@@ -11113,9 +11118,9 @@
      "name": "華通",
      "yahoo": "2313.TW",
      "theme": "低軌衛星",
-     "price": 158.0,
+     "price": 159.0,
      "prev_close": 167.0,
-     "chg_1d_pct": -5.39,
+     "chg_1d_pct": -4.79,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -11150,122 +11155,39 @@
       203.5,
       183.5,
       167.0,
-      158.0
+      159.0
      ],
      "exit": {
       "atr": 17.64,
       "trail": 182.57,
       "hi22": 235.5,
-      "sma50": 205.33
+      "sma50": 205.35
      },
      "bar": {
       "t": "2026-12-16",
       "o": 168.0,
       "h": 169.0,
       "l": 150.5,
-      "c": 158.0,
-      "v": 29605000
+      "c": 159.0,
+      "v": 30061000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 28.6,
+     "score": 28.8,
      "components": {
-      "depth": 76.0,
-      "oversold": 15.4,
+      "depth": 77.9,
+      "oversold": 14.0,
       "reversal": 0.0,
       "mfturn": 0.0,
       "risk": 88.3
      },
-     "dd126": 0.398,
+     "dd126": 0.394,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 30.8,
-     "score_chg": -2.2,
+     "score_chg": -2.0,
      "reasons": [
-      "距半年高點 −40%",
-      "波動大"
-     ],
-     "alerts": [],
-     "signal": "none",
-     "signal_label": "未達標",
-     "swap": null
-    },
-    {
-     "ticker": "3529",
-     "name": "力旺",
-     "yahoo": "3529.TWO",
-     "theme": "半導體",
-     "price": 3300.0,
-     "prev_close": 3215.0,
-     "chg_1d_pct": 2.64,
-     "above_sma20": true,
-     "above_sma50": true,
-     "limit": null,
-     "data_date": "2026-12-16",
-     "spark": [
-      2025.0,
-      1885.0,
-      2015.0,
-      2215.0,
-      2265.0,
-      2205.0,
-      2340.0,
-      2150.0,
-      2180.0,
-      2215.0,
-      1995.0,
-      1800.0,
-      1895.0,
-      2025.0,
-      1840.0,
-      1970.0,
-      1865.0,
-      2050.0,
-      2255.0,
-      2170.0,
-      2360.0,
-      2595.0,
-      2850.0,
-      2950.0,
-      3115.0,
-      3220.0,
-      3095.0,
-      3400.0,
-      3215.0,
-      3300.0
-     ],
-     "exit": {
-      "atr": 249.64,
-      "trail": 2651.07,
-      "hi22": 3400.0,
-      "sma50": 2485.4
-     },
-     "bar": {
-      "t": "2026-12-16",
-      "o": 3220.0,
-      "h": 3375.0,
-      "l": 2965.0,
-      "c": 3300.0,
-      "v": 447000
-     },
-     "extended": true,
-     "pullback_ok": false,
-     "score": 27.8,
-     "components": {
-      "depth": 14.7,
-      "oversold": 0.0,
-      "reversal": 100.0,
-      "mfturn": 0.0,
-      "risk": 93.1
-     },
-     "dd126": 0.029,
-     "new_low": false,
-     "entry_ok": false,
-     "score_prev": 25.0,
-     "score_chg": 2.8,
-     "reasons": [
-      "距半年高點 −3%",
-      "止跌訊號",
+      "距半年高點 −39%",
       "波動大"
      ],
      "alerts": [],
@@ -11278,9 +11200,9 @@
      "name": "智邦",
      "yahoo": "2345.TW",
      "theme": "光通訊",
-     "price": 1565.0,
+     "price": 1575.0,
      "prev_close": 1585.0,
-     "chg_1d_pct": -1.26,
+     "chg_1d_pct": -0.63,
      "above_sma20": true,
      "above_sma50": false,
      "limit": null,
@@ -11315,287 +11237,39 @@
       1535.0,
       1655.0,
       1585.0,
-      1565.0
+      1575.0
      ],
      "exit": {
       "atr": 137.32,
       "trail": 1301.4,
       "hi22": 1713.37,
-      "sma50": 1646.83
+      "sma50": 1647.03
      },
      "bar": {
       "t": "2026-12-16",
       "o": 1560.0,
       "h": 1590.0,
       "l": 1490.0,
-      "c": 1565.0,
-      "v": 2645000
+      "c": 1575.0,
+      "v": 2713000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 27.6,
+     "score": 28.2,
      "components": {
-      "depth": 61.8,
+      "depth": 63.6,
       "oversold": 0.0,
       "reversal": 30.0,
       "mfturn": 0.0,
-      "risk": 85.9
+      "risk": 85.8
      },
-     "dd126": 0.426,
+     "dd126": 0.423,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 30.9,
-     "score_chg": -3.3,
-     "reasons": [
-      "距半年高點 −43%",
-      "波動大"
-     ],
-     "alerts": [],
-     "signal": "none",
-     "signal_label": "未達標",
-     "swap": null
-    },
-    {
-     "ticker": "3017",
-     "name": "奇鋐",
-     "yahoo": "3017.TW",
-     "theme": "AI伺服器",
-     "price": 2140.0,
-     "prev_close": 2205.0,
-     "chg_1d_pct": -2.95,
-     "above_sma20": false,
-     "above_sma50": false,
-     "limit": null,
-     "data_date": "2026-12-16",
-     "spark": [
-      2565.0,
-      2310.0,
-      2540.0,
-      2790.0,
-      3040.0,
-      2775.0,
-      3040.0,
-      2740.0,
-      2470.0,
-      2715.0,
-      2445.0,
-      2205.0,
-      2365.0,
-      2600.0,
-      2545.0,
-      2795.0,
-      2805.0,
-      3020.0,
-      2900.0,
-      2830.0,
-      3045.0,
-      2855.0,
-      2570.0,
-      2615.0,
-      2545.0,
-      2535.0,
-      2285.0,
-      2335.0,
-      2205.0,
-      2140.0
-     ],
-     "exit": {
-      "atr": 200.71,
-      "trail": 2442.86,
-      "hi22": 3045.0,
-      "sma50": 2864.1
-     },
-     "bar": {
-      "t": "2026-12-16",
-      "o": 2195.0,
-      "h": 2205.0,
-      "l": 2040.0,
-      "c": 2140.0,
-      "v": 1972000
-     },
-     "extended": false,
-     "pullback_ok": false,
-     "score": 27.0,
-     "components": {
-      "depth": 65.4,
-      "oversold": 21.4,
-      "reversal": 0.0,
-      "mfturn": 0.0,
-      "risk": 84.4
-     },
-     "dd126": 0.419,
-     "new_low": false,
-     "entry_ok": false,
-     "score_prev": 31.1,
-     "score_chg": -4.1,
+     "score_chg": -2.7,
      "reasons": [
       "距半年高點 −42%",
-      "波動大"
-     ],
-     "alerts": [],
-     "signal": "none",
-     "signal_label": "未達標",
-     "swap": null
-    },
-    {
-     "ticker": "2412",
-     "name": "中華電",
-     "yahoo": "2412.TW",
-     "theme": "電信與電腦",
-     "price": 172.5,
-     "prev_close": 172.5,
-     "chg_1d_pct": 0.0,
-     "above_sma20": true,
-     "above_sma50": true,
-     "limit": null,
-     "data_date": "2026-12-16",
-     "spark": [
-      161.5,
-      163.5,
-      159.0,
-      159.5,
-      161.0,
-      162.0,
-      165.0,
-      163.5,
-      164.5,
-      164.5,
-      166.0,
-      162.5,
-      164.5,
-      164.5,
-      163.5,
-      166.5,
-      165.5,
-      165.0,
-      162.5,
-      161.0,
-      159.5,
-      161.0,
-      166.0,
-      164.5,
-      167.0,
-      169.0,
-      168.5,
-      169.0,
-      172.5,
-      172.5
-     ],
-     "exit": {
-      "atr": 3.96,
-      "trail": 160.61,
-      "hi22": 172.5,
-      "sma50": 160.25
-     },
-     "bar": {
-      "t": "2026-12-16",
-      "o": 172.5,
-      "h": 174.5,
-      "l": 171.5,
-      "c": 172.5,
-      "v": 5643000
-     },
-     "extended": false,
-     "pullback_ok": false,
-     "score": 26.0,
-     "components": {
-      "depth": 0.0,
-      "oversold": 0.0,
-      "reversal": 60.0,
-      "mfturn": 18.6,
-      "risk": 0.5
-     },
-     "dd126": 0.0,
-     "new_low": false,
-     "entry_ok": false,
-     "score_prev": 32.4,
-     "score_chg": -6.4,
-     "reasons": [
-      "距半年高點 −0%"
-     ],
-     "alerts": [
-      "創 52 週新高",
-      "量價背離"
-     ],
-     "signal": "none",
-     "signal_label": "未達標",
-     "swap": null
-    },
-    {
-     "ticker": "8299",
-     "name": "群聯",
-     "yahoo": "8299.TWO",
-     "theme": "半導體",
-     "price": 1400.0,
-     "prev_close": 1420.0,
-     "chg_1d_pct": -1.41,
-     "above_sma20": false,
-     "above_sma50": false,
-     "limit": null,
-     "data_date": "2026-12-16",
-     "spark": [
-      1560.0,
-      1500.0,
-      1650.0,
-      1675.0,
-      1730.0,
-      1635.0,
-      1640.0,
-      1515.0,
-      1535.0,
-      1520.0,
-      1455.0,
-      1320.0,
-      1450.0,
-      1595.0,
-      1485.0,
-      1630.0,
-      1580.0,
-      1735.0,
-      1830.0,
-      1770.0,
-      1835.0,
-      1760.0,
-      1750.0,
-      1660.0,
-      1645.0,
-      1665.0,
-      1540.0,
-      1495.0,
-      1420.0,
-      1400.0
-     ],
-     "exit": {
-      "atr": 122.5,
-      "trail": 1467.5,
-      "hi22": 1835.0,
-      "sma50": 1729.6
-     },
-     "bar": {
-      "t": "2026-12-16",
-      "o": 1390.0,
-      "h": 1405.0,
-      "l": 1325.0,
-      "c": 1400.0,
-      "v": 1860000
-     },
-     "extended": false,
-     "pullback_ok": false,
-     "score": 22.3,
-     "components": {
-      "depth": 59.8,
-      "oversold": 5.6,
-      "reversal": 0.0,
-      "mfturn": 0.0,
-      "risk": 78.1
-     },
-     "dd126": 0.43,
-     "new_low": false,
-     "entry_ok": false,
-     "score_prev": 26.4,
-     "score_chg": -4.1,
-     "reasons": [
-      "距半年高點 −43%",
       "波動大"
      ],
      "alerts": [],
@@ -11608,9 +11282,9 @@
      "name": "統一",
      "yahoo": "1216.TW",
      "theme": "民生消費",
-     "price": 78.5,
+     "price": 78.6,
      "prev_close": 78.4,
-     "chg_1d_pct": 0.13,
+     "chg_1d_pct": 0.26,
      "above_sma20": true,
      "above_sma50": true,
      "limit": null,
@@ -11645,41 +11319,539 @@
       78.4,
       78.5,
       78.4,
-      78.5
+      78.6
      ],
      "exit": {
       "atr": 1.75,
       "trail": 73.95,
       "hi22": 79.2,
-      "sma50": 78.0
+      "sma50": 78.01
      },
      "bar": {
       "t": "2026-12-16",
       "o": 77.6,
       "h": 79.5,
       "l": 77.6,
-      "c": 78.5,
-      "v": 3613000
+      "c": 78.6,
+      "v": 3665000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 21.2,
+     "score": 27.8,
      "components": {
-      "depth": 16.0,
+      "depth": 15.4,
       "oversold": 0.0,
-      "reversal": 30.0,
+      "reversal": 60.0,
       "mfturn": 0.0,
       "risk": 5.7
      },
-     "dd126": 0.032,
+     "dd126": 0.031,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 21.4,
-     "score_chg": -0.2,
+     "score_chg": 6.4,
      "reasons": [
       "距半年高點 −3%"
      ],
+     "alerts": [
+      "突破壓力區"
+     ],
+     "signal": "none",
+     "signal_label": "未達標",
+     "swap": null
+    },
+    {
+     "ticker": "3529",
+     "name": "力旺",
+     "yahoo": "3529.TWO",
+     "theme": "半導體",
+     "price": 3305.0,
+     "prev_close": 3215.0,
+     "chg_1d_pct": 2.8,
+     "above_sma20": true,
+     "above_sma50": true,
+     "limit": null,
+     "data_date": "2026-12-16",
+     "spark": [
+      2025.0,
+      1885.0,
+      2015.0,
+      2215.0,
+      2265.0,
+      2205.0,
+      2340.0,
+      2150.0,
+      2180.0,
+      2215.0,
+      1995.0,
+      1800.0,
+      1895.0,
+      2025.0,
+      1840.0,
+      1970.0,
+      1865.0,
+      2050.0,
+      2255.0,
+      2170.0,
+      2360.0,
+      2595.0,
+      2850.0,
+      2950.0,
+      3115.0,
+      3220.0,
+      3095.0,
+      3400.0,
+      3215.0,
+      3305.0
+     ],
+     "exit": {
+      "atr": 249.64,
+      "trail": 2651.07,
+      "hi22": 3400.0,
+      "sma50": 2485.5
+     },
+     "bar": {
+      "t": "2026-12-16",
+      "o": 3220.0,
+      "h": 3375.0,
+      "l": 2965.0,
+      "c": 3305.0,
+      "v": 460000
+     },
+     "extended": true,
+     "pullback_ok": false,
+     "score": 27.6,
+     "components": {
+      "depth": 14.0,
+      "oversold": 0.0,
+      "reversal": 100.0,
+      "mfturn": 0.0,
+      "risk": 93.1
+     },
+     "dd126": 0.028,
+     "new_low": false,
+     "entry_ok": false,
+     "score_prev": 25.0,
+     "score_chg": 2.6,
+     "reasons": [
+      "距半年高點 −3%",
+      "止跌訊號",
+      "波動大"
+     ],
      "alerts": [],
+     "signal": "none",
+     "signal_label": "未達標",
+     "swap": null
+    },
+    {
+     "ticker": "3017",
+     "name": "奇鋐",
+     "yahoo": "3017.TW",
+     "theme": "AI伺服器",
+     "price": 2150.0,
+     "prev_close": 2205.0,
+     "chg_1d_pct": -2.49,
+     "above_sma20": false,
+     "above_sma50": false,
+     "limit": null,
+     "data_date": "2026-12-16",
+     "spark": [
+      2565.0,
+      2310.0,
+      2540.0,
+      2790.0,
+      3040.0,
+      2775.0,
+      3040.0,
+      2740.0,
+      2470.0,
+      2715.0,
+      2445.0,
+      2205.0,
+      2365.0,
+      2600.0,
+      2545.0,
+      2795.0,
+      2805.0,
+      3020.0,
+      2900.0,
+      2830.0,
+      3045.0,
+      2855.0,
+      2570.0,
+      2615.0,
+      2545.0,
+      2535.0,
+      2285.0,
+      2335.0,
+      2205.0,
+      2150.0
+     ],
+     "exit": {
+      "atr": 200.71,
+      "trail": 2442.86,
+      "hi22": 3045.0,
+      "sma50": 2864.3
+     },
+     "bar": {
+      "t": "2026-12-16",
+      "o": 2195.0,
+      "h": 2205.0,
+      "l": 2040.0,
+      "c": 2150.0,
+      "v": 2037000
+     },
+     "extended": false,
+     "pullback_ok": false,
+     "score": 27.1,
+     "components": {
+      "depth": 66.7,
+      "oversold": 20.1,
+      "reversal": 0.0,
+      "mfturn": 0.0,
+      "risk": 84.0
+     },
+     "dd126": 0.417,
+     "new_low": false,
+     "entry_ok": false,
+     "score_prev": 31.1,
+     "score_chg": -4.0,
+     "reasons": [
+      "距半年高點 −42%",
+      "波動大"
+     ],
+     "alerts": [],
+     "signal": "none",
+     "signal_label": "未達標",
+     "swap": null
+    },
+    {
+     "ticker": "2412",
+     "name": "中華電",
+     "yahoo": "2412.TW",
+     "theme": "電信與電腦",
+     "price": 173.5,
+     "prev_close": 172.5,
+     "chg_1d_pct": 0.58,
+     "above_sma20": true,
+     "above_sma50": true,
+     "limit": null,
+     "data_date": "2026-12-16",
+     "spark": [
+      161.5,
+      163.5,
+      159.0,
+      159.5,
+      161.0,
+      162.0,
+      165.0,
+      163.5,
+      164.5,
+      164.5,
+      166.0,
+      162.5,
+      164.5,
+      164.5,
+      163.5,
+      166.5,
+      165.5,
+      165.0,
+      162.5,
+      161.0,
+      159.5,
+      161.0,
+      166.0,
+      164.5,
+      167.0,
+      169.0,
+      168.5,
+      169.0,
+      172.5,
+      173.5
+     ],
+     "exit": {
+      "atr": 3.96,
+      "trail": 161.61,
+      "hi22": 173.5,
+      "sma50": 160.27
+     },
+     "bar": {
+      "t": "2026-12-16",
+      "o": 172.5,
+      "h": 174.5,
+      "l": 171.5,
+      "c": 173.5,
+      "v": 5826000
+     },
+     "extended": true,
+     "pullback_ok": false,
+     "score": 26.0,
+     "components": {
+      "depth": 0.0,
+      "oversold": 0.0,
+      "reversal": 60.0,
+      "mfturn": 18.8,
+      "risk": 0.5
+     },
+     "dd126": 0.0,
+     "new_low": false,
+     "entry_ok": false,
+     "score_prev": 32.4,
+     "score_chg": -6.4,
+     "reasons": [
+      "距半年高點 −0%"
+     ],
+     "alerts": [
+      "創 52 週新高",
+      "量價背離"
+     ],
+     "signal": "none",
+     "signal_label": "未達標",
+     "swap": null
+    },
+    {
+     "ticker": "6669",
+     "name": "緯穎",
+     "yahoo": "6669.TW",
+     "theme": "AI伺服器",
+     "price": 1390.0,
+     "prev_close": 1370.0,
+     "chg_1d_pct": 1.46,
+     "above_sma20": false,
+     "above_sma50": false,
+     "limit": null,
+     "data_date": "2026-12-16",
+     "spark": [
+      1650.0,
+      1555.0,
+      1645.0,
+      1680.0,
+      1680.0,
+      1570.0,
+      1635.0,
+      1515.0,
+      1450.0,
+      1475.0,
+      1410.0,
+      1325.0,
+      1375.0,
+      1510.0,
+      1430.0,
+      1570.0,
+      1670.0,
+      1735.0,
+      1660.0,
+      1555.0,
+      1640.0,
+      1550.0,
+      1440.0,
+      1505.0,
+      1485.0,
+      1480.0,
+      1400.0,
+      1395.0,
+      1370.0,
+      1390.0
+     ],
+     "exit": {
+      "atr": 107.86,
+      "trail": 1411.43,
+      "hi22": 1735.0,
+      "sma50": 1703.9
+     },
+     "bar": {
+      "t": "2026-12-16",
+      "o": 1380.0,
+      "h": 1400.0,
+      "l": 1320.0,
+      "c": 1390.0,
+      "v": 1802000
+     },
+     "extended": false,
+     "pullback_ok": false,
+     "score": 24.2,
+     "components": {
+      "depth": 40.8,
+      "oversold": 9.6,
+      "reversal": 30.0,
+      "mfturn": 0.0,
+      "risk": 75.5
+     },
+     "dd126": 0.468,
+     "new_low": false,
+     "entry_ok": false,
+     "score_prev": 21.3,
+     "score_chg": 2.9,
+     "reasons": [
+      "距半年高點 −47%",
+      "波動大"
+     ],
+     "alerts": [],
+     "signal": "none",
+     "signal_label": "未達標",
+     "swap": null
+    },
+    {
+     "ticker": "8299",
+     "name": "群聯",
+     "yahoo": "8299.TWO",
+     "theme": "半導體",
+     "price": 1390.0,
+     "prev_close": 1420.0,
+     "chg_1d_pct": -2.11,
+     "above_sma20": false,
+     "above_sma50": false,
+     "limit": null,
+     "data_date": "2026-12-16",
+     "spark": [
+      1560.0,
+      1500.0,
+      1650.0,
+      1675.0,
+      1730.0,
+      1635.0,
+      1640.0,
+      1515.0,
+      1535.0,
+      1520.0,
+      1455.0,
+      1320.0,
+      1450.0,
+      1595.0,
+      1485.0,
+      1630.0,
+      1580.0,
+      1735.0,
+      1830.0,
+      1770.0,
+      1835.0,
+      1760.0,
+      1750.0,
+      1660.0,
+      1645.0,
+      1665.0,
+      1540.0,
+      1495.0,
+      1420.0,
+      1390.0
+     ],
+     "exit": {
+      "atr": 122.5,
+      "trail": 1467.5,
+      "hi22": 1835.0,
+      "sma50": 1729.4
+     },
+     "bar": {
+      "t": "2026-12-16",
+      "o": 1390.0,
+      "h": 1405.0,
+      "l": 1325.0,
+      "c": 1390.0,
+      "v": 1913000
+     },
+     "extended": false,
+     "pullback_ok": false,
+     "score": 22.3,
+     "components": {
+      "depth": 57.8,
+      "oversold": 8.6,
+      "reversal": 0.0,
+      "mfturn": 0.0,
+      "risk": 78.2
+     },
+     "dd126": 0.434,
+     "new_low": false,
+     "entry_ok": false,
+     "score_prev": 26.4,
+     "score_chg": -4.1,
+     "reasons": [
+      "距半年高點 −43%",
+      "波動大"
+     ],
+     "alerts": [],
+     "signal": "none",
+     "signal_label": "未達標",
+     "swap": null
+    },
+    {
+     "ticker": "2207",
+     "name": "和泰車",
+     "yahoo": "2207.TW",
+     "theme": "民生消費",
+     "price": 537.0,
+     "prev_close": 533.0,
+     "chg_1d_pct": 0.75,
+     "above_sma20": true,
+     "above_sma50": true,
+     "limit": null,
+     "data_date": "2026-12-16",
+     "spark": [
+      537.0,
+      528.0,
+      533.0,
+      508.0,
+      517.0,
+      521.0,
+      527.0,
+      526.0,
+      531.0,
+      538.0,
+      546.0,
+      516.0,
+      500.0,
+      533.0,
+      520.0,
+      531.0,
+      533.0,
+      562.0,
+      528.0,
+      525.0,
+      517.0,
+      515.0,
+      508.0,
+      517.0,
+      512.0,
+      530.0,
+      540.0,
+      537.0,
+      533.0,
+      537.0
+     ],
+     "exit": {
+      "atr": 17.21,
+      "trail": 510.36,
+      "hi22": 562.0,
+      "sma50": 529.7
+     },
+     "bar": {
+      "t": "2026-12-16",
+      "o": 526.0,
+      "h": 540.0,
+      "l": 526.0,
+      "c": 537.0,
+      "v": 88000
+     },
+     "extended": false,
+     "pullback_ok": true,
+     "score": 21.7,
+     "components": {
+      "depth": 22.2,
+      "oversold": 0.0,
+      "reversal": 30.0,
+      "mfturn": 0.0,
+      "risk": 20.1
+     },
+     "dd126": 0.044,
+     "new_low": false,
+     "entry_ok": false,
+     "score_prev": 38.6,
+     "score_chg": -16.9,
+     "reasons": [
+      "距半年高點 −4%"
+     ],
+     "alerts": [
+      "突破壓力區"
+     ],
      "signal": "none",
      "signal_label": "未達標",
      "swap": null
@@ -11689,9 +11861,9 @@
      "name": "上詮",
      "yahoo": "3363.TWO",
      "theme": "光通訊",
-     "price": 199.0,
+     "price": 200.0,
      "prev_close": 214.5,
-     "chg_1d_pct": -7.23,
+     "chg_1d_pct": -6.76,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -11726,37 +11898,37 @@
       243.5,
       227.5,
       214.5,
-      199.0
+      200.0
      ],
      "exit": {
       "atr": 24.68,
       "trail": 247.96,
       "hi22": 322.0,
-      "sma50": 393.68
+      "sma50": 393.7
      },
      "bar": {
       "t": "2026-12-16",
       "o": 208.5,
       "h": 211.5,
       "l": 193.5,
-      "c": 199.0,
-      "v": 1439000
+      "c": 200.0,
+      "v": 1470000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 18.5,
+     "score": 18.3,
      "components": {
       "depth": 0.0,
-      "oversold": 81.9,
+      "oversold": 81.2,
       "reversal": 0.0,
       "mfturn": 0.0,
-      "risk": 99.6
+      "risk": 99.5
      },
-     "dd126": 0.747,
+     "dd126": 0.746,
      "new_low": true,
      "entry_ok": false,
      "score_prev": 24.6,
-     "score_chg": -6.1,
+     "score_chg": -6.3,
      "reasons": [
       "距半年高點 −75%",
       "超賣",
@@ -11824,7 +11996,7 @@
       "h": 105.5,
       "l": 100.0,
       "c": 104.5,
-      "v": 4360000
+      "v": 4392000
      },
      "extended": false,
      "pullback_ok": false,
@@ -11843,88 +12015,6 @@
      "score_chg": 0.2,
      "reasons": [
       "距半年高點 −51%",
-      "波動大"
-     ],
-     "alerts": [],
-     "signal": "none",
-     "signal_label": "未達標",
-     "swap": null
-    },
-    {
-     "ticker": "6669",
-     "name": "緯穎",
-     "yahoo": "6669.TW",
-     "theme": "AI伺服器",
-     "price": 1385.0,
-     "prev_close": 1370.0,
-     "chg_1d_pct": 1.09,
-     "above_sma20": false,
-     "above_sma50": false,
-     "limit": null,
-     "data_date": "2026-12-16",
-     "spark": [
-      1650.0,
-      1555.0,
-      1645.0,
-      1680.0,
-      1680.0,
-      1570.0,
-      1635.0,
-      1515.0,
-      1450.0,
-      1475.0,
-      1410.0,
-      1325.0,
-      1375.0,
-      1510.0,
-      1430.0,
-      1570.0,
-      1670.0,
-      1735.0,
-      1660.0,
-      1555.0,
-      1640.0,
-      1550.0,
-      1440.0,
-      1505.0,
-      1485.0,
-      1480.0,
-      1400.0,
-      1395.0,
-      1370.0,
-      1385.0
-     ],
-     "exit": {
-      "atr": 107.5,
-      "trail": 1412.5,
-      "hi22": 1735.0,
-      "sma50": 1703.8
-     },
-     "bar": {
-      "t": "2026-12-16",
-      "o": 1380.0,
-      "h": 1395.0,
-      "l": 1320.0,
-      "c": 1385.0,
-      "v": 1732000
-     },
-     "extended": false,
-     "pullback_ok": false,
-     "score": 17.2,
-     "components": {
-      "depth": 39.8,
-      "oversold": 9.6,
-      "reversal": 0.0,
-      "mfturn": 0.0,
-      "risk": 75.5
-     },
-     "dd126": 0.47,
-     "new_low": false,
-     "entry_ok": false,
-     "score_prev": 21.3,
-     "score_chg": -4.1,
-     "reasons": [
-      "距半年高點 −47%",
       "波動大"
      ],
      "alerts": [],
@@ -11988,7 +12078,7 @@
       "h": 236.0,
       "l": 216.0,
       "c": 224.0,
-      "v": 2433000
+      "v": 2461000
      },
      "extended": false,
      "pullback_ok": false,
@@ -11997,7 +12087,7 @@
       "depth": 0.0,
       "oversold": 58.6,
       "reversal": 0.0,
-      "mfturn": 17.9,
+      "mfturn": 17.8,
       "risk": 91.3
      },
      "dd126": 0.653,
@@ -12073,7 +12163,7 @@
       "h": 280.5,
       "l": 260.0,
       "c": 273.0,
-      "v": 31319000
+      "v": 31697000
      },
      "extended": false,
      "pullback_ok": false,
@@ -12100,96 +12190,13 @@
      "swap": null
     },
     {
-     "ticker": "2207",
-     "name": "和泰車",
-     "yahoo": "2207.TW",
-     "theme": "民生消費",
-     "price": 535.0,
-     "prev_close": 533.0,
-     "chg_1d_pct": 0.38,
-     "above_sma20": true,
-     "above_sma50": true,
-     "limit": null,
-     "data_date": "2026-12-16",
-     "spark": [
-      537.0,
-      528.0,
-      533.0,
-      508.0,
-      517.0,
-      521.0,
-      527.0,
-      526.0,
-      531.0,
-      538.0,
-      546.0,
-      516.0,
-      500.0,
-      533.0,
-      520.0,
-      531.0,
-      533.0,
-      562.0,
-      528.0,
-      525.0,
-      517.0,
-      515.0,
-      508.0,
-      517.0,
-      512.0,
-      530.0,
-      540.0,
-      537.0,
-      533.0,
-      535.0
-     ],
-     "exit": {
-      "atr": 17.21,
-      "trail": 510.36,
-      "hi22": 562.0,
-      "sma50": 529.66
-     },
-     "bar": {
-      "t": "2026-12-16",
-      "o": 526.0,
-      "h": 540.0,
-      "l": 526.0,
-      "c": 535.0,
-      "v": 82000
-     },
-     "extended": false,
-     "pullback_ok": true,
-     "score": 15.6,
-     "components": {
-      "depth": 24.0,
-      "oversold": 0.0,
-      "reversal": 0.0,
-      "mfturn": 0.0,
-      "risk": 20.1
-     },
-     "dd126": 0.048,
-     "new_low": false,
-     "entry_ok": false,
-     "score_prev": 38.6,
-     "score_chg": -23.0,
-     "reasons": [
-      "距半年高點 −5%"
-     ],
-     "alerts": [
-      "突破壓力區"
-     ],
-     "signal": "none",
-     "signal_label": "未達標",
-     "swap": null
-    },
-    {
      "ticker": "2383",
      "name": "台光電",
      "yahoo": "2383.TW",
      "theme": "AI伺服器",
-     "price": 3415.0,
+     "price": 3425.0,
      "prev_close": 3550.0,
-     "chg_1d_pct": -3.8,
+     "chg_1d_pct": -3.52,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -12224,33 +12231,33 @@
       3590.0,
       3660.0,
       3550.0,
-      3415.0
+      3425.0
      ],
      "exit": {
       "atr": 317.86,
       "trail": 3641.43,
       "hi22": 4595.0,
-      "sma50": 4364.7
+      "sma50": 4364.9
      },
      "bar": {
       "t": "2026-12-16",
       "o": 3550.0,
       "h": 3580.0,
       "l": 3265.0,
-      "c": 3415.0,
-      "v": 2947000
+      "c": 3425.0,
+      "v": 2985000
      },
      "extended": false,
      "pullback_ok": false,
      "score": 15.4,
      "components": {
-      "depth": 45.1,
-      "oversold": 3.1,
+      "depth": 45.9,
+      "oversold": 2.1,
       "reversal": 0.0,
       "mfturn": 0.0,
-      "risk": 95.6
+      "risk": 95.5
      },
-     "dd126": 0.46,
+     "dd126": 0.458,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 18.1,
@@ -12269,9 +12276,9 @@
      "name": "川湖",
      "yahoo": "2059.TW",
      "theme": "AI伺服器",
-     "price": 5250.0,
+     "price": 5235.0,
      "prev_close": 5540.0,
-     "chg_1d_pct": -5.23,
+     "chg_1d_pct": -5.51,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -12306,37 +12313,37 @@
       5875.0,
       5830.0,
       5540.0,
-      5250.0
+      5235.0
      ],
      "exit": {
       "atr": 565.0,
       "trail": 6150.0,
       "hi22": 7845.0,
-      "sma50": 8182.9
+      "sma50": 8182.6
      },
      "bar": {
       "t": "2026-12-16",
       "o": 5555.0,
       "h": 5555.0,
       "l": 5135.0,
-      "c": 5250.0,
-      "v": 291000
+      "c": 5235.0,
+      "v": 295000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 13.2,
+     "score": 13.3,
      "components": {
       "depth": 0.0,
-      "oversold": 56.3,
+      "oversold": 56.9,
       "reversal": 0.0,
       "mfturn": 0.0,
-      "risk": 94.9
+      "risk": 95.0
      },
-     "dd126": 0.637,
+     "dd126": 0.638,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 10.3,
-     "score_chg": 2.9,
+     "score_chg": 3.0,
      "reasons": [
       "距半年高點 −64%",
       "波動大"
@@ -12351,9 +12358,9 @@
      "name": "聯電",
      "yahoo": "2303.TW",
      "theme": "半導體",
-     "price": 77.7,
+     "price": 77.9,
      "prev_close": 79.7,
-     "chg_1d_pct": -2.51,
+     "chg_1d_pct": -2.26,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -12388,37 +12395,37 @@
       83.4,
       82.5,
       79.7,
-      77.7
+      77.9
      ],
      "exit": {
       "atr": 4.77,
       "trail": 82.79,
       "hi22": 97.1,
-      "sma50": 106.08
+      "sma50": 106.09
      },
      "bar": {
       "t": "2026-12-16",
       "o": 78.5,
       "h": 79.2,
       "l": 75.3,
-      "c": 77.7,
-      "v": 50308000
+      "c": 77.9,
+      "v": 51054000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 12.3,
+     "score": 12.1,
      "components": {
       "depth": 0.0,
-      "oversold": 46.9,
+      "oversold": 45.9,
       "reversal": 0.0,
       "mfturn": 0.0,
       "risk": 82.2
      },
-     "dd126": 0.557,
+     "dd126": 0.556,
      "new_low": true,
      "entry_ok": false,
      "score_prev": 10.8,
-     "score_chg": 1.5,
+     "score_chg": 1.3,
      "reasons": [
       "距半年高點 −56%",
       "創 20 日新低",
@@ -12436,9 +12443,9 @@
      "name": "光聖",
      "yahoo": "6442.TW",
      "theme": "光通訊",
-     "price": 783.0,
+     "price": 786.0,
      "prev_close": 826.0,
-     "chg_1d_pct": -5.21,
+     "chg_1d_pct": -4.84,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -12473,37 +12480,37 @@
       898.0,
       870.0,
       826.0,
-      783.0
+      786.0
      ],
      "exit": {
       "atr": 88.93,
       "trail": 933.21,
       "hi22": 1200.0,
-      "sma50": 1194.62
+      "sma50": 1194.68
      },
      "bar": {
       "t": "2026-12-16",
       "o": 809.0,
       "h": 818.0,
       "l": 744.0,
-      "c": 783.0,
-      "v": 1081000
+      "c": 786.0,
+      "v": 1102000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 11.9,
+     "score": 11.7,
      "components": {
       "depth": 0.0,
-      "oversold": 39.2,
+      "oversold": 38.4,
       "reversal": 0.0,
-      "mfturn": 20.8,
-      "risk": 97.3
+      "mfturn": 20.6,
+      "risk": 97.2
      },
-     "dd126": 0.621,
+     "dd126": 0.62,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 16.4,
-     "score_chg": -4.5,
+     "score_chg": -4.7,
      "reasons": [
       "距半年高點 −62%",
       "波動大"
@@ -12518,9 +12525,9 @@
      "name": "金像電",
      "yahoo": "2368.TW",
      "theme": "AI伺服器",
-     "price": 590.0,
+     "price": 596.0,
      "prev_close": 623.0,
-     "chg_1d_pct": -5.3,
+     "chg_1d_pct": -4.33,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -12555,40 +12562,39 @@
       648.0,
       640.0,
       623.0,
-      590.0
+      596.0
      ],
      "exit": {
       "atr": 70.71,
       "trail": 807.86,
       "hi22": 1020.0,
-      "sma50": 973.14
+      "sma50": 973.26
      },
      "bar": {
       "t": "2026-12-16",
       "o": 611.0,
       "h": 618.0,
       "l": 566.0,
-      "c": 590.0,
-      "v": 9203000
+      "c": 596.0,
+      "v": 9386000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 11.8,
+     "score": 11.4,
      "components": {
       "depth": 0.0,
-      "oversold": 52.0,
+      "oversold": 50.2,
       "reversal": 0.0,
       "mfturn": 0.0,
-      "risk": 98.7
+      "risk": 98.6
      },
-     "dd126": 0.574,
-     "new_low": true,
+     "dd126": 0.57,
+     "new_low": false,
      "entry_ok": false,
      "score_prev": 9.4,
-     "score_chg": 2.4,
+     "score_chg": 2.0,
      "reasons": [
       "距半年高點 −57%",
-      "創 20 日新低",
       "波動大"
      ],
      "alerts": [
@@ -12603,9 +12609,9 @@
      "name": "台達電",
      "yahoo": "2308.TW",
      "theme": "重電",
-     "price": 917.0,
+     "price": 919.0,
      "prev_close": 919.0,
-     "chg_1d_pct": -0.22,
+     "chg_1d_pct": 0.0,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -12640,121 +12646,39 @@
       955.0,
       940.0,
       919.0,
-      917.0
+      919.0
      ],
      "exit": {
       "atr": 75.14,
       "trail": 1009.57,
       "hi22": 1235.0,
-      "sma50": 1304.12
+      "sma50": 1304.16
      },
      "bar": {
       "t": "2026-12-16",
       "o": 916.0,
       "h": 925.0,
       "l": 870.0,
-      "c": 917.0,
-      "v": 10138000
-     },
-     "extended": false,
-     "pullback_ok": false,
-     "score": 11.5,
-     "components": {
-      "depth": 0.0,
-      "oversold": 45.8,
-      "reversal": 0.0,
-      "mfturn": 0.0,
-      "risk": 87.6
-     },
-     "dd126": 0.587,
-     "new_low": false,
-     "entry_ok": false,
-     "score_prev": 14.2,
-     "score_chg": -2.7,
-     "reasons": [
-      "距半年高點 −59%",
-      "波動大"
-     ],
-     "alerts": [],
-     "signal": "none",
-     "signal_label": "未達標",
-     "swap": null
-    },
-    {
-     "ticker": "3037",
-     "name": "欣興",
-     "yahoo": "3037.TW",
-     "theme": "AI伺服器",
-     "price": 525.0,
-     "prev_close": 564.0,
-     "chg_1d_pct": -6.91,
-     "above_sma20": false,
-     "above_sma50": false,
-     "limit": null,
-     "data_date": "2026-12-16",
-     "spark": [
-      800.0,
-      727.0,
-      757.0,
-      828.0,
-      864.0,
-      792.0,
-      785.0,
-      707.0,
-      637.0,
-      662.0,
-      596.0,
-      537.0,
-      558.0,
-      613.0,
-      585.0,
-      643.0,
-      646.0,
-      710.0,
-      781.0,
-      759.0,
-      826.0,
-      788.0,
-      710.0,
-      677.0,
-      670.0,
-      671.0,
-      604.0,
-      605.0,
-      564.0,
-      525.0
-     ],
-     "exit": {
-      "atr": 62.07,
-      "trail": 639.79,
-      "hi22": 826.0,
-      "sma50": 854.36
-     },
-     "bar": {
-      "t": "2026-12-16",
-      "o": 555.0,
-      "h": 555.0,
-      "l": 508.0,
-      "c": 525.0,
-      "v": 23002000
+      "c": 919.0,
+      "v": 10482000
      },
      "extended": false,
      "pullback_ok": false,
      "score": 11.4,
      "components": {
       "depth": 0.0,
-      "oversold": 49.9,
+      "oversold": 45.1,
       "reversal": 0.0,
       "mfturn": 0.0,
-      "risk": 98.5
+      "risk": 87.7
      },
-     "dd126": 0.604,
+     "dd126": 0.586,
      "new_low": false,
      "entry_ok": false,
-     "score_prev": 7.8,
-     "score_chg": 3.6,
+     "score_prev": 14.2,
+     "score_chg": -2.8,
      "reasons": [
-      "距半年高點 −60%",
+      "距半年高點 −59%",
       "波動大"
      ],
      "alerts": [],
@@ -12818,7 +12742,7 @@
       "h": 239.0,
       "l": 217.0,
       "c": 222.0,
-      "v": 5003000
+      "v": 5087000
      },
      "extended": false,
      "pullback_ok": false,
@@ -12849,13 +12773,95 @@
      "swap": null
     },
     {
+     "ticker": "3037",
+     "name": "欣興",
+     "yahoo": "3037.TW",
+     "theme": "AI伺服器",
+     "price": 529.0,
+     "prev_close": 564.0,
+     "chg_1d_pct": -6.21,
+     "above_sma20": false,
+     "above_sma50": false,
+     "limit": null,
+     "data_date": "2026-12-16",
+     "spark": [
+      800.0,
+      727.0,
+      757.0,
+      828.0,
+      864.0,
+      792.0,
+      785.0,
+      707.0,
+      637.0,
+      662.0,
+      596.0,
+      537.0,
+      558.0,
+      613.0,
+      585.0,
+      643.0,
+      646.0,
+      710.0,
+      781.0,
+      759.0,
+      826.0,
+      788.0,
+      710.0,
+      677.0,
+      670.0,
+      671.0,
+      604.0,
+      605.0,
+      564.0,
+      529.0
+     ],
+     "exit": {
+      "atr": 62.07,
+      "trail": 639.79,
+      "hi22": 826.0,
+      "sma50": 854.44
+     },
+     "bar": {
+      "t": "2026-12-16",
+      "o": 555.0,
+      "h": 555.0,
+      "l": 508.0,
+      "c": 529.0,
+      "v": 23564000
+     },
+     "extended": false,
+     "pullback_ok": false,
+     "score": 11.1,
+     "components": {
+      "depth": 0.0,
+      "oversold": 48.4,
+      "reversal": 0.0,
+      "mfturn": 0.0,
+      "risk": 98.3
+     },
+     "dd126": 0.601,
+     "new_low": false,
+     "entry_ok": false,
+     "score_prev": 7.8,
+     "score_chg": 3.3,
+     "reasons": [
+      "距半年高點 −60%",
+      "波動大"
+     ],
+     "alerts": [],
+     "signal": "none",
+     "signal_label": "未達標",
+     "swap": null
+    },
+    {
      "ticker": "3324",
      "name": "雙鴻",
      "yahoo": "3324.TWO",
      "theme": "AI伺服器",
-     "price": 708.0,
+     "price": 711.0,
      "prev_close": 765.0,
-     "chg_1d_pct": -7.45,
+     "chg_1d_pct": -7.06,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -12890,39 +12896,39 @@
       816.0,
       808.0,
       765.0,
-      708.0
+      711.0
      ],
      "exit": {
       "atr": 71.07,
       "trail": 769.79,
       "hi22": 983.0,
-      "sma50": 1129.66
+      "sma50": 1129.72
      },
      "bar": {
       "t": "2026-12-16",
       "o": 748.0,
       "h": 753.0,
       "l": 689.0,
-      "c": 708.0,
-      "v": 2576000
+      "c": 711.0,
+      "v": 2623000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 11.2,
+     "score": 10.9,
      "components": {
       "depth": 0.0,
-      "oversold": 41.6,
+      "oversold": 40.7,
       "reversal": 0.0,
-      "mfturn": 9.2,
-      "risk": 94.5
+      "mfturn": 9.1,
+      "risk": 94.3
      },
-     "dd126": 0.586,
+     "dd126": 0.584,
      "new_low": true,
      "entry_ok": false,
      "score_prev": 14.3,
-     "score_chg": -3.1,
+     "score_chg": -3.4,
      "reasons": [
-      "距半年高點 −59%",
+      "距半年高點 −58%",
       "創 20 日新低",
       "波動大"
      ],
@@ -12976,18 +12982,18 @@
       10585.0
      ],
      "exit": {
-      "atr": 931.07,
-      "trail": 9341.79,
+      "atr": 932.5,
+      "trail": 9337.5,
       "hi22": 12135.0,
       "sma50": 13032.6
      },
      "bar": {
       "t": "2026-12-16",
       "o": 10600.0,
-      "h": 10600.0,
+      "h": 10620.0,
       "l": 9825.0,
       "c": 10585.0,
-      "v": 176000
+      "v": 191000
      },
      "extended": false,
      "pullback_ok": false,
@@ -13018,9 +13024,9 @@
      "name": "波若威",
      "yahoo": "3163.TWO",
      "theme": "光通訊",
-     "price": 297.5,
+     "price": 297.0,
      "prev_close": 320.5,
-     "chg_1d_pct": -7.18,
+     "chg_1d_pct": -7.33,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -13055,33 +13061,33 @@
       379.5,
       346.5,
       320.5,
-      297.5
+      297.0
      ],
      "exit": {
       "atr": 41.54,
       "trail": 316.39,
       "hi22": 441.0,
-      "sma50": 473.1
+      "sma50": 473.09
      },
      "bar": {
       "t": "2026-12-16",
       "o": 312.0,
       "h": 314.5,
       "l": 288.5,
-      "c": 297.5,
-      "v": 2092000
+      "c": 297.0,
+      "v": 2132000
      },
      "extended": false,
      "pullback_ok": false,
      "score": 9.4,
      "components": {
       "depth": 0.0,
-      "oversold": 41.4,
+      "oversold": 41.7,
       "reversal": 0.0,
       "mfturn": 0.0,
-      "risk": 99.4
+      "risk": 99.5
      },
-     "dd126": 0.62,
+     "dd126": 0.621,
      "new_low": true,
      "entry_ok": false,
      "score_prev": 5.9,
@@ -13154,7 +13160,7 @@
       "h": 2870.0,
       "l": 2650.0,
       "c": 2735.0,
-      "v": 436000
+      "v": 449000
      },
      "extended": false,
      "pullback_ok": false,
@@ -13185,9 +13191,9 @@
      "name": "環球晶",
      "yahoo": "6488.TWO",
      "theme": "半導體",
-     "price": 454.5,
+     "price": 457.0,
      "prev_close": 473.0,
-     "chg_1d_pct": -3.91,
+     "chg_1d_pct": -3.38,
      "above_sma20": false,
      "above_sma50": false,
      "limit": null,
@@ -13222,37 +13228,37 @@
       505.0,
       491.0,
       473.0,
-      454.5
+      457.0
      ],
      "exit": {
       "atr": 45.89,
       "trail": 480.32,
       "hi22": 618.0,
-      "sma50": 685.81
+      "sma50": 685.86
      },
      "bar": {
       "t": "2026-12-16",
       "o": 464.0,
       "h": 467.0,
       "l": 433.0,
-      "c": 454.5,
-      "v": 3068000
+      "c": 457.0,
+      "v": 3168000
      },
      "extended": false,
      "pullback_ok": false,
-     "score": 7.0,
+     "score": 6.7,
      "components": {
       "depth": 0.0,
-      "oversold": 27.5,
+      "oversold": 26.1,
       "reversal": 0.0,
-      "mfturn": 2.9,
-      "risk": 95.4
+      "mfturn": 2.7,
+      "risk": 95.3
      },
-     "dd126": 0.699,
+     "dd126": 0.697,
      "new_low": false,
      "entry_ok": false,
      "score_prev": 9.1,
-     "score_chg": -2.1,
+     "score_chg": -2.4,
      "reasons": [
       "距半年高點 −70%",
       "波動大"
@@ -13318,7 +13324,7 @@
       "h": 1335.0,
       "l": 1230.0,
       "c": 1270.0,
-      "v": 3168000
+      "v": 3276000
      },
      "extended": false,
      "pullback_ok": false,
