@@ -8,15 +8,15 @@
  "quote_delay_minutes": 20,
  "trading_hours": "09:00–13:30",
  "demo": false,
- "mode": "intraday",
- "mode_label": "盤中暫定",
- "market_session": "open",
- "generated_at": "2026-12-30T06:15:03Z",
- "generated_at_local": "2026-12-30 14:15 台北",
- "generated_at_et": "2026-12-30 01:15 ET",
- "price_time": "13:30",
+ "mode": "close",
+ "mode_label": "收盤確認",
+ "market_session": "closed",
+ "generated_at": "2026-12-30T06:30:03Z",
+ "generated_at_local": "2026-12-30 14:30 台北",
+ "generated_at_et": "2026-12-30 01:30 ET",
+ "price_time": "收盤",
  "data_date": "2026-12-30",
- "stale_after_minutes": 40,
+ "stale_after_minutes": 1154,
  "benchmark": "0050",
  "benchmark_name": "元大台灣50",
  "benchmark_quote": {
@@ -4250,10 +4250,10 @@
    "name": "眾達-KY",
    "yahoo": "4977.TW",
    "theme": "光通訊",
-   "score": 34.6,
+   "score": 34.8,
    "components": {
     "rs": 41.6,
-    "mf": 55.4,
+    "mf": 56.0,
     "trend": 20.0,
     "rebound": 14.8,
     "risk": 79.4
@@ -4298,8 +4298,8 @@
     139.0
    ],
    "exit": {
-    "atr": 10.82,
-    "trail": 114.54,
+    "atr": 10.86,
+    "trail": 114.43,
     "hi22": 147.0,
     "sma50": 153.52
    },
@@ -4307,7 +4307,7 @@
     "t": "2026-12-30",
     "o": 141.5,
     "h": 148.0,
-    "l": 137.5,
+    "l": 137.0,
     "c": 139.0,
     "v": 13006436
    },
@@ -4315,7 +4315,7 @@
    "pullback_ok": false,
    "entry_ok": false,
    "score_prev": 40.9,
-   "score_chg": -6.3,
+   "score_chg": -6.1,
    "reasons": [
     "空頭排列",
     "波動大",
@@ -6622,50 +6622,34 @@
    ],
    "target_count": 4,
    "open_slots": 0,
-   "weakest_holding": "2382",
+   "weakest_holding": "2376",
    "swaps": [
     {
      "in": "2883",
-     "out": "2382",
-     "gap": 48.1,
+     "out": "2376",
+     "gap": 21.1,
      "streak": 8,
      "need": 3,
      "status": "confirmed"
     },
     {
      "in": "2885",
-     "out": "2382",
-     "gap": 47.9,
+     "out": "2376",
+     "gap": 20.9,
      "streak": 3,
      "need": 3,
-     "status": "provisional"
-    },
-    {
-     "in": "2330",
-     "out": "2382",
-     "gap": 38.3,
-     "streak": 3,
-     "need": 3,
-     "status": "provisional"
-    },
-    {
-     "in": "2881",
-     "out": "2382",
-     "gap": 31.9,
-     "streak": 3,
-     "need": 3,
-     "status": "provisional"
-    },
-    {
-     "in": "3231",
-     "out": "2382",
-     "gap": 29.7,
-     "streak": 3,
-     "need": 3,
-     "status": "provisional"
+     "status": "confirmed"
     }
    ],
    "portfolio_changes": [
+    {
+     "date": "2026-12-30",
+     "action": "swap",
+     "out": "2382",
+     "in": "2330",
+     "gap": 38.3,
+     "streak": 3
+    },
     {
      "date": "2026-12-28",
      "action": "swap",
@@ -6891,12 +6875,6 @@
      "action": "add",
      "ticker": "4147",
      "score": 64.0
-    },
-    {
-     "date": "2026-10-16",
-     "action": "add",
-     "ticker": "9910",
-     "score": 74.2
     }
    ],
    "holdings": [
@@ -6977,6 +6955,90 @@
       "距半年高點 −26%",
       "超賣",
       "止跌訊號"
+     ],
+     "alerts": [],
+     "signal": "rebound",
+     "signal_label": "反彈中",
+     "weakest": false,
+     "source": "auto"
+    },
+    {
+     "ticker": "2330",
+     "name": "台積電",
+     "yahoo": "2330.TW",
+     "theme": "半導體",
+     "price": 2175.0,
+     "prev_close": 2140.0,
+     "chg_1d_pct": 1.64,
+     "above_sma20": true,
+     "above_sma50": false,
+     "limit": null,
+     "data_date": "2026-12-30",
+     "spark": [
+      2175.0,
+      2100.0,
+      2000.0,
+      2030.0,
+      2230.0,
+      2150.0,
+      2145.0,
+      2180.0,
+      2280.0,
+      2280.0,
+      2310.0,
+      2315.0,
+      2260.0,
+      2140.0,
+      2130.0,
+      2120.0,
+      2110.0,
+      2010.0,
+      2050.0,
+      2000.0,
+      2020.0,
+      2090.0,
+      2125.0,
+      2195.0,
+      2145.0,
+      2065.0,
+      2120.0,
+      2120.0,
+      2140.0,
+      2175.0
+     ],
+     "exit": {
+      "atr": 66.79,
+      "trail": 2114.64,
+      "hi22": 2315.0,
+      "sma50": 2213.3
+     },
+     "bar": {
+      "t": "2026-12-30",
+      "o": 2135.0,
+      "h": 2180.0,
+      "l": 2130.0,
+      "c": 2175.0,
+      "v": 15618044
+     },
+     "extended": false,
+     "pullback_ok": false,
+     "score": 77.0,
+     "components": {
+      "depth": 100.0,
+      "oversold": 14.4,
+      "reversal": 100.0,
+      "mfturn": 94.2,
+      "risk": 29.9
+     },
+     "dd126": 0.156,
+     "new_low": false,
+     "entry_ok": true,
+     "score_prev": 71.9,
+     "score_chg": 5.1,
+     "reasons": [
+      "距半年高點 −16%",
+      "止跌訊號",
+      "資金回流"
      ],
      "alerts": [],
      "signal": "rebound",
@@ -7147,90 +7209,6 @@
       "波動大"
      ],
      "alerts": [],
-     "signal": "rebound",
-     "signal_label": "反彈中",
-     "weakest": false,
-     "source": "auto"
-    },
-    {
-     "ticker": "2382",
-     "name": "廣達",
-     "yahoo": "2382.TW",
-     "theme": "AI伺服器",
-     "price": 289.0,
-     "prev_close": 292.0,
-     "chg_1d_pct": -1.03,
-     "above_sma20": true,
-     "above_sma50": true,
-     "limit": null,
-     "data_date": "2026-12-30",
-     "spark": [
-      265.0,
-      262.5,
-      252.0,
-      257.0,
-      282.5,
-      261.0,
-      281.0,
-      278.0,
-      277.5,
-      276.5,
-      273.5,
-      278.0,
-      270.0,
-      262.0,
-      266.5,
-      268.5,
-      268.0,
-      261.5,
-      265.0,
-      258.5,
-      264.0,
-      270.5,
-      281.0,
-      285.5,
-      286.5,
-      289.5,
-      296.0,
-      295.5,
-      292.0,
-      289.0
-     ],
-     "exit": {
-      "atr": 8.89,
-      "trail": 269.32,
-      "hi22": 296.0,
-      "sma50": 285.96
-     },
-     "bar": {
-      "t": "2026-12-30",
-      "o": 287.0,
-      "h": 289.0,
-      "l": 283.5,
-      "c": 289.0,
-      "v": 9018024
-     },
-     "extended": false,
-     "pullback_ok": false,
-     "score": 38.7,
-     "components": {
-      "depth": 100.0,
-      "oversold": 0.0,
-      "reversal": 0.0,
-      "mfturn": 0.0,
-      "risk": 27.6
-     },
-     "dd126": 0.209,
-     "new_low": false,
-     "entry_ok": false,
-     "score_prev": 54.1,
-     "score_chg": -15.4,
-     "reasons": [
-      "距半年高點 −21%"
-     ],
-     "alerts": [
-      "跌破支撐區"
-     ],
      "signal": "swap_out",
      "signal_label": "汰換對象",
      "weakest": true,
@@ -7324,8 +7302,8 @@
       "status": "confirmed",
       "streak": 8,
       "need": 3,
-      "gap": 48.1,
-      "out": "2382"
+      "gap": 21.1,
+      "out": "2376"
      }
     },
     {
@@ -7413,11 +7391,11 @@
      "signal": "swap_in",
      "signal_label": "換股候選",
      "swap": {
-      "status": "provisional",
+      "status": "confirmed",
       "streak": 3,
       "need": 3,
-      "gap": 47.9,
-      "out": "2382"
+      "gap": 20.9,
+      "out": "2376"
      }
     },
     {
@@ -7502,100 +7480,11 @@
      "signal": "watch",
      "signal_label": "觀察",
      "swap": {
-      "status": "provisional",
+      "status": "confirmed",
       "streak": 3,
       "need": 3,
-      "gap": 44.3,
-      "out": "2382"
-     }
-    },
-    {
-     "ticker": "2330",
-     "name": "台積電",
-     "yahoo": "2330.TW",
-     "theme": "半導體",
-     "price": 2175.0,
-     "prev_close": 2140.0,
-     "chg_1d_pct": 1.64,
-     "above_sma20": true,
-     "above_sma50": false,
-     "limit": null,
-     "data_date": "2026-12-30",
-     "spark": [
-      2175.0,
-      2100.0,
-      2000.0,
-      2030.0,
-      2230.0,
-      2150.0,
-      2145.0,
-      2180.0,
-      2280.0,
-      2280.0,
-      2310.0,
-      2315.0,
-      2260.0,
-      2140.0,
-      2130.0,
-      2120.0,
-      2110.0,
-      2010.0,
-      2050.0,
-      2000.0,
-      2020.0,
-      2090.0,
-      2125.0,
-      2195.0,
-      2145.0,
-      2065.0,
-      2120.0,
-      2120.0,
-      2140.0,
-      2175.0
-     ],
-     "exit": {
-      "atr": 66.79,
-      "trail": 2114.64,
-      "hi22": 2315.0,
-      "sma50": 2213.3
-     },
-     "bar": {
-      "t": "2026-12-30",
-      "o": 2135.0,
-      "h": 2180.0,
-      "l": 2130.0,
-      "c": 2175.0,
-      "v": 15618044
-     },
-     "extended": false,
-     "pullback_ok": false,
-     "score": 77.0,
-     "components": {
-      "depth": 100.0,
-      "oversold": 14.4,
-      "reversal": 100.0,
-      "mfturn": 94.2,
-      "risk": 29.9
-     },
-     "dd126": 0.156,
-     "new_low": false,
-     "entry_ok": true,
-     "score_prev": 71.9,
-     "score_chg": 5.1,
-     "reasons": [
-      "距半年高點 −16%",
-      "止跌訊號",
-      "資金回流"
-     ],
-     "alerts": [],
-     "signal": "swap_in",
-     "signal_label": "換股候選",
-     "swap": {
-      "status": "provisional",
-      "streak": 3,
-      "need": 3,
-      "gap": 38.3,
-      "out": "2382"
+      "gap": 17.3,
+      "out": "2376"
      }
     },
     {
@@ -7681,13 +7570,7 @@
      ],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 36.4,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "5880",
@@ -7769,13 +7652,7 @@
      "alerts": [],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 34.5,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "2881",
@@ -7855,15 +7732,9 @@
       "止跌訊號"
      ],
      "alerts": [],
-     "signal": "swap_in",
-     "signal_label": "換股候選",
-     "swap": {
-      "status": "provisional",
-      "streak": 3,
-      "need": 3,
-      "gap": 31.9,
-      "out": "2382"
-     }
+     "signal": "buy",
+     "signal_label": "可進場",
+     "swap": null
     },
     {
      "ticker": "3231",
@@ -7945,15 +7816,9 @@
      "alerts": [
       "跌破支撐區"
      ],
-     "signal": "swap_in",
-     "signal_label": "換股候選",
-     "swap": {
-      "status": "provisional",
-      "streak": 3,
-      "need": 3,
-      "gap": 29.7,
-      "out": "2382"
-     }
+     "signal": "buy",
+     "signal_label": "可進場",
+     "swap": null
     },
     {
      "ticker": "2882",
@@ -8037,13 +7902,7 @@
      ],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 28.4,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "2615",
@@ -8127,13 +7986,7 @@
      ],
      "signal": "buy",
      "signal_label": "可進場",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 28.4,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "2884",
@@ -8217,13 +8070,7 @@
      ],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 28.2,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "1301",
@@ -8307,13 +8154,7 @@
      ],
      "signal": "buy",
      "signal_label": "可進場",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 27.6,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "9910",
@@ -8395,13 +8236,7 @@
      "alerts": [],
      "signal": "buy",
      "signal_label": "可進場",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 26.8,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "2892",
@@ -8483,13 +8318,7 @@
      "alerts": [],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 26.7,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "2890",
@@ -8570,13 +8399,7 @@
      "alerts": [],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 24.9,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "1513",
@@ -8660,13 +8483,7 @@
      ],
      "signal": "buy",
      "signal_label": "可進場",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 22.6,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "1503",
@@ -8750,13 +8567,7 @@
      ],
      "signal": "buy",
      "signal_label": "可進場",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 21.5,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "1605",
@@ -8838,13 +8649,7 @@
      "alerts": [],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 21.0,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "2314",
@@ -8929,13 +8734,7 @@
      "alerts": [],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 20.3,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "1514",
@@ -9017,13 +8816,7 @@
      "alerts": [],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "provisional",
-      "streak": 3,
-      "need": 3,
-      "gap": 20.2,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "3017",
@@ -9106,13 +8899,7 @@
      "alerts": [],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 20.0,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "2912",
@@ -9193,13 +8980,7 @@
      "alerts": [],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 19.8,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "2454",
@@ -9281,13 +9062,7 @@
      "alerts": [],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 19.7,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "8299",
@@ -9372,13 +9147,7 @@
      ],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 19.1,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "3711",
@@ -9462,13 +9231,7 @@
      ],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 19.0,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "1519",
@@ -9553,13 +9316,7 @@
      ],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 18.2,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "2313",
@@ -9642,13 +9399,7 @@
      "alerts": [],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 18.0,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "3443",
@@ -9731,13 +9482,7 @@
      "alerts": [],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 17.9,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "4977",
@@ -9784,8 +9529,8 @@
       139.0
      ],
      "exit": {
-      "atr": 10.82,
-      "trail": 114.54,
+      "atr": 10.86,
+      "trail": 114.43,
       "hi22": 147.0,
       "sma50": 153.52
      },
@@ -9793,7 +9538,7 @@
       "t": "2026-12-30",
       "o": 141.5,
       "h": 148.0,
-      "l": 137.5,
+      "l": 137.0,
       "c": 139.0,
       "v": 13006436
      },
@@ -9822,13 +9567,7 @@
      ],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 17.5,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "2002",
@@ -9909,13 +9648,7 @@
      "alerts": [],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 17.3,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "2356",
@@ -9997,13 +9730,7 @@
      "alerts": [],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "building",
-      "streak": 1,
-      "need": 3,
-      "gap": 16.6,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "2357",
@@ -10084,13 +9811,7 @@
      "alerts": [],
      "signal": "watch",
      "signal_label": "觀察",
-     "swap": {
-      "status": "provisional",
-      "streak": 3,
-      "need": 3,
-      "gap": 16.3,
-      "out": "2382"
-     }
+     "swap": null
     },
     {
      "ticker": "3034",
@@ -11165,6 +10886,89 @@
       "波動大"
      ],
      "alerts": [],
+     "signal": "none",
+     "signal_label": "未達標",
+     "swap": null
+    },
+    {
+     "ticker": "2382",
+     "name": "廣達",
+     "yahoo": "2382.TW",
+     "theme": "AI伺服器",
+     "price": 289.0,
+     "prev_close": 292.0,
+     "chg_1d_pct": -1.03,
+     "above_sma20": true,
+     "above_sma50": true,
+     "limit": null,
+     "data_date": "2026-12-30",
+     "spark": [
+      265.0,
+      262.5,
+      252.0,
+      257.0,
+      282.5,
+      261.0,
+      281.0,
+      278.0,
+      277.5,
+      276.5,
+      273.5,
+      278.0,
+      270.0,
+      262.0,
+      266.5,
+      268.5,
+      268.0,
+      261.5,
+      265.0,
+      258.5,
+      264.0,
+      270.5,
+      281.0,
+      285.5,
+      286.5,
+      289.5,
+      296.0,
+      295.5,
+      292.0,
+      289.0
+     ],
+     "exit": {
+      "atr": 8.89,
+      "trail": 269.32,
+      "hi22": 296.0,
+      "sma50": 285.96
+     },
+     "bar": {
+      "t": "2026-12-30",
+      "o": 287.0,
+      "h": 289.0,
+      "l": 283.5,
+      "c": 289.0,
+      "v": 9018024
+     },
+     "extended": false,
+     "pullback_ok": false,
+     "score": 38.7,
+     "components": {
+      "depth": 100.0,
+      "oversold": 0.0,
+      "reversal": 0.0,
+      "mfturn": 0.0,
+      "risk": 27.6
+     },
+     "dd126": 0.209,
+     "new_low": false,
+     "entry_ok": false,
+     "score_prev": 54.1,
+     "score_chg": -15.4,
+     "reasons": [
+      "距半年高點 −21%"
+     ],
+     "alerts": [
+      "跌破支撐區"
+     ],
      "signal": "none",
      "signal_label": "未達標",
      "swap": null
